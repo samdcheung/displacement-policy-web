@@ -262,6 +262,22 @@
   text-decoration-thickness: 1px;
 }
 
+.perspectives-earlier {
+  border-top: 1px solid var(--line);
+  padding-block: 20px 24px;
+}
+
+.perspectives-earlier ul {
+  max-width: var(--editorial-measure);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.perspectives-earlier li + li {
+  border-top: 1px solid var(--line);
+}
+
 .editorial-contribute {
   border-top: 1px solid var(--line);
   padding-block: 22px var(--editorial-space);

@@ -169,6 +169,14 @@ const highlights = [
 const perspectives = JSON.parse(await read('data/perspectives.json'))
   .filter(item => item.published !== false && item.status !== 'draft' && item.status !== 'unpublished')
   .sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
+const earlierEssaySlugs = new Set([
+  'when-protection-leadership-is-not-enough',
+  'humanitarian-policy-reform-and-displacement-governance',
+  'problem-no-one-owns',
+]);
+const primaryPerspectives = perspectives.filter(item => !earlierEssaySlugs.has(item.slug));
+const earlierEssays = perspectives.filter(item => earlierEssaySlugs.has(item.slug));
+const homepagePerspectives = primaryPerspectives.filter(item => item.author !== 'Samuel Cheung').slice(0, 3);
 
 function renderPerspectiveEntry(item) {
   const author = item.author === 'Samuel Cheung'
@@ -176,15 +184,22 @@ function renderPerspectiveEntry(item) {
     : esc(item.author);
   return `<article class="editorial-entry" data-perspective-slug="${esc(item.slug)}">
   <p class="editorial-kicker">${esc(item.category)} · <time datetime="${esc(item.publishedDate)}">${esc(item.publicationDate)}</time></p>
-  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h3>
+  <h2 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h2>
   <p class="editorial-byline"><strong>${author}</strong><span>${esc(item.affiliation)}</span></p>
   <p class="editorial-summary">${esc(item.standfirst)}</p>
 </article>`;
 }
 
-const perspectiveIndex = replaceSection(await read('perspectives.html'), 'perspective-essays', `<div class="editorial-grid">
-${indentMarkup(perspectives.map(renderPerspectiveEntry).join('\n'), '  ')}
+let perspectiveIndex = replaceSection(await read('perspectives.html'), 'perspective-essays', `<div class="editorial-grid">
+${indentMarkup(primaryPerspectives.map(renderPerspectiveEntry).join('\n'), '  ')}
 </div>`);
+const earlierLinks = earlierEssays.map(item => `    <li data-perspective-slug="${esc(item.slug)}"><a class="editorial-link" href="${esc(item.href)}">${displayTitle(item)}</a></li>`).join('\n');
+perspectiveIndex = replaceSection(perspectiveIndex, 'earlier-essays', earlierLinks ? `<section class="container perspectives-earlier" aria-labelledby="earlier-essays-title">
+  <h2 id="earlier-essays-title" class="editorial-item-title">Earlier essays</h2>
+  <ul role="list">
+${earlierLinks}
+  </ul>
+</section>` : '');
 await write('perspectives.html', perspectiveIndex);
 await write('perspectives/index.html', perspectiveIndex);
 
@@ -221,7 +236,7 @@ home = replaceSection(home, 'research-highlights', highlights.map(([item, label]
   ${readLink(item, label)}
 </article>`).join('\n'));
 
-home = replaceSection(home, 'latest-perspectives', perspectives.slice(0, 3).map(item => `<article class="editorial-article">
+home = replaceSection(home, 'latest-perspectives', homepagePerspectives.map(item => `<article class="editorial-article">
   <p class="editorial-byline"><strong>${esc(item.author)}</strong><span>${esc(item.affiliation)}</span></p>
   <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
   <p class="editorial-summary">${esc(item.standfirst)}</p>

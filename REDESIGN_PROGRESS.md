@@ -7,7 +7,7 @@
 
 ## Perspectives preview
 
-The index keeps its existing title and introduction. The six published essays appear in one newest-first grid, with three columns on desktop, two on tablet, and one on mobile. A featured essay would give the newest contribution greater prominence, but the equal grid lets readers compare topics and contributors across two complete desktop rows. The build generates both index URLs from the existing Perspectives catalog.
+The index keeps its existing title and introduction. The three external contributions lead in an equally weighted grid without an added section label. The three original essays appear as linked titles under Earlier essays. The homepage features external contributors only. The build generates both index URLs from the existing Perspectives catalog.
 
 Article pages share a reading layout with the original contributor details, biographies, article text, notices, metadata, and links. The article header links back to the index. Curated related essays appear after the biography when the suggested contributions are published.
 
