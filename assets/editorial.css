@@ -63,6 +63,7 @@
 .editorial-kicker {
   margin: 0 0 9px;
   color: var(--bronze-dark);
+  font-family: var(--sans);
   font-size: 0.72rem;
   font-weight: 700;
   line-height: 1.4;

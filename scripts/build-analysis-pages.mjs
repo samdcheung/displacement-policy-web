@@ -10,10 +10,53 @@ const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt
 const publications = JSON.parse(await read('data/publications.json'));
 const published = publications.filter(p => p.status === 'published').sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
 const analyses = published.filter(p => p.type === 'Analysis');
+const briefs = published.filter(p => p.series === 'Governing Displacement').sort((a, b) => b.number - a.number);
+const workingPapers = published.filter(p => p.type.startsWith('Working Paper'));
+const displayTitle = item => esc(item.title.replace(/\.+$/, ''));
+const displayType = item => esc(item.type.replace(/^Policy Brief\b/, 'Policy brief').replace(/^Working Paper\b/, 'Working paper'));
+const dateMarkup = item => `<time datetime="${esc(item.publishedDate)}">${esc(item.date)}</time>`;
+const publicationLabel = item => `${displayType(item)} · ${dateMarkup(item)}`;
+const doiLink = item => item.doi ? `<a class="editorial-link" href="${esc(item.doi)}" target="_blank" rel="noopener noreferrer">DOI</a>` : '';
 const shell = await read('publications/governance-by-design.html');
 const header = shell.match(/<header class="site-header">[\s\S]*?<\/header>/)[0];
 const footer = shell.slice(shell.indexOf('<div id="footer-placeholder">'));
 const paragraphs = values => values.map(p => `<p>${esc(p)}</p>`).join('\n');
+const indentMarkup = (markup, indent) => markup.split('\n').map(line => line ? indent + line : line).join('\n');
+
+function replaceSection(source, name, content) {
+  const section = new RegExp(`^( *)(<!-- ${name}:start -->)[\\s\\S]*?<!-- ${name}:end -->`, 'm');
+  if (!section.test(source)) throw new Error(`Missing generated section: ${name}`);
+  return source.replace(section, (_, indent, start) => indentMarkup(
+    `${start}\n${content.trim()}\n<!-- ${name}:end -->`, indent
+  ));
+}
+
+function renderLibraryFeature(item) {
+  const label = item.type === 'Analysis' ? 'Read analysis' : item.type.startsWith('Policy Brief') ? 'Read the brief' : 'Read publication';
+  const dimensions = item.imageWidth && item.imageHeight ? ` width="${esc(item.imageWidth)}" height="${esc(item.imageHeight)}"` : '';
+  const art = item.image ? `\n    <img class="editorial-art" src="${esc(item.image)}" alt=""${dimensions} decoding="async">` : '';
+  return `<section class="editorial-band" aria-labelledby="featured-publication-title">
+  <div class="container ${item.image ? 'editorial-split' : 'editorial-library-section'}">
+    <div>
+      <p class="editorial-kicker">Latest publication</p>
+      <h2 class="editorial-section-title" id="featured-publication-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h2>
+${item.subtitle ? `      <p class="editorial-deck editorial-publication-subtitle">${esc(item.subtitle)}</p>\n` : ''}      <p class="editorial-meta">${item.series ? `${esc(item.series)} · ` : ''}${publicationLabel(item)}</p>
+      <p class="editorial-summary">${esc(item.summary)}</p>
+      <div class="editorial-actions">
+        <a class="editorial-link editorial-primary-action" href="${esc(item.href)}">${label} <span aria-hidden="true">→</span></a>
+${item.doi ? `        ${doiLink(item)}\n` : ''}      </div>
+    </div>${art}
+  </div>
+</section>`;
+}
+
+function renderLibraryEntry(item, className = 'editorial-entry') {
+  return `<article class="${className}">
+  <p class="editorial-kicker">${publicationLabel(item)}</p>
+  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h3>
+  <p class="editorial-summary">${esc(item.subtitle || item.summary)}</p>
+${item.doi ? `  ${doiLink(item)}\n` : ''}</article>`;
+}
 
 for (const p of analyses) {
   const body = JSON.parse(await read(p.content));
@@ -82,9 +125,14 @@ ${footer}`);
 }
 
 let listing = await read('publications.html');
+listing = replaceSection(listing, 'library-feature', renderLibraryFeature(published[0]));
+listing = replaceSection(listing, 'policy-briefs', `<div class="editorial-grid">
+${indentMarkup(briefs.map(item => renderLibraryEntry(item)).join('\n'), '  ')}
+</div>`);
+listing = replaceSection(listing, 'working-papers', workingPapers.map(item => renderLibraryEntry(item, 'editorial-entry editorial-single')).join('\n'));
 const cards = analyses.map(p => `<article class="editorial-entry${analyses.length === 1 ? ' editorial-single' : ''}">
-  <p class="editorial-kicker">Analysis · <time datetime="${p.publishedDate}">${esc(p.date)}</time></p>
-  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${p.href}">${esc(p.title.replace(/\.+$/, ''))}</a></h3>
+  <p class="editorial-kicker">${dateMarkup(p)}</p>
+  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${esc(p.href)}">${displayTitle(p)}</a></h3>
   <p class="editorial-deck editorial-publication-subtitle">${esc(p.subtitle)}</p>
   <p class="editorial-summary">${esc(p.summary)}</p>
   <a class="editorial-link" href="${p.href}">Read analysis <span aria-hidden="true">→</span></a>
@@ -111,8 +159,6 @@ function findPublication(slug) {
   return publication;
 }
 
-const displayTitle = item => esc(item.title.replace(/\.+$/, ''));
-const publicationLabel = item => `${esc(item.type)} · <time datetime="${esc(item.publishedDate)}">${esc(item.date)}</time>`;
 const readLink = (item, label) => `<a class="editorial-link" href="${esc(item.href)}" aria-labelledby="${esc(item.slug)}-link ${esc(item.slug)}-title"><span id="${esc(item.slug)}-link">${label}</span> <span aria-hidden="true">→</span></a>`;
 
 const featured = findPublication('climate-finance-and-displacement');
@@ -126,17 +172,7 @@ const perspectives = JSON.parse(await read('data/perspectives.json'))
   .slice(0, 3);
 
 let home = await read('index.html');
-function replaceHomeSection(name, content) {
-  const section = new RegExp(`^( +)(<!-- ${name}:start -->)[\\s\\S]*?<!-- ${name}:end -->`, 'm');
-  if (!section.test(home)) throw new Error(`Missing homepage markers: ${name}`);
-  home = home.replace(section, (_, indent, start) => [
-    indent + start,
-    ...content.trim().split('\n'),
-    `<!-- ${name}:end -->`
-  ].join(`\n${indent}`));
-}
-
-replaceHomeSection('featured-publication', `
+home = replaceSection(home, 'featured-publication', `
 <article class="editorial-feature">
   <img class="editorial-feature-art" src="${esc(featured.image)}" alt="" width="${featured.imageWidth}" height="${featured.imageHeight}" decoding="async" fetchpriority="high">
   <div>
@@ -147,14 +183,14 @@ replaceHomeSection('featured-publication', `
   </div>
 </article>`);
 
-replaceHomeSection('research-highlights', highlights.map(([item, label]) => `<article class="editorial-article">
+home = replaceSection(home, 'research-highlights', highlights.map(([item, label]) => `<article class="editorial-article">
   <p class="editorial-kicker">${publicationLabel(item)}</p>
   <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
   <p class="editorial-summary">${esc(item.summary)}</p>
   ${readLink(item, label)}
 </article>`).join('\n'));
 
-replaceHomeSection('latest-perspectives', perspectives.map(item => `<article class="editorial-article">
+home = replaceSection(home, 'latest-perspectives', perspectives.map(item => `<article class="editorial-article">
   <p class="editorial-byline"><strong>${esc(item.author)}</strong><span>${esc(item.affiliation)}</span></p>
   <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
   <p class="editorial-summary">${esc(item.standfirst)}</p>
