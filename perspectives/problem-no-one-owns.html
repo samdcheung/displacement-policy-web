@@ -57,8 +57,11 @@
       "url": "https://displacementpolicy.org/perspectives/problem-no-one-owns"
 }
     </script>
+<link rel="preconnect" href="https://f.convertkit.com">
+<link rel="preconnect" href="https://app.kit.com">
+<link rel="stylesheet" href="/assets/editorial.css">
 </head>
-<body class="perspective-article-page">
+<body class="perspective-article-page editorial-site">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="container header-inner">
@@ -66,10 +69,10 @@
 <img alt="Displacement Policy" decoding="async" height="180" src="/assets/brand/dp-logo-primary.svg" width="420"/>
 </a>
 <button aria-controls="site-nav" aria-expanded="false" class="nav-toggle" type="button">
-<span class="sr-only">Menu</span>
-<span></span>
-<span></span>
-<span></span>
+<span class="nav-toggle-line"></span>
+<span class="nav-toggle-line"></span>
+<span class="nav-toggle-line"></span>
+<span class="sr-only">Toggle navigation</span>
 </button>
 <nav aria-label="Primary navigation" class="site-nav" id="site-nav">
 <a href="/research">Research</a>
@@ -80,25 +83,25 @@
 </nav>
 </div>
 </header>
-<main id="main">
-<section class="page-masthead">
+<main id="main" tabindex="-1">
+<header class="editorial-mast">
 <div class="container">
-<p class="eyebrow">Perspectives</p>
-<h1>The Problem No One Owns</h1>
-<p class="lede">
+<p class="editorial-kicker">Perspectives</p>
+<h1 class="editorial-page-title">The Problem No One Owns</h1>
+<p class="editorial-deck">
             Internal displacement reveals what happens when protection needs are clear but responsibility remains fragmented.
           </p>
 <div class="article-header-meta">
 <p class="article-author-name"><a href="/samuel-cheung">Samuel Cheung</a></p>
 <p class="article-author-role">Founder and Director, Displacement Policy</p>
-<p class="article-meta">June 2026 &middot; Governance &middot; 4 min read</p>
+<p class="article-meta"><time datetime="2026-06-01">June 2026</time> &middot; Governance &middot; 4 min read</p>
 </div>
 </div>
-</section>
-<section class="page-content">
-<div class="container narrow-content">
+</header>
+<section class="editorial-essay">
+<div class="container editorial-essay-inner">
 <article class="perspective-essay">
-<div class="prose">
+<div class="prose editorial-reading">
 <p>
                 Internal displacement has always occupied an uncomfortable place in the international system. People may flee for reasons similar to refugees — conflict, persecution, violence, disaster, or collapse of public order — but because they remain within the borders of their own state, the architecture of international protection does not activate in the same way.
               </p>
@@ -159,23 +162,18 @@
 </div>
 </section>
 <p class="back-link">
-<a class="text-link" href="/perspectives">Back to Perspectives</a>
+<a class="editorial-link" href="/perspectives">Back to Perspectives</a>
 </p>
 </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>© 2026 Displacement Policy</p>
-<nav aria-label="Footer navigation">
-<a href="/research">Research</a>
-<a href="/mapping">Mapping</a>
-<a href="/perspectives">Perspectives</a>
-<a href="/publications">Publications</a>
-<a href="/about">About</a>
-</nav>
-</div>
-</footer>
+<div id="footer-placeholder"></div>
+<script>
+fetch('/footer.html')
+  .then(response => response.text())
+  .then(html => { document.getElementById('footer-placeholder').innerHTML = html; })
+  .catch(error => { console.error('Footer failed to load:', error); });
+</script>
 <script src="/script.js"></script>
 </body>
 </html>

@@ -52,38 +52,49 @@ ${Object.entries(metadata).map(([key, value]) => `<meta property="${key}" conten
 <meta name="citation_pdf_url" content="${origin + p.pdf}"/>
 <link href="/assets/brand/dp-favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/styles.css" rel="stylesheet"/>
-<link href="/assets/analysis.css" rel="stylesheet"/>
+<link href="/assets/editorial.css" rel="stylesheet"/>
 <script type="application/ld+json">${JSON.stringify(schema, null, 2).replaceAll('<', '\\u003c')}</script>
-</head><body class="publications-page publication-detail analysis-detail">
+</head><body class="publications-page publication-detail editorial-site">
 <a class="skip-link" href="#main">Skip to content</a>
 ${header}
-<main id="main">
-<article class="analysis-article">
-<header class="analysis-masthead container">
-<p class="analysis-institution">Displacement Policy</p>
-<p class="eyebrow">Analysis <span aria-hidden="true">|</span> <time datetime="${p.publishedDate}">${esc(p.date)}</time></p>
-<h1>${esc(p.title)}</h1>
-<p class="analysis-subtitle">${esc(p.subtitle)}</p>
-<p class="analysis-byline"><a href="/samuel-cheung">${esc(p.author)}</a> <span aria-hidden="true">|</span> ${esc(p.authorDesignation)}</p>
-<a class="publication-download" href="${p.pdf}" download>Download PDF</a>
+<main id="main" tabindex="-1">
+<article aria-labelledby="page-title">
+<header class="editorial-mast">
+  <div class="container">
+    <p class="editorial-kicker">Analysis</p>
+    <h1 id="page-title" class="editorial-page-title">${esc(p.title)}</h1>
+    <p class="editorial-deck editorial-publication-subtitle">${esc(p.subtitle)}</p>
+    <div class="editorial-article-byline"><strong><a href="/samuel-cheung">${esc(p.author)}</a></strong><span>${esc(p.authorDesignation)}</span><time datetime="${p.publishedDate}">${esc(p.date)}</time></div>
+    <div class="editorial-actions"><a class="editorial-link editorial-primary-action" href="${p.pdf}" download>Download PDF</a></div>
+  </div>
 </header>
-<div class="analysis-body container">
-${paragraphs(body.intro)}
-${body.reflections.map((r, i) => `<section aria-labelledby="reflection-${i + 1}"><h2 id="reflection-${i + 1}">${esc(r.heading)}</h2>${paragraphs(r.paragraphs)}</section>`).join('\n')}
-${body.note ? `<p class="analysis-note">${esc(body.note)}</p>` : ''}
-<a class="publication-back-link" href="/publications">Back to Publications</a>
+<div class="container editorial-detail-layout">
+  <div class="editorial-reading">
+    ${paragraphs(body.intro)}
+    ${body.reflections.map((r, i) => `<section class="editorial-reflection" aria-labelledby="reflection-${i + 1}"><h2 id="reflection-${i + 1}">${esc(r.heading.replace(/\.+$/, ''))}</h2>${paragraphs(r.paragraphs)}</section>`).join('\n')}
+${body.note ? `    <p class="editorial-analysis-note">${esc(body.note)}</p>\n` : ''}  </div>
+  <aside class="editorial-detail-aside" aria-label="Publication information">
+    <p class="editorial-meta">Displacement Policy</p>
+    <a class="editorial-link" href="/publications">Back to Publications</a>
+  </aside>
 </div></article></main>
 ${footer}`);
 }
 
 let listing = await read('publications.html');
-const cards = analyses.map(p => `<article class="publication-card publication-visual-card">
-<a class="publication-image-link" href="${p.href}"><img class="publication-image" src="${p.image}" alt="${esc(p.imageAlt)}" width="${p.imageWidth || 1200}" height="${p.imageHeight || 630}" loading="lazy" decoding="async"/></a>
-<div class="publication-card-content"><p class="publication-number">Analysis</p><h3 class="publication-title"><a href="${p.href}">${esc(p.title)}</a></h3><p class="publication-subtitle">${esc(p.summary)}</p><p><time datetime="${p.publishedDate}">${esc(p.date)}</time></p><div class="publication-links"><a class="text-link" href="${p.href}">Read analysis</a></div></div></article>`).join('\n');
+const cards = analyses.map(p => `<article class="editorial-entry${analyses.length === 1 ? ' editorial-single' : ''}">
+  <p class="editorial-kicker">Analysis · <time datetime="${p.publishedDate}">${esc(p.date)}</time></p>
+  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${p.href}">${esc(p.title.replace(/\.+$/, ''))}</a></h3>
+  <p class="editorial-deck editorial-publication-subtitle">${esc(p.subtitle)}</p>
+  <p class="editorial-summary">${esc(p.summary)}</p>
+  <a class="editorial-link" href="${p.href}">Read analysis <span aria-hidden="true">→</span></a>
+</article>`).join('\n');
 listing = listing.replace(/<!-- analysis:start -->[\s\S]*?<!-- analysis:end -->/, `<!-- analysis:start -->
-<section class="section section-paper analysis-list-section" aria-labelledby="analysis-title"><div class="container publications-column">
-<h2 id="analysis-title" class="section-title">Analysis</h2><p class="publication-series-intro">Independent analysis and timely reflections connecting displacement governance with wider developments in public policy, development finance and institutional practice.</p>
-<div class="publication-visual-grid publication-grid">${cards}</div></div></section>
+<section class="container editorial-library-section" aria-labelledby="analysis-title">
+  <h2 id="analysis-title" class="editorial-section-title">Analysis</h2>
+  <p class="editorial-summary">Independent analysis and timely reflections connecting displacement governance with wider developments in public policy, development finance and institutional practice.</p>
+  ${analyses.length > 1 ? `<div class="editorial-grid">${cards}</div>` : cards}
+</section>
 <!-- analysis:end -->`);
 listing = listing.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/, (_, open, json, close) => {
   const schema = JSON.parse(json);
