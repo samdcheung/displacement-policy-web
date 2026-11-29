@@ -183,7 +183,7 @@ function renderPerspectiveEntry(item) {
     ? `<a href="/samuel-cheung">${esc(item.author)}</a>`
     : esc(item.author);
   return `<article class="editorial-entry" data-perspective-slug="${esc(item.slug)}">
-  <p class="editorial-kicker">${esc(item.category)} · <time datetime="${esc(item.publishedDate)}">${esc(item.publicationDate)}</time></p>
+  <p class="editorial-kicker">${esc(item.category)}</p>
   <h2 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h2>
   <p class="editorial-byline"><strong>${author}</strong><span>${esc(item.affiliation)}</span></p>
   <p class="editorial-summary">${esc(item.standfirst)}</p>
