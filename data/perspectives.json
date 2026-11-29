@@ -22,7 +22,8 @@
         "socialImage":  "/images/perspectives/stop-funding-the-emergency-start-financing-inclusion.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  true
+        "featured":  true,
+        "related": ["states-are-the-solution-not-the-problem"]
     },
     {
         "slug":  "states-are-the-solution-not-the-problem",
@@ -47,7 +48,8 @@
         "socialImage":  "/images/perspectives/states-are-the-solution-not-the-problem.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  false
+        "featured":  false,
+        "related": ["the-system-we-forgot-we-were-building", "stop-funding-the-emergency-start-financing-inclusion"]
     },
     {
         "slug":  "the-system-we-forgot-we-were-building",
@@ -72,7 +74,8 @@
         "socialImage":  "/images/perspectives/the-system-we-forgot-we-were-building.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  false
+        "featured":  false,
+        "related": ["states-are-the-solution-not-the-problem", "when-protection-leadership-is-not-enough"]
     },
     {
         "slug":  "when-protection-leadership-is-not-enough",
@@ -97,7 +100,8 @@
         "socialImage":  "/images/perspectives/when-protection-leadership-is-not-enough.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  false
+        "featured":  false,
+        "related": ["humanitarian-policy-reform-and-displacement-governance", "problem-no-one-owns"]
     },
     {
         "slug":  "humanitarian-policy-reform-and-displacement-governance",
@@ -122,7 +126,8 @@
         "socialImage":  "/images/perspectives/humanitarian-policy-reform-and-displacement-governance.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  false
+        "featured":  false,
+        "related": ["problem-no-one-owns", "when-protection-leadership-is-not-enough"]
     },
     {
         "slug":  "problem-no-one-owns",
@@ -147,6 +152,7 @@
         "socialImage":  "/images/perspectives/problem-no-one-owns.png",
         "socialTitle":  null,
         "socialDescription":  null,
-        "featured":  false
+        "featured":  false,
+        "related": ["humanitarian-policy-reform-and-displacement-governance", "when-protection-leadership-is-not-enough"]
     }
 ]

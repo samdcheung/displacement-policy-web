@@ -168,8 +168,39 @@ const highlights = [
 ];
 const perspectives = JSON.parse(await read('data/perspectives.json'))
   .filter(item => item.published !== false && item.status !== 'draft' && item.status !== 'unpublished')
-  .sort((a, b) => b.publishedDate.localeCompare(a.publishedDate))
-  .slice(0, 3);
+  .sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
+
+function renderPerspectiveEntry(item) {
+  const author = item.author === 'Samuel Cheung'
+    ? `<a href="/samuel-cheung">${esc(item.author)}</a>`
+    : esc(item.author);
+  return `<article class="editorial-entry" data-perspective-slug="${esc(item.slug)}">
+  <p class="editorial-kicker">${esc(item.category)} · <time datetime="${esc(item.publishedDate)}">${esc(item.publicationDate)}</time></p>
+  <h3 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h3>
+  <p class="editorial-byline"><strong>${author}</strong><span>${esc(item.affiliation)}</span></p>
+  <p class="editorial-summary">${esc(item.standfirst)}</p>
+</article>`;
+}
+
+const perspectiveIndex = replaceSection(await read('perspectives.html'), 'perspective-essays', `<div class="editorial-grid">
+${indentMarkup(perspectives.map(renderPerspectiveEntry).join('\n'), '  ')}
+</div>`);
+await write('perspectives.html', perspectiveIndex);
+await write('perspectives/index.html', perspectiveIndex);
+
+const perspectivesBySlug = new Map(perspectives.map(item => [item.slug, item]));
+for (const item of perspectives.filter(item => item.related)) {
+  const related = item.related.map(slug => perspectivesBySlug.get(slug)).filter(Boolean);
+  const links = related.map(entry => `    <li><a class="editorial-link" href="${esc(entry.href)}">${displayTitle(entry)}</a></li>`).join('\n');
+  const section = related.length ? `<section class="editorial-related perspective-related" aria-labelledby="related-perspectives-title">
+  <h2 id="related-perspectives-title">Related perspectives</h2>
+  <ul>
+${links}
+  </ul>
+</section>` : '';
+  const path = `${item.href.slice(1)}.html`;
+  await write(path, replaceSection(await read(path), 'related-perspectives', section));
+}
 
 let home = await read('index.html');
 home = replaceSection(home, 'featured-publication', `
@@ -190,7 +221,7 @@ home = replaceSection(home, 'research-highlights', highlights.map(([item, label]
   ${readLink(item, label)}
 </article>`).join('\n'));
 
-home = replaceSection(home, 'latest-perspectives', perspectives.map(item => `<article class="editorial-article">
+home = replaceSection(home, 'latest-perspectives', perspectives.slice(0, 3).map(item => `<article class="editorial-article">
   <p class="editorial-byline"><strong>${esc(item.author)}</strong><span>${esc(item.affiliation)}</span></p>
   <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
   <p class="editorial-summary">${esc(item.standfirst)}</p>

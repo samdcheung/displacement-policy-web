@@ -249,22 +249,28 @@
   max-width: var(--editorial-measure);
 }
 
-.editorial-perspective-feature {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  align-items: start;
+.perspectives-page .editorial-mast .editorial-page-title {
+  text-wrap: balance;
 }
 
-.editorial-perspective-feature > :first-child {
-  border-left: 2px solid var(--bronze);
-  padding-left: 17px;
+.perspectives-essays {
+  padding-top: 0;
 }
 
-.editorial-perspective-feature .editorial-byline {
-  margin-bottom: 0;
+.perspectives-essays .editorial-title-link {
+  text-decoration-color: var(--bronze);
+  text-decoration-thickness: 1px;
 }
 
-.editorial-perspective-feature .editorial-byline strong {
-  font-size: 1rem;
+.editorial-contribute {
+  border-top: 1px solid var(--line);
+  padding-block: 22px var(--editorial-space);
+}
+
+.editorial-contribute .editorial-summary a {
+  color: var(--atlantic);
+  text-decoration-color: var(--bronze-dark);
+  text-underline-offset: 0.15em;
 }
 
 .editorial-actions {
@@ -420,7 +426,7 @@
   padding-block: var(--editorial-space);
 }
 
-.editorial-site .editorial-essay-inner :is(.perspective-essay, .author-footer, .back-link) {
+.editorial-site .editorial-essay-inner :is(.perspective-essay, .author-footer, .back-link, .perspective-related) {
   width: 100%;
   max-width: var(--editorial-measure);
   margin-inline: 0;
@@ -443,9 +449,30 @@
   margin-inline: 0;
 }
 
-.editorial-site .article-header-meta {
+.perspective-index-link a {
+  display: inline-block;
+  padding-block: 5px;
+  color: inherit;
+  text-decoration-color: var(--bronze);
+  text-underline-offset: 0.25em;
+}
+
+.perspective-article-page.editorial-site .article-header-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  max-width: var(--editorial-measure);
+  gap: 8px 20px;
   margin-top: 22px;
   padding-top: 14px;
+}
+
+.perspective-article-page.editorial-site .article-meta {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .editorial-site .author-footer .author-footer-photo {
@@ -517,5 +544,9 @@
   .editorial-index-nav,
   .editorial-actions {
     column-gap: 12px;
+  }
+
+  .perspective-article-page.editorial-site .article-header-meta {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

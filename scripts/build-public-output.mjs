@@ -68,9 +68,7 @@ async function publicRouteExists(routePath) {
 function removeUnpublishedPerspectiveFromHtml(html, item) {
   const slug = escapeRegExp(item.slug);
   const articlePattern = new RegExp(`<article\\b[^>]*\\bdata-perspective-slug="${slug}"[^>]*>[\\s\\S]*?<\\/article>\\s*`, "g");
-  let nextHtml = html
-    .replace(articlePattern, "")
-    .replace(/<section class="editorial-band" aria-labelledby="featured-perspective-title">\s*<\/section>\s*/, "");
+  let nextHtml = html.replace(articlePattern, "");
 
   nextHtml = nextHtml.replace(
     /(<script type="application\/json" id="perspectives-data">\s*)([\s\S]*?)(\s*<\/script>)/,
