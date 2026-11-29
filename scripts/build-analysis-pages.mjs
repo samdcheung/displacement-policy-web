@@ -94,11 +94,62 @@ listing = listing.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/
 await write('publications.html', listing);
 await write('publications/index.html', listing);
 
+function findPublication(slug) {
+  const publication = published.find(item => item.slug === slug);
+  if (!publication) throw new Error(`Homepage publication is missing or unpublished: ${slug}`);
+  return publication;
+}
+
+const displayTitle = item => esc(item.title.replace(/\.+$/, ''));
+const publicationLabel = item => `${esc(item.type)} · <time datetime="${esc(item.publishedDate)}">${esc(item.date)}</time>`;
+const readLink = (item, label) => `<a class="editorial-link" href="${esc(item.href)}" aria-labelledby="${esc(item.slug)}-link ${esc(item.slug)}-title"><span id="${esc(item.slug)}-link">${label}</span> <span aria-hidden="true">→</span></a>`;
+
+const featured = findPublication('climate-finance-and-displacement');
+const highlights = [
+  [findPublication('displacement-and-the-future-of-development-finance'), 'Read analysis'],
+  [findPublication('financing-displacement-governance'), 'Read the brief']
+];
+const perspectives = JSON.parse(await read('data/perspectives.json'))
+  .filter(item => item.published !== false && item.status !== 'draft' && item.status !== 'unpublished')
+  .sort((a, b) => b.publishedDate.localeCompare(a.publishedDate))
+  .slice(0, 3);
+
 let home = await read('index.html');
-const latest = published.slice(0, 3).map(p => `<article class="home-output-row home-publication-output">
-${p.image ? `<a class="home-output-thumb home-publication-thumb" href="${p.href}" aria-label="View publication: ${esc(p.title)}"><img src="${p.image}" alt="${esc(p.imageAlt || p.title)}" width="${p.imageWidth || 1200}" height="${p.imageHeight || 630}" loading="lazy" decoding="async"/></a>` : `<span class="home-output-thumb home-publication-thumb" aria-hidden="true" style="aspect-ratio:1672 / 941;background:var(--paper)"></span>`}
-<div class="home-output-copy"><p class="home-output-kicker">${esc(p.type)}</p><h3><a href="${p.href}">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p><p class="home-output-meta">${esc(p.date)}</p><a class="text-link" href="${p.href}">${p.type === 'Analysis' ? 'Read analysis' : 'View publication'}</a></div></article>`).join('\n');
-home = home.replace(/<!-- latest-publications:start -->[\s\S]*?<!-- latest-publications:end -->/, `<!-- latest-publications:start --><div class="home-output-list home-publication-list" data-source="/data/publications.json" data-limit="3" data-filter="published">${latest}</div><!-- latest-publications:end -->`);
+function replaceHomeSection(name, content) {
+  const section = new RegExp(`^( +)(<!-- ${name}:start -->)[\\s\\S]*?<!-- ${name}:end -->`, 'm');
+  if (!section.test(home)) throw new Error(`Missing homepage markers: ${name}`);
+  home = home.replace(section, (_, indent, start) => [
+    indent + start,
+    ...content.trim().split('\n'),
+    `<!-- ${name}:end -->`
+  ].join(`\n${indent}`));
+}
+
+replaceHomeSection('featured-publication', `
+<article class="editorial-feature">
+  <img class="editorial-feature-art" src="${esc(featured.image)}" alt="" width="${featured.imageWidth}" height="${featured.imageHeight}" decoding="async" fetchpriority="high">
+  <div>
+    <p class="editorial-kicker">${publicationLabel(featured)}</p>
+    <h2 id="${esc(featured.slug)}-title">${displayTitle(featured)}</h2>
+    <p class="editorial-subtitle">${esc(featured.subtitle)}</p>
+    ${readLink(featured, 'Read the brief')}
+  </div>
+</article>`);
+
+replaceHomeSection('research-highlights', highlights.map(([item, label]) => `<article class="editorial-article">
+  <p class="editorial-kicker">${publicationLabel(item)}</p>
+  <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
+  <p class="editorial-summary">${esc(item.summary)}</p>
+  ${readLink(item, label)}
+</article>`).join('\n'));
+
+replaceHomeSection('latest-perspectives', perspectives.map(item => `<article class="editorial-article">
+  <p class="editorial-byline"><strong>${esc(item.author)}</strong><span>${esc(item.affiliation)}</span></p>
+  <h3 id="${esc(item.slug)}-title">${displayTitle(item)}</h3>
+  <p class="editorial-summary">${esc(item.standfirst)}</p>
+  ${readLink(item, 'Read perspective')}
+</article>`).join('\n'));
+
 await write('index.html', home);
 let sitemap = await read('sitemap.xml');
 for (const p of analyses) if (!sitemap.includes(`<loc>${origin + p.href}</loc>`)) sitemap = sitemap.replace('</urlset>', `  <url><loc>${origin + p.href}</loc></url>\n</urlset>`);

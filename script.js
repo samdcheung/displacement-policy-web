@@ -15,9 +15,11 @@ if (navToggle && siteNav) {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && siteNav.classList.contains("is-open")) {
+      const focusInNav = siteNav.contains(document.activeElement);
       siteNav.classList.remove("is-open");
       navToggle.setAttribute("aria-expanded", "false");
+      if (focusInNav) navToggle.focus();
     }
   });
 

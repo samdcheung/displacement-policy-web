@@ -3373,7 +3373,8 @@ body.perspective-article-page .author-footer-copy > :first-child {
 .research-page #reform-pathways,
 .research-page #policy-application,
 .research-page #flagship-research-programme,
-.research-page #research-outputs {
+.research-page #research-outputs,
+.research-page .research-area-card h3[id] {
   scroll-margin-top: 110px;
 }
 
