@@ -1,0 +1,170 @@
+.mapping-page .mapping-project-hero {
+  min-height: 0 !important;
+  padding-block: clamp(34px, 5.5vw, 78px) !important;
+  background:
+    linear-gradient(90deg, rgba(8, 47, 63, .97), rgba(8, 47, 63, .84) 48%, rgba(8, 47, 63, .15)),
+    url("/assets/images/southeast-asia-mapping-hero-20260707.png") center / cover no-repeat !important;
+}
+
+.mapping-page.mapping-subpage .mapping-project-hero {
+  padding-block: clamp(20px, 3vw, 38px) !important;
+}
+
+.mapping-page .mapping-project-hero .mapping-hero-column {
+  max-width: 1200px;
+}
+
+.mapping-page .mapping-project-hero .eyebrow {
+  margin-bottom: 10px;
+  color: var(--bronze-soft);
+  font-size: .72rem;
+  letter-spacing: .11em;
+}
+
+.mapping-page .mapping-project-hero h1 {
+  max-width: 19ch !important;
+  font-size: clamp(2.125rem, 4.5vw, 4rem) !important;
+  letter-spacing: -.035em;
+}
+
+.mapping-page.mapping-subpage .mapping-project-hero h1 {
+  max-width: 32ch !important;
+  font-size: clamp(1.65rem, 3vw, 2.5rem) !important;
+}
+
+.mapping-page .mapping-project-hero .subtitle {
+  max-width: 58ch !important;
+}
+
+.mapping-page .mapping-shell {
+  padding: 0;
+}
+
+.mapping-page .mapping-control-surface,
+.mapping-page .mapping-summary,
+.mapping-page .mapping-country-dashboard {
+  border: 0;
+  border-block: 1px solid var(--line);
+  padding: clamp(16px, 2.4vw, 28px) 0;
+  background: transparent;
+}
+
+.mapping-page .mapping-control-surface {
+  gap: 16px;
+}
+
+.mapping-page .mapping-filter-grid label {
+  min-width: 0;
+  align-content: start;
+}
+
+.mapping-page .mapping-filter-grid label span,
+.mapping-page .mapping-panel .eyebrow,
+.mapping-page .mapping-summary .eyebrow,
+.mapping-page .mapping-country-dashboard .eyebrow {
+  color: var(--bronze-dark);
+  font-weight: 700;
+  letter-spacing: .09em;
+}
+
+.mapping-page :is(.mapping-search input, .mapping-select, .mode-switch button) {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background-color: var(--white);
+}
+
+.mapping-page .mode-switch button.is-active {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.mapping-page .mode-switch button:not(.is-active):hover {
+  border-color: var(--atlantic);
+  color: var(--atlantic);
+}
+
+.mapping-page :is(.mapping-panel h2, .mapping-section-title, .mapping-summary h2, .mapping-country-dashboard h2, .reference-panel h2) {
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 2.7vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+
+.mapping-page.mapping-subpage .mapping-panel:first-child h2 {
+  max-width: 28ch;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.mapping-page :is(.mapping-panel, .reference-panel) {
+  margin-bottom: clamp(22px, 4vw, 44px);
+}
+
+.mapping-page :is(.mapping-panel > p, .reference-item > p) {
+  max-width: var(--editorial-measure);
+}
+
+.mapping-page .mapping-panel + :is(.mapping-panel, .reference-panel) {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(18px, 3vw, 30px);
+}
+
+.mapping-page .mapping-panel .mapping-search {
+  max-width: var(--editorial-measure);
+  margin-top: 18px;
+}
+
+.mapping-page .mapping-diagnostic-item,
+.mapping-page .mapping-record-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 16px 0 0;
+  background: transparent;
+}
+
+.mapping-page :is(.mapping-record-title, .mapping-diagnostic-item h3, .mapping-country-heading) {
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.mapping-page .mapping-record-title {
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+}
+
+.mapping-page .mapping-record-country {
+  color: var(--muted);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.mapping-page .mapping-tag {
+  padding-block: 2px;
+  border-radius: 0;
+}
+
+.mapping-page .reference-list > li {
+  overflow-wrap: anywhere;
+}
+
+.mapping-page .reference-list > li:not(.reference-item) {
+  border-top: 1px solid var(--line);
+  padding-block: 14px;
+}
+
+.mapping-page :is(.mapping-record-link, .mapping-footer-links a, .mapping-panel a, .reference-list a) {
+  color: var(--atlantic);
+  text-decoration-color: var(--bronze);
+  text-underline-offset: .22em;
+}
+
+.mapping-page .mapping-record-title a {
+  color: inherit;
+}
+
+@media (max-width: 720px) {
+  .mapping-page .mapping-project-hero {
+    background-position: 65% center !important;
+  }
+}

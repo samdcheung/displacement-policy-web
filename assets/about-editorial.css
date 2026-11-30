@@ -15,6 +15,31 @@
   margin-bottom: 0;
 }
 
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 56px);
+}
+
+.about-brand-art {
+  position: relative;
+  width: min(100%, 380px);
+  aspect-ratio: 1.08;
+  overflow: hidden;
+}
+
+.about-brand-art img {
+  /* Show only the artwork at the right of the existing brand banner. */
+  position: absolute;
+  top: -31%;
+  right: 0;
+  width: 285%;
+  max-width: none;
+  height: auto;
+}
+
+
 .about-section {
   border-top: 1px solid var(--line);
   padding-block: clamp(26px, 3.5vw, 48px);
@@ -64,6 +89,7 @@
 }
 
 @media (max-width: 700px) {
+  .about-intro,
   .about-section-split {
     grid-template-columns: minmax(0, 1fr);
   }
