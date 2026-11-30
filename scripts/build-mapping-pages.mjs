@@ -1,4 +1,4 @@
-﻿import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -38,8 +38,8 @@ function metaTags({ title, description = pageDescription, path, type = "website"
   return `<title>${esc(title)} | Displacement Policy</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow"><link rel="canonical" href="${esc(canonical)}"><meta property="og:title" content="${esc(title)} | Displacement Policy"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="${type}"><meta property="og:url" content="${esc(url)}"><meta property="og:site_name" content="Displacement Policy"><meta property="og:image" content="${socialImage}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)} | Displacement Policy"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${socialImage}">`;
 }
 
-function documentShell({ title, description, path, canonicalPath, body, extraHead = "", current = "mapping" }) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${metaTags({ title, description, path, canonicalPath })}<link rel="preconnect" href="https://f.convertkit.com"><link rel="preconnect" href="https://app.kit.com"><link rel="icon" href="/assets/brand/dp-favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css">${mappingStyles()}${extraHead}</head><body class="mapping-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="Displacement Policy home"><img src="/assets/brand/dp-logo-primary.svg" alt="Displacement Policy" width="420" height="180" decoding="async"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="sr-only">Toggle navigation</span></button><nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="/research">Research</a><a href="/mapping"${current === "mapping" ? " aria-current=\"page\"" : ""}>Mapping</a><a href="/perspectives">Perspectives</a><a href="/publications">Publications</a><a href="/about">About</a></nav></div></header><main id="main">${body}</main><div id="footer-placeholder"></div><script>fetch('/footer.html').then(response=>response.text()).then(html=>{document.getElementById('footer-placeholder').innerHTML=html}).catch(()=>{});</script><script src="/script.js"></script></body></html>`;
+function documentShell({ title, description, path, canonicalPath, body, extraHead = "", current = "mapping", landing = false }) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${metaTags({ title, description, path, canonicalPath })}<link rel="preconnect" href="https://f.convertkit.com"><link rel="preconnect" href="https://app.kit.com"><link rel="icon" href="/assets/brand/dp-favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css">${mappingStyles()}${extraHead}</head><body class="mapping-page${landing ? ' editorial-site mapping-landing' : ''}"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="Displacement Policy home"><img src="/assets/brand/dp-logo-primary.svg" alt="Displacement Policy" width="420" height="180" decoding="async"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="sr-only">Toggle navigation</span></button><nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="/research">Research</a><a href="/mapping"${current === "mapping" ? " aria-current=\"page\"" : ""}>Mapping</a><a href="/perspectives">Perspectives</a><a href="/publications">Publications</a><a href="/about">About</a></nav></div></header><main id="main"${landing ? ' tabindex="-1"' : ''}>${body}</main><div id="footer-placeholder"></div><script>fetch('/footer.html').then(response=>response.text()).then(html=>{document.getElementById('footer-placeholder').innerHTML=html}).catch(()=>{});</script><script src="/script.js"></script></body></html>`;
 }
 
 function mappingStyles() {
@@ -71,9 +71,41 @@ function referenceList(references, heading = "References and instruments") {
 
 function landingPage(records, references, profiles) {
   const data = { records, references, profiles };
-  const extraHead = `<script id="mapping-data" type="application/json">${jsonForHtml(data)}</script>`;
-  const body = `${hero()}<section class="section section-compact" aria-labelledby="mapping-tool-title"><div class="container mapping-shell"><div class="mapping-control-surface"><div class="mapping-search"><input type="search" data-search placeholder="Search countries, systems, institutions, policies or cases" aria-label="Search countries, systems, institutions, policies or cases"></div><div class="mode-switch" aria-label="Mapping route"><button type="button" data-mode="country" class="is-active">By country</button><button type="button" data-mode="publicSystem">By public system</button></div><div class="mapping-filter-grid"><label><span>Country</span><select class="mapping-select" data-country></select></label><label><span>Public system</span><select class="mapping-select" data-system></select></label><label><span>Displacement context</span><select class="mapping-select" data-context></select></label><label><span>Instrument / response type</span><select class="mapping-select" data-instrument></select></label></div></div><div data-output></div><div class="mapping-footer-links"><a href="/mapping/references/">Browse references and instruments</a><a href="/mapping/methodology/">Methodology</a></div></div></section><script>${clientScript()}</script>`;
-  return documentShell({ title: `${pageTitle} | Mapping`, description: pageDescription, path: "/mapping", canonicalPath: "/mapping", body, extraHead });
+  const extraHead = `<link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/mapping-landing.css"><script id="mapping-data" type="application/json">${jsonForHtml(data)}</script>`;
+  const body = `<section class="mapping-landing-hero" aria-labelledby="mapping-title">
+  <div class="container">
+    <p class="editorial-kicker">Mapping</p>
+    <h1 class="editorial-page-title" id="mapping-title">${esc(pageTitle)}</h1>
+    <p class="editorial-deck">${esc(pageDescription)}</p>
+  </div>
+</section>
+<section class="container mapping-shell" aria-labelledby="mapping-tool-title">
+  <div class="mapping-tool-head">
+    <h2 class="editorial-section-title" id="mapping-tool-title">Explore the mapping</h2>
+    <nav class="mapping-resource-links" aria-label="Mapping resources">
+      <a class="editorial-link" href="/mapping/references/">Browse references and instruments</a>
+      <a class="editorial-link" href="/mapping/methodology/">Methodology</a>
+    </nav>
+  </div>
+  <div class="mapping-control-surface">
+    <div class="mapping-search">
+      <input type="search" data-search placeholder="Search countries, systems, institutions, policies or cases" aria-label="Search countries, systems, institutions, policies or cases">
+    </div>
+    <div class="mode-switch" role="group" aria-label="Mapping route">
+      <button type="button" data-mode="country" class="is-active">By country</button>
+      <button type="button" data-mode="publicSystem">By public system</button>
+    </div>
+    <div class="mapping-filter-grid">
+      <label><span>Country</span><select class="mapping-select" data-country></select></label>
+      <label><span>Public system</span><select class="mapping-select" data-system></select></label>
+      <label><span>Displacement context</span><select class="mapping-select" data-context></select></label>
+      <label><span>Instrument / response type</span><select class="mapping-select" data-instrument></select></label>
+    </div>
+  </div>
+  <div data-output></div>
+</section>
+<script>${clientScript()}</script>`;
+  return documentShell({ title: `${pageTitle} | Mapping`, description: pageDescription, path: "/mapping", canonicalPath: "/mapping", body, extraHead, landing: true });
 }
 
 function clientScript() {
