@@ -939,34 +939,50 @@ h3 {
   content: none;
 }
 .footer-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  padding: 18px 0 14px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  align-items: start;
+  gap: clamp(24px, 5vw, 64px);
+  padding-block: 28px 24px;
 }
-.footer-brand-compact {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
+
 .footer-brand-compact img {
-  width: 32px;
-  height: 32px;
-}
-.footer-brand-compact strong {
   display: block;
-  color: var(--white);
-  font-size: 0.95rem;
+  width: 168px;
+  height: auto;
 }
-.footer-brand-compact p {
-  margin: 2px 0 0;
-  color: rgba(255, 255, 255, 0.70);
+
+.footer-description {
+  max-width: 38ch;
+  margin: 10px 0 8px;
+  font-size: 0.9rem;
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
   font-size: 0.84rem;
+  font-weight: var(--weight-label);
 }
-.footer-contact { margin: 6px 0 0; font-size: 0.84rem; }
-.footer-contact a { color: rgba(255, 255, 255, 0.82); text-decoration: none; }
-.footer-contact a:hover { color: var(--white); text-decoration: underline; }
+
+.site-footer :is(.footer-contact, .footer-bottom-compact) a:hover {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.footer-contact a {
+  color: inherit;
+  text-decoration-color: var(--bronze-soft);
+  text-underline-offset: 0.2em;
+}
+
+.site-footer :focus-visible {
+  outline: 2px solid var(--bronze-soft);
+  outline-offset: 3px;
+}
+
 .footer-subscribe-inline {
   display: flex;
   gap: 8px;
@@ -995,7 +1011,7 @@ h3 {
   align-items: center;
   gap: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 10px 0 16px;
+  padding-block: 14px 18px;
 }
 .footer-bottom-compact nav {
   display: flex;
@@ -1005,7 +1021,7 @@ h3 {
 .footer-bottom-compact nav a {
   color: rgba(255, 255, 255, 0.86);
   font-size: 0.85rem;
-  font-weight: 650;
+  font-weight: var(--weight-label);
   text-decoration: none;
 }
 .footer-bottom-compact p {
@@ -1088,7 +1104,6 @@ h3 {
   .hero-copy-inner { margin-left: 0; padding: 1.45rem 1.25rem 1.7rem; }
   .hero-copy h1 { font-size: clamp(1.85rem, 8.5vw, 2.65rem); }
   .hero-lead { font-size: 1.05rem; line-height: 1.55; }
-  .footer-top,
   .footer-bottom-compact { flex-direction: column; align-items: flex-start; }
   .footer-subscribe-inline { width: 100%; }
   .footer-subscribe-inline input { flex: 1; width: auto; }
@@ -1755,28 +1770,19 @@ h3 {
    Footer subscribe form
    ========================================== */
 
-.footer-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4rem;
-}
-
-.footer-brand-compact {
-  flex: 1 1 auto;
-}
-
-.footer-subscribe-kit {
-  flex: 0 0 420px;
-  max-width: 420px;
-  width: 100%;
+.footer-subscribe-title {
+  margin: 0 0 6px;
+  color: var(--white);
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 2.2vw, 1.9rem);
+  font-weight: var(--weight-section);
+  line-height: 1.1;
 }
 
 .footer-subscribe-text {
-  margin: 0 0 0.55rem;
+  margin: 0 0 12px;
   font-size: 0.9rem;
-  line-height: 1.4;
-  color: rgba(255,255,255,0.72);
+  line-height: 1.45;
 }
 
 .footer-subscribe-kit .formkit-form {
@@ -1793,14 +1799,15 @@ h3 {
 
 .footer-subscribe-kit .formkit-field {
   flex: 1 1 auto !important;
+  min-width: 0;
   margin: 0 !important;
 }
 
 .footer-subscribe-kit .formkit-input {
   width: 100% !important;
-  height: 42px !important;
+  height: 44px !important;
   padding: 0 0.85rem !important;
-  border: 1px solid rgba(255,255,255,0.22) !important;
+  border: 1px solid rgba(255,255,255,0.5) !important;
   border-radius: 0 !important;
   background: rgba(255,255,255,0.08) !important;
   color: #ffffff !important;
@@ -1814,7 +1821,7 @@ h3 {
 
 .footer-subscribe-kit .formkit-submit {
   flex: 0 0 auto !important;
-  height: 42px !important;
+  height: 44px !important;
   margin: 0 !important;
   padding: 0 1rem !important;
   border: none !important;
@@ -1835,34 +1842,16 @@ h3 {
   display: none !important;
 }
 
-.site-footer-compact {
-  padding-top: 1.25rem;
-  padding-bottom: 1rem;
-}
-
-.footer-brand-compact p {
-  margin-bottom: 0;
-}
-
 @media (max-width: 760px) {
   .footer-top {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding-block: 24px 20px;
   }
 
   .footer-subscribe-kit {
-    flex: 1 1 auto;
-    max-width: 100%;
-  }
-
-  .footer-subscribe-kit .formkit-fields {
-    flex-direction: column !important;
-    align-items: stretch !important;
-  }
-
-  .footer-subscribe-kit .formkit-submit {
-    width: 100% !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 18px;
   }
 }
 
