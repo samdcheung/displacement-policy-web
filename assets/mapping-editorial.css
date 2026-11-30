@@ -67,6 +67,10 @@
   letter-spacing: .09em;
 }
 
+.mapping-page .mapping-filter-grid label span {
+  font-weight: 600;
+}
+
 .mapping-page :is(.mapping-search input, .mapping-select, .mode-switch button) {
   min-width: 0;
   border: 1px solid var(--line);
@@ -88,13 +92,14 @@
 .mapping-page :is(.mapping-panel h2, .mapping-section-title, .mapping-summary h2, .mapping-country-dashboard h2, .reference-panel h2) {
   font-family: var(--serif);
   font-size: clamp(1.65rem, 2.7vw, 2.4rem);
-  font-weight: 400;
+  font-weight: var(--weight-section);
   line-height: 1.12;
   letter-spacing: -.025em;
 }
 
 .mapping-page.mapping-subpage .mapping-panel:first-child h2 {
   max-width: 28ch;
+  font-weight: var(--weight-title);
   font-size: clamp(2rem, 4vw, 3.4rem);
 }
 
@@ -126,14 +131,16 @@
 
 .mapping-page :is(.mapping-record-title, .mapping-diagnostic-item h3, .mapping-country-heading) {
   color: var(--ink);
-  font-weight: 400;
+  font-weight: var(--weight-section);
 }
 
 .mapping-page .mapping-record-title {
+  font-weight: var(--weight-title);
   font-size: clamp(1.25rem, 2vw, 1.55rem);
 }
 
 .mapping-page .mapping-record-country {
+  font-weight: var(--weight-label);
   color: var(--muted);
   line-height: 1.45;
   overflow-wrap: anywhere;
