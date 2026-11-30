@@ -2,22 +2,22 @@
 
 ## Approved
 
-- The homepage is recoverable from commit `0d6227a`, including the displacement contexts and public systems strip.
-- The approved homepage and Publications library and detail templates are together at commit `2fea51b` on `redesign/editorial-homepage`.
+- The approved homepage and Publications library and detail templates are together at commit `2fea51b` on `redesign/editorial-homepage`. The homepage scope strip is also recoverable at `0d6227a`.
+- The approved Perspectives landing page and article templates are together at `7b067f0`. Dates appear on the individual articles.
+- The approved Research Agenda landing page is at `2d6a07d`. The Analytical Framework and About keep their existing templates.
 
-## Perspectives preview
+## Mapping
 
-The index keeps its existing title and introduction. The three external contributions lead in an equally weighted grid without an added section label. The three original essays appear as linked titles under Earlier essays. The homepage features external contributors only. The build generates both index URLs from the existing Perspectives catalog.
+The redesigned website uses the production Mapping layout and explorer. Mapping-specific redesign is deferred to a separate research and development phase. The editorial experiment is recoverable at `6592904`, the separate Mapping UI branch at `4643c6d`, and the private pilot branch at `27ccafb`. The separate branches remain independent of the website redesign.
 
-Article pages share a reading layout with the original contributor details, biographies, article text, notices, metadata, and links. The article header links back to the index. Curated related essays appear after the biography when the suggested contributions are published.
+## Release preview
 
-- [Perspectives index](http://127.0.0.1:8147/perspectives)
-- [Representative article](http://127.0.0.1:8147/perspectives/stop-funding-the-emergency-start-financing-inclusion)
+- [Homepage](http://127.0.0.1:8147/)
+- [Research Agenda](http://127.0.0.1:8147/research)
+- [Publications](http://127.0.0.1:8147/publications)
+- [Perspectives](http://127.0.0.1:8147/perspectives)
+- [Governance Mapping](http://127.0.0.1:8147/mapping)
 
-## Validation
+The production-mode build passed. Browser checks against the built output covered 11 routes at 390, 768 and 1440 px, including Mapping search, browsing modes, reset, evidence links and shared keyboard navigation. The restored Mapping HTML matches the deployed production page byte for byte.
 
-The production build and browser checks passed at five widths from 320 to 1440 px. The homepage, Publications index, and Brief 6 detail rendered pixel-identically to the approved commit at 390, 768, and 1440 px. Content checks verified all six articles, their biographies and metadata, and both Perspectives index routes. An isolated catalog test confirmed that new published essays enter the grid and drafts are excluded from the index and related links.
-
-## Review boundary
-
-Perspectives is awaiting visual approval. Research, Governance Mapping, and About remain outside this review. No merge or production deployment has occurred.
+The default branch and production remain at their existing release state. Release preparation takes place on the redesign branch.
