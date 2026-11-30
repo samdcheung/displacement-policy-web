@@ -199,12 +199,9 @@
   max-width: var(--editorial-measure);
 }
 
-#research-outputs.research-block {
-  border-top: 1px solid var(--line);
-}
-
-#research-outputs .research-links {
-  margin-top: 6px;
+#policy-application .editorial-item-title {
+  margin-block: 24px 8px;
+  color: var(--ink);
 }
 
 @media (max-width: 820px) {
