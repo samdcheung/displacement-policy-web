@@ -22,4 +22,4 @@ The redesigned website uses the production Mapping layout and explorer. Mapping-
 
 The production-mode build passed. Browser checks against the built output covered 11 routes at 390, 768 and 1440 px, including Mapping search, browsing modes, reset, evidence links and shared keyboard navigation. The restored Mapping HTML matches the deployed production page byte for byte.
 
-The default branch and production remain at their existing release state. Release preparation takes place on the redesign branch.
+The editorial release was prepared on the redesign branch for deployment through the production branch.
