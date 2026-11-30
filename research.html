@@ -26,6 +26,8 @@
 <link href="https://app.kit.com" rel="preconnect"/>
 <link href="/assets/brand/dp-favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/styles.css" rel="stylesheet"/>
+<link href="/assets/editorial.css" rel="stylesheet"/>
+<link href="/assets/research-landing.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,50 +48,9 @@
 }
 </script>
 
-<style>
-/* Research agenda architecture visual */
-.research-page .research-architecture-section {
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.research-page .research-architecture-figure {
-  margin: clamp(2rem, 4vw, 3rem) 0 0;
-}
-
-.research-page .research-architecture-scroll {
-  width: 100%;
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-  scrollbar-width: thin;
-}
-
-.research-page .research-architecture-scroll img {
-  display: block;
-  width: 100%;
-  min-width: 900px;
-  height: auto;
-  border: 1px solid var(--line);
-  background: var(--paper);
-}
-
-.research-page .research-architecture-figure figcaption {
-  max-width: 72ch;
-  margin-top: 0.9rem;
-  color: var(--muted);
-  font-size: 0.92rem;
-  line-height: 1.55;
-}
-
-@media (max-width: 760px) {
-  .research-page .research-architecture-scroll img {
-    min-width: 820px;
-  }
-}
-</style>
 
 </head>
-<body class="research-page">
+<body class="editorial-site research-landing">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="container header-inner">
@@ -111,218 +72,222 @@
 </nav>
 </div>
 </header>
-<main id="main">
-<section aria-labelledby="page-title" class="editorial-masthead research-masthead">
-<div class="container editorial-column">
-<p class="eyebrow">Research Agenda</p>
-<h1 id="page-title">Governing Displacement</h1>
-<p class="subtitle">How responsibility for displaced populations is assigned, financed and sustained across institutions and public systems.</p>
-</div>
-</section>
+<main id="main" tabindex="-1">
+  <section class="container editorial-mast research-landing-hero" aria-labelledby="page-title">
+    <div>
+      <h1 class="editorial-page-title" id="page-title">Governing displacement</h1>
+      <p class="editorial-deck">How responsibility for displaced populations is assigned, financed and sustained across institutions and public systems</p>
+    </div>
+    <div class="research-body-copy">
+      <p>Displacement is experienced across legal categories, territorial jurisdictions and time, while governance is organised through bounded mandates, administrative systems and financing arrangements. Protection, eligibility, services and resources do not necessarily follow people as their circumstances change.</p>
+      <p>Displacement Policy examines where these arrangements create discontinuities in protection and responsibility, why they persist, and how institutional and fiscal reform can support sustainable inclusion. The research connects displacement governance with public administration, political economy, development policy and finance.</p>
+    </div>
+  </section>
 
-<section class="section section-paper research-section research-proposition" aria-label="Research proposition">
-<div class="container research-column">
-<div class="prose">
-<p>Displacement is experienced as a continuum, while governance is organised through fixed legal categories, territorial jurisdictions, institutional mandates and financing arrangements.</p>
-<p>The result is often institutional discontinuity. Responsibility, eligibility, data, services and financing fail to move with people as they cross borders, jurisdictions, administrative categories and phases of displacement.</p>
-<p>Displacement Policy develops research, comparative evidence and policy frameworks to understand these fault lines &mdash; and to identify how responsibility and protection can be sustained more effectively over time.</p>
-</div>
-</div>
-</section>
+  <nav class="container research-jump" aria-label="On this page">
+    <a class="editorial-link" href="#scope-of-application">Scope of application</a>
+    <a class="editorial-link" href="#analytical-framework">Analytical framework</a>
+    <a class="editorial-link" href="#areas-of-research">Areas of research</a>
+    <a class="editorial-link" href="#regional-evidence-base">Comparative evidence</a>
+    <a class="editorial-link" href="#policy-application">Policy application</a>
+  </nav>
 
-<section class="section section-paper research-section research-framework-summary" id="analytical-framework" aria-labelledby="framework-title">
-<div class="container research-wide-column">
-<div class="research-section-heading">
-<h2 id="framework-title">Analytical Framework</h2>
-<div class="prose">
-<p>Displacement Policy&rsquo;s research is organised around three connected analytical lenses: the displacement continuum, sustainable inclusion and political economy.</p>
-</div>
-</div>
-<div class="framework-summary-grid">
-<article class="framework-summary-card">
-<h3>The Displacement Continuum</h3>
-<p>Provides a governance diagnostic by identifying where institutional responsibility breaks down as people move across legal categories, jurisdictions, public systems and phases of displacement.</p>
-</article>
-<article class="framework-summary-card">
-<h3>Sustainable Inclusion</h3>
-<p>Examines how displacement-related functions and access can be sustained through ordinary institutions and public systems where legitimate and feasible, including the institutional, fiscal and administrative arrangements required for continuity.</p>
-</article>
-<article class="framework-summary-card">
-<h3>Political Economy</h3>
-<p>Examines why institutional discontinuities persist, how interests and incentives shape the terms of inclusion, and what forms of reform are politically, institutionally and fiscally feasible.</p>
-</article>
-</div>
-<div class="prose">
-<p>Together, these lenses move analysis from identifying where responsibility breaks down to examining what continuity would require and under what conditions reform can be sustained.</p>
-</div>
-<p class="section-action"><a class="text-link" href="/research/framework">Explore the Analytical Framework &rarr;</a></p>
-<figure class="research-architecture-figure">
-<div class="research-architecture-scroll" role="region" aria-label="Research agenda architecture diagram" tabindex="0">
-<img
-  src="/assets/images/research-agenda-architecture.svg"
-  alt="Diagram showing the Displacement Continuum, Sustainable Inclusion and Political Economy as analytical lenses informing five applied research areas: Public Systems and Social Protection, Public Finance and Displacement, Development, Infrastructure and Displacement, Climate, Disasters and Mobility, and Legal Status, Territory and Multilevel Governance."
-  loading="lazy"
-  decoding="async"
-/>
-</div>
-</figure>
-</div>
-</section>
+  <section class="container research-block" id="scope-of-application" tabindex="-1" aria-labelledby="scope-title">
+    <div class="research-section-heading">
+      <h2 class="editorial-section-title" id="scope-title">Scope of application</h2>
+      <p class="editorial-summary">Distinct legal and institutional contexts raise related questions of continuity and responsibility.</p>
+    </div>
+    <div class="research-scope-grid">
+      <article>
+        <h3 class="editorial-item-title">Refugee protection and inclusion</h3>
+        <p>Asylum, employment access, self-reliance, inclusion in national systems and continuing responsibility in refugee-hosting states.</p>
+      </article>
+      <article>
+        <h3 class="editorial-item-title">Internal displacement and durable solutions</h3>
+        <p>Protection, return, local integration and settlement elsewhere, including national and subnational public responsibilities.</p>
+      </article>
+      <article>
+        <h3 class="editorial-item-title">Climate and disaster mobility</h3>
+        <p>Disaster displacement, climate-related movement, adaptation, planned relocation and receiving-area capacity.</p>
+      </article>
+      <article>
+        <h3 class="editorial-item-title">Development-induced displacement</h3>
+        <p>Infrastructure, safeguards, resettlement, livelihood restoration and public responsibilities beyond projects.</p>
+      </article>
+    </div>
+    <p class="research-scope-note">These overlapping contexts also intersect with migration governance, statelessness and broader systems of population mobility.</p>
+  </section>
 
-<section class="section section-muted research-section research-areas-section" id="areas-of-research" aria-labelledby="areas-title">
-<div class="container research-wide-column">
-<div class="research-section-heading">
-<h2 id="areas-title">Areas of Applied Research</h2>
-<div class="prose">
-<p>The analytical framework is applied to major public policy questions relevant to displacement. Each research area examines a distinct institutional and policy problem while contributing to the wider Governing Displacement research agenda.</p>
-<p>The framework is applicable across different governance systems and forms of displacement. Refugee hosting, conflict-induced internal displacement, disaster and climate mobility, and development-induced displacement create different configurations of institutional responsibility, fiscal capacity, territorial authority and international cost-sharing. This variation provides a basis for examining which governance constraints recur across displacement and which are specific to particular political, institutional or fiscal contexts.</p>
-</div>
-</div>
-<div class="research-areas-grid">
-<article class="research-area-card">
-<h3 id="public-systems-and-social-protection">Public Systems and Social Protection</h3>
-<div class="prose">
-<p class="research-area-lead">Examining whether ordinary public systems can respond not only to shocks, but to mobility.</p>
-<p>Research focuses on how social protection, health, education, civil registration and other public systems can maintain access as people move across jurisdictions, administrative categories and phases of displacement.</p>
-<p>Key questions include portability of benefits, eligibility across jurisdictions, interoperable registries, identification, duration-sensitive support and the relationship between humanitarian assistance and national systems.</p>
-<p>The wider question is whether systems designed around stable populations and fixed administrative categories can maintain protection and access as people move.</p>
-<p class="research-meta"><strong>Relevant to:</strong> social protection, humanitarian policy, health and education systems, civil registration, digital public infrastructure and public service delivery.</p>
-</div>
-</article>
-<article class="research-area-card">
-<h3 id="public-finance-and-displacement">Public Finance and Displacement</h3>
-<div class="prose">
-<p class="research-area-lead">Examining how displacement-related responsibilities and expenditure are recognised, allocated and sustained through public and sovereign fiscal systems.</p>
-<p>Displacement-related expenditure is often financed as exceptional or temporary even when its consequences become recurrent.</p>
-<p>Research focuses on the fiscal architecture underlying displacement: national and subnational budgets, intergovernmental transfers, medium-term expenditure arrangements, contingency financing and other mechanisms through which displacement-related costs and responsibilities are distributed and sustained over time.</p>
-<p>A central challenge is the recurrent obligation problem: how expenditure initially financed as temporary or exceptional becomes a continuing public responsibility, and how that responsibility can be reflected in ordinary fiscal systems without assuming that all associated costs must ultimately become domestic.</p>
-<p>The research examines how fiscal systems reproduce categorical, temporal and territorial fault lines; how budget and financing arrangements shape incentives for inclusion; and how displacement-related pressures interact with fiscal space and sovereign resilience.</p>
-<p>Research also examines how different fiscal and institutional constraints require different financing responses &mdash; and how the choice of sector, instrument, financing terms and results should follow from that diagnosis.</p>
-<p>A particular focus is the relationship between <strong>governance architecture and fiscal architecture</strong>: whether resources reach the institutions and jurisdictions carrying responsibility, how costs shift across levels of government, and how fiscal arrangements respond as displacement changes in scale, location or duration.</p>
-<p class="research-meta"><strong>Relevant to:</strong> public finance, fiscal policy, sovereign finance, intergovernmental fiscal systems, development finance, multilateral development banks and humanitarian financing.</p>
-</div>
-</article>
-<article class="research-area-card">
-<h3 id="development-infrastructure-and-displacement">Development, Infrastructure and Displacement</h3>
-<div class="prose">
-<p class="research-area-lead">Development investments can generate displacement while also shaping the institutions that respond to it.</p>
-<p>This area examines how infrastructure finance, environmental and social safeguards and development-bank operations connect project-based displacement responses with longer-term public responsibility.</p>
-<p>The focus extends beyond compensation and project compliance to the institutions that sustain responsibility after project closure: public services, social protection, local government, financing and continuing support for affected populations.</p>
-<p>A central question is what happens when project obligations end but displacement-related vulnerability continues.</p>
-<p class="research-meta"><strong>Relevant to:</strong> multilateral development banks, infrastructure finance, environmental and social safeguards, development-induced displacement, public investment and country programming.</p>
-</div>
-</article>
-<article class="research-area-card">
-<h3 id="climate-disasters-and-mobility">Climate, Disasters and Mobility</h3>
-<div class="prose">
-<p class="research-area-lead">Climate change and disasters increasingly expose the limitations of systems designed around temporary shocks and fixed populations.</p>
-<p>This area examines disaster and climate displacement as one application of the wider Governing Displacement framework. Research considers how disaster risk management, adaptive social protection, anticipatory action, planned relocation, adaptation and resilience financing connect with the institutions responsible for people before, during and after movement.</p>
-<p>A particular focus is the relationship between emerging legal and policy approaches to avert, minimise and address displacement and the public systems and financing arrangements required to implement them. This includes how responsibilities and expenditure change across emergency response, recovery, relocation and longer-term inclusion; how receiving areas absorb population movement; and how temporary or exceptional interventions connect with sustained institutional responsibility.</p>
-<p>The wider question is how climate and disaster governance can address mobility without creating new categorical, territorial or temporal discontinuities.</p>
-<p class="research-meta"><strong>Relevant to:</strong> climate mobility, disaster risk reduction, adaptation, resilience, anticipatory action, planned relocation and loss and damage.</p>
-</div>
-</article>
-<article class="research-area-card">
-<h3 id="legal-status-territory-and-multilevel-governance">Legal Status, Territory and Multilevel Governance</h3>
-<div class="prose">
-<p class="research-area-lead">Examining how responsibility is maintained when displacement crosses legal, territorial and institutional boundaries.</p>
-<p>Displacement can move people across legal statuses, administrative jurisdictions, territorial authorities and cross-border frameworks through which responsibility is assigned differently.</p>
-<p>Research focuses on how responsibility is allocated and transferred across local, national and regional institutions; how legal protection interacts with administrative systems; and how public functions are maintained as people move between jurisdictions or where authority and territorial reach are fragmented or contested.</p>
-<p>The research also examines where sector-specific or administrative forms of inclusion may be possible when comprehensive legal-status reform is politically constrained, and where reliance on ordinary public systems may itself be limited by institutional capacity, protection concerns, legitimacy or territorial control.</p>
-<p>The wider question is how responsibility can remain identifiable and workable when the legal, territorial or institutional architecture through which it is normally organised does not align with the realities of displacement.</p>
-<p class="research-meta"><strong>Relevant to:</strong> refugee and IDP protection, migration governance, statelessness, territorial and multilevel governance, local government, regional institutions, legal policy and public administration.</p>
-</div>
-</article>
-</div>
-</div>
-</section>
+  <section class="editorial-band" id="analytical-framework" tabindex="-1" aria-labelledby="framework-title">
+    <div class="container research-block">
+      <div class="research-section-heading">
+        <h2 class="editorial-section-title" id="framework-title">Analytical framework</h2>
+        <p class="editorial-summary">Three complementary lenses inform the research agenda.</p>
+      </div>
+      <div class="research-lens-grid">
+        <article class="research-lens">
+          <img src="/assets/images/research/lens-continuum.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+          <p class="editorial-kicker">Governance diagnostic</p>
+          <h3 class="editorial-item-title">Displacement Continuum</h3>
+          <p>Identifies where responsibility, protection, eligibility and access become discontinuous as people move across categories, jurisdictions and time.</p>
+        </article>
+        <article class="research-lens">
+          <img src="/assets/images/research/lens-inclusion.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+          <p class="editorial-kicker">Direction of reform</p>
+          <h3 class="editorial-item-title">Sustainable Inclusion</h3>
+          <p>Examines how institutions, public systems and financing arrangements can sustain protection and responsibility over time.</p>
+        </article>
+        <article class="research-lens">
+          <img src="/assets/images/research/lens-political-economy.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+          <p class="editorial-kicker">Conditions for reform</p>
+          <h3 class="editorial-item-title">Political Economy</h3>
+          <p>Examines why fragmentation persists and how interests, incentives and fiscal constraints shape the possibilities for reform.</p>
+        </article>
+      </div>
+      <a class="editorial-link" href="/research/framework">Explore the analytical framework <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-<section class="section section-paper research-section research-flagship-section" id="flagship-research-programme" aria-labelledby="flagship-title">
-<div class="container research-column">
-<p class="eyebrow">FLAGSHIP RESEARCH PROGRAMME</p>
-<h2 id="flagship-title">Financing Displacement Governance</h2>
-<div class="prose">
-<p><strong>Financing Displacement Governance is a cross-cutting research programme spanning the applied research areas.</strong></p>
-<p>Displacement is often framed as a problem of insufficient financing. The underlying challenge is more fundamental: how displacement changes public functions, institutional responsibilities and expenditure, where the resulting fiscal and institutional constraints arise, and what financing is intended to accomplish in response.</p>
-<p>The programme examines the wider financing architecture of displacement governance: how responsibilities and costs are distributed across national and subnational governments, public systems, humanitarian actors and international financing; how those arrangements change as people move or displacement becomes prolonged; and how exceptional or externally supported responses connect with ordinary institutions and budgets over time.</p>
-<p>The research starts from fiscal and institutional diagnosis rather than from a financing instrument. It asks which public or protection functions are affected by displacement; which institutions actually carry responsibility and expenditure; where fiscal capacity, territorial allocation, institutional rules, volatility or recurrent financing constrain the response; and what combination of institutional change and financing may be required.</p>
-<p>The objective is to connect that diagnosis with existing public, development, sovereign, humanitarian, climate and disaster-financing arrangements rather than assume that displacement requires a separate financing architecture. The programme connects public finance with social protection, infrastructure and development investment, climate and disaster financing, humanitarian transitions and multilevel governance, and is designed for application across different displacement settings.</p>
-<p class="research-meta"><strong>Relevant to:</strong> public finance, development finance, sovereign fiscal policy, multilateral development banks, climate and disaster finance, social protection, local government finance and humanitarian financing.</p>
-</div>
-</div>
-</section>
+  <section class="container research-block" id="areas-of-research" tabindex="-1" aria-labelledby="areas-title">
+    <div class="research-section-heading">
+      <h2 class="editorial-section-title" id="areas-title">Areas of research</h2>
+      <p class="editorial-summary">Five connected areas apply the framework to distinct institutional and policy questions.</p>
+    </div>
+    <article class="research-area">
+      <img src="/assets/images/research/area-public-systems.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+      <div>
+        <p class="editorial-kicker" aria-hidden="true">01</p>
+        <h3 class="editorial-item-title" id="public-systems-and-social-protection" tabindex="-1">Public Systems and Social Protection</h3>
+        <p class="research-question">Can public systems respond to mobility as well as shocks?</p>
+      </div>
+      <div class="research-area-copy">
+        <p>This research examines how social protection, health, education, labour-market institutions, civil registration and other public systems sustain access as populations move across jurisdictions, administrative categories and phases of displacement.</p>
+        <details>
+          <summary aria-label="Research focus: Public Systems and Social Protection">Research focus</summary>
+          <div class="research-focus-copy">
+            <p>It focuses on eligibility, documentation, interoperable registries, portability, horizontal integration, duration-sensitive support and the capacity of public services to respond to changing needs. It considers how formal inclusion and refugee self-reliance policies translate into effective access, and how humanitarian assistance relates to ordinary public systems.</p>
 
-<section class="section section-muted research-section research-mapping-section" id="regional-evidence-base" aria-labelledby="evidence-title">
-<div class="container research-column">
-<h2 id="evidence-title">Regional Evidence Base</h2>
-<h3>Southeast Asia Governance Mapping</h3>
-<div class="prose">
-<p>Displacement Policy&rsquo;s research agenda is global in scope. Southeast Asia provides its initial regional evidence base and a comparative setting in which to examine broader questions about displacement governance.</p>
-<p>The Southeast Asia Governance Mapping examines how countries across the region organise responsibility for displacement through laws, institutions, public systems and policy instruments.</p>
-<p>Southeast Asia provides a particularly valuable setting for this work. States combine significant administrative capacity and increasingly sophisticated systems for social protection, disaster management, migration governance and public service delivery with diverse legal and political approaches to refugees, internal displacement, statelessness, disasters and mobility.</p>
-<p>The mapping identifies where responsibility is assigned, where it becomes fragmented, and how governance systems respond as people move across legal categories, territorial jurisdictions and phases of displacement.</p>
-<p>Its purpose is not simply to catalogue policies. It provides an empirical base for comparative research on institutional continuity, sustainable inclusion, public finance and political economy, while generating propositions that can be examined and developed in other regions.</p>
-<p class="section-action"><a class="text-link" href="/mapping">Explore the Southeast Asia Governance Mapping &rarr;</a></p>
-</div>
-</div>
-</section>
+          </div>
+        </details>
+        <p class="research-relevance"><strong>Relevant to:</strong> Social protection, humanitarian policy, health, education, employment, civil registration, digital public infrastructure and public service delivery.</p>
+      </div>
+    </article>
+    <article class="research-area">
+      <img src="/assets/images/research/area-public-finance.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+      <div>
+        <p class="editorial-kicker" aria-hidden="true">02</p>
+        <h3 class="editorial-item-title" id="public-finance-and-displacement" tabindex="-1">Public Finance and Displacement</h3>
+        <p class="research-question">What fiscal and financing arrangements make sustainable displacement governance possible?</p>
+      </div>
+      <div class="research-area-copy">
+        <p>This research examines how public responsibilities are recognised, allocated and financed through domestic public finance, sovereign finance and international financial cooperation. Movement can change the timing, location and distribution of expenditure and fiscal risk.</p>
+        <details>
+          <summary aria-label="Research focus: Public Finance and Displacement">Research focus</summary>
+          <div class="research-focus-copy">
+            <p>It focuses on national and subnational budgets, transfers, debt constraints, recurrent obligations, contingency financing and sovereign resilience. It examines how different financing arrangements release or preserve fiscal space, finance institutional adaptation and sustain public responsibilities, including through international cost-sharing.</p>
+            <p>Research also considers how government priorities, institutional mandates, public-investment processes and financing terms shape the feasibility of public commitments.</p>
+            <p>Medium-term expenditure arrangements and budget rules affect whether funding reaches the institutions and jurisdictions that carry responsibility. The research examines how fiscal arrangements can reinforce categorical, temporal and territorial fault lines and shape the incentives for inclusion.</p>
+            <h4 id="flagship-title"><span id="flagship-research-programme">Financing Displacement Governance</span></h4>
+            <p>This cross-cutting programme starts by identifying affected public and protection functions, who actually carries responsibility and expenditure, and where fiscal, territorial or institutional constraints arise. It matches sectors, instruments, financing terms and intended results to those constraints, drawing on existing public, development, sovereign, humanitarian, climate and disaster-financing arrangements.</p>
+            <p class="research-links"><a class="editorial-link" href="/publications/financing-displacement-governance">Read Policy Brief No. 5 <span aria-hidden="true">→</span></a> <a class="editorial-link" href="/publications/fiscal-architecture-working-paper">Read the fiscal architecture working paper <span aria-hidden="true">→</span></a></p>
+          </div>
+        </details>
+        <p class="research-relevance"><strong>Relevant to:</strong> Public financial management, fiscal policy, sovereign and development finance, debt sustainability, refugee-hosting-state finance, fiscal decentralisation, multilateral development banks and humanitarian financing.</p>
+      </div>
+    </article>
+    <article class="research-area">
+      <img src="/assets/images/research/area-development.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+      <div>
+        <p class="editorial-kicker" aria-hidden="true">03</p>
+        <h3 class="editorial-item-title" id="development-infrastructure-and-displacement" tabindex="-1">Development, Infrastructure and Displacement</h3>
+        <p class="research-question">How can development operations sustain responsibility beyond individual projects?</p>
+      </div>
+      <div class="research-area-copy">
+        <p>Development investments can generate displacement while also strengthening the institutions required to prevent and respond to it. Research examines infrastructure finance, environmental and social safeguards, development-bank operations and public investment.</p>
+        <details>
+          <summary aria-label="Research focus: Development, Infrastructure and Displacement">Research focus</summary>
+          <div class="research-focus-copy">
+            <p>The focus extends beyond compensation and project compliance to livelihoods, services, social protection and local government after projects close. It also considers how displacement arising from conflict, disasters or other causes is incorporated into ordinary development programmes, including refugee inclusion and institutional reform.</p>
+            <p>It also examines how continuing support is financed when project obligations end and displacement-related vulnerability persists.</p>
+          </div>
+        </details>
+        <p class="research-relevance"><strong>Relevant to:</strong> Multilateral development banks, infrastructure finance, environmental and social safeguards, development-induced displacement, public investment and country programming.</p>
+      </div>
+    </article>
+    <article class="research-area">
+      <img src="/assets/images/research/area-climate.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+      <div>
+        <p class="editorial-kicker" aria-hidden="true">04</p>
+        <h3 class="editorial-item-title" id="climate-disasters-and-mobility" tabindex="-1">Climate, Disasters and Mobility</h3>
+        <p class="research-question">How can climate adaptation and financing systems sustain responsibility through population movement?</p>
+      </div>
+      <div class="research-area-copy">
+        <p>This research examines how disaster risk management, adaptive social protection, anticipatory action, planned mobility and climate adaptation can support protection and sustainable solutions before, during and after movement.</p>
+        <details>
+          <summary aria-label="Research focus: Climate, Disasters and Mobility">Research focus</summary>
+          <div class="research-focus-copy">
+            <p>Return, prolonged displacement, local integration and planned relocation may have different consequences for service demand, public expenditure and responsibility. Research considers the capacity of receiving institutions and how climate finance can sustain public functions beyond individual projects and payouts.</p>
+            <p>It also examines the relationship between domestic protection obligations and international financial responsibility, including adaptation, loss and damage and development financing.</p>
+            <p>Research considers how emerging legal and policy approaches to avert, minimise and address displacement translate into public systems and finance across emergency response, recovery and longer-term inclusion.</p>
+          </div>
+        </details>
+        <p class="research-relevance"><strong>Relevant to:</strong> Climate mobility, disaster displacement, disaster risk reduction, anticipatory action, adaptation, resilience, planned relocation, climate finance, loss and damage, international climate law.</p>
+      </div>
+    </article>
+    <article class="research-area">
+      <img src="/assets/images/research/area-institutional.svg" alt="" width="480" height="260" loading="lazy" decoding="async">
+      <div>
+        <p class="editorial-kicker" aria-hidden="true">05</p>
+        <h3 class="editorial-item-title" id="legal-status-territory-and-multilevel-governance" tabindex="-1">Legal Status, Territory and Multilevel Governance</h3>
+        <p class="research-question">How can responsibility be sustained across legal, institutional and territorial boundaries?</p>
+      </div>
+      <div class="research-area-copy">
+        <p>This research examines how rights, eligibility and responsibility are affected as people move between legal statuses, local jurisdictions, national systems and cross-border frameworks. It focuses on legal and regulatory reform, institutional mandates, allocation and transfer of responsibilities, territorial governance and regional cooperation.</p>
+        <details>
+          <summary aria-label="Research focus: Legal Status, Territory and Multilevel Governance">Research focus</summary>
+          <div class="research-focus-copy">
+            <p>Research considers how legal entitlements, including employment and service access, become effective institutional arrangements with adequate administrative and fiscal capacity. It also examines sector-specific and administrative forms of inclusion where comprehensive status reform is politically constrained, without treating them as substitutes for applicable protection obligations.</p>
+            <p>It also examines how public functions can be sustained where authority or territorial reach is fragmented or contested, and how institutional capacity, protection concerns and legitimacy affect the choice of arrangements.</p>
+          </div>
+        </details>
+        <p class="research-relevance"><strong>Relevant to:</strong> Refugee and asylum policy, internal displacement, migration governance, statelessness, local government, regional institutions, legal policy and public administration.</p>
+      </div>
+    </article>
+  </section>
 
-<section class="section section-paper research-section research-products-section" id="research-outputs" aria-labelledby="outputs-title">
-<div class="container research-wide-column">
-<div class="research-section-heading">
-<h2 id="outputs-title">Research Outputs and Collaboration</h2>
-<div class="prose">
-<p>The research agenda is advanced through a combination of independent research, comparative evidence, external perspectives and collaborative policy engagement.</p>
-</div>
-</div>
-<div class="research-products-list">
-<article class="research-product-item">
-<h3>Governing Displacement Policy Briefs</h3>
-<p>A cumulative series developing the institutional, public-system and financing architecture of displacement governance through focused policy propositions.</p>
-</article>
-<article class="research-product-item">
-<h3>Working Papers</h3>
-<p>Longer research developing conceptual, comparative, empirical or technical dimensions of displacement governance.</p>
-</article>
-<article class="research-product-item">
-<h3>Southeast Asia Governance Mapping</h3>
-<p>Regional comparative evidence on how displacement is governed across laws, institutions, public systems and policy instruments.</p>
-</article>
-<article class="research-product-item">
-<h3>Perspectives</h3>
-<p>Contributions from practitioners, policymakers and scholars bringing distinct institutional and disciplinary perspectives into the research agenda.</p>
-</article>
-<article class="research-product-item">
-<h3>Collaborative Research</h3>
-<p>Research developed with partners around specific governance, public-system, financing or institutional reform questions.</p>
-</article>
-<article class="research-product-item">
-<h3>Policy Dialogue and Convening</h3>
-<p>Expert discussions and collaborative policy processes designed to connect fields that are often treated separately, examine emerging ideas against practice and identify new directions for research.</p>
-</article>
-</div>
-</div>
-</section>
+  <section class="research-evidence" id="regional-evidence-base" tabindex="-1" aria-labelledby="evidence-title">
+    <div class="container research-block">
+      <div class="research-body-copy">
+        <p class="editorial-kicker">Comparative evidence</p>
+        <h2 class="editorial-section-title" id="evidence-title">Southeast Asia Governance Mapping</h2>
+        <p>The research agenda is global in scope. Southeast Asia provides its initial regional evidence base, with diverse approaches to displacement and significant variation in public systems, administrative capacity and fiscal decentralisation.</p>
+        <p>The mapping examines laws, institutions, public systems and policy instruments to identify how responsibility is assigned and sustained, supporting comparative analysis and propositions that can be tested in other settings.</p>
+        <a class="editorial-link" href="/mapping">Explore the governance mapping <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="/assets/images/southeast-asia-mapping-hero-20260707.png" alt="Illustrative map of Southeast Asia" width="1916" height="821" loading="lazy" decoding="async">
+    </div>
+  </section>
 
-<section class="section section-muted research-section" id="policy-application" aria-labelledby="application-title">
-<div class="container research-column">
-<h2 id="application-title">From Research to Policy Application</h2>
-<div class="prose">
-<p>Displacement Policy is developing a <strong>Displacement Governance Diagnostic</strong> that translates the research framework into a structured approach for identifying where institutional continuity breaks down and what would be required to sustain responsibility over time.</p>
-<p>Applied work could trace displacement trajectories and the public or protection functions they affect; identify how responsibility is formally assigned and where it is actually exercised; examine the institutional, political-economy, administrative, territorial and fiscal constraints shaping the response; and develop context-specific options for reform. Where financing is a material constraint, analysis could also examine where expenditure and fiscal responsibility fall, how existing financing arrangements affect institutional responses, and what forms of financing may be required to support feasible reform.</p>
-<p>The objective is not to prescribe standardised solutions. It is to connect research with practical reform questions:</p>
-<ul>
-<li>Where does governance fail to follow people?</li>
-<li>Why do those gaps persist?</li>
-<li>Where does responsibility actually sit, and which institutions are capable of carrying it?</li>
-<li>What institutional arrangements or reforms are politically, administratively and fiscally feasible?</li>
-<li>What resources, financing and forms of responsibility-sharing are required to sustain them?</li>
-</ul>
-<p>Depending on the context, applied work may therefore include institutional and system diagnostics, political-economy analysis, fiscal and financing analysis, comparative reform options and structured policy dialogue. These applications also generate evidence through which the wider Governing Displacement framework can be tested and refined.</p>
-<p>Such work may be developed with governments, development institutions, international organisations, researchers and practitioners while remaining grounded in Displacement Policy&rsquo;s independent research agenda.</p>
-</div>
-</div>
-</section>
+  <section class="container research-block" id="policy-application" tabindex="-1" aria-labelledby="application-title">
+    <h2 class="editorial-section-title" id="application-title">From research to policy application</h2>
+    <div class="research-body-copy research-reading">
+      <p>Displacement Policy connects conceptual research with comparative evidence and the practical challenges of institutional and fiscal reform.</p>
+      <p>Research examines how governance discontinuities can be identified, how public responsibilities and expenditure are distributed, and which institutional and financing arrangements could sustain protection and inclusion.</p>
+      <p>This includes comparative country and sectoral analysis, the development of institutional and fiscal diagnostics, and the examination of financing approaches within existing government and development-finance processes.</p>
+      <p>The objective is to support context-specific reform across displacement settings, drawing on the rights, needs and choices of affected populations and the political, administrative and fiscal conditions shaping public action. Where appropriate, this may include collaborative research, policy dialogue and convening.</p>
+    </div>
+  </section>
+
+  <section class="container research-block" id="research-outputs" tabindex="-1" aria-labelledby="outputs-title">
+    <h2 class="editorial-section-title" id="outputs-title">Research outputs</h2>
+    <div class="research-body-copy research-reading">
+      <p>The agenda is advanced through the Governing Displacement policy brief series, working papers, analysis, comparative governance mapping and collaborative research. Perspectives brings independent contributions into the wider policy debate.</p>
+    </div>
+    <div class="research-links">
+      <a class="editorial-link" href="/publications">Explore publications <span aria-hidden="true">→</span></a>
+      <a class="editorial-link" href="/perspectives">View Perspectives <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 </main>
 <div id="footer-placeholder"></div>
 <script>
