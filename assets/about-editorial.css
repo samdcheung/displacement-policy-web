@@ -1,0 +1,74 @@
+.about-mast {
+  padding-block: clamp(28px, 3.8vw, 48px);
+}
+
+.about-mast .editorial-page-title {
+  font-size: clamp(2.125rem, 4vw, 3.375rem);
+}
+
+.about-mast .editorial-reading {
+  margin-top: 18px;
+}
+
+.about-mast .editorial-reading p:last-child,
+.about-section .editorial-reading > p:last-child {
+  margin-bottom: 0;
+}
+
+.about-section {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(26px, 3.5vw, 48px);
+}
+
+.about-section-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 0 clamp(22px, 4vw, 56px);
+}
+
+.about-section-split h2 {
+  max-width: 18ch;
+}
+
+.biography-portrait {
+  display: block;
+  width: 96px;
+  height: auto;
+}
+
+.biography-facts {
+  margin: 16px 0 0;
+  color: var(--muted);
+}
+
+.biography-facts > div {
+  border-top: 1px solid var(--line);
+  padding-block: 12px;
+}
+
+.biography-facts dt {
+  margin-bottom: 4px;
+}
+
+.biography-facts dd {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.biography-publications {
+  max-width: var(--editorial-measure);
+}
+
+.biography-publications .editorial-title-link {
+  text-decoration-color: var(--bronze);
+}
+
+@media (max-width: 700px) {
+  .about-section-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-section-split h2 {
+    max-width: none;
+  }
+}
