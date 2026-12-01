@@ -21,7 +21,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
         return `<div class="mapping-view-head">
       <div class="container">
       <p class="eyebrow">${esc(eyebrow)}</p>
-      <h1>${esc(title)}</h1>
+      <h2>${esc(title)}</h2>
       <p>${esc(desc)}</p>
       </div>
       </div>`;

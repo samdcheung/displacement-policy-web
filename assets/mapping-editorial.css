@@ -199,15 +199,34 @@
   border-color: var(--bronze);
   color: var(--navy);
 }
-.mapping-library .mapping-project-hero {
-  padding-block: clamp(28px, 4vw, 54px) !important;
+.mapping-library .mapping-shared-masthead {
+  min-height: 136px !important;
+  padding-block: clamp(14px, 1.5vw, 18px) !important;
 }
-.mapping-library .mapping-project-hero h1 {
-  max-width: 27ch !important;
+.mapping-library .mapping-shared-masthead h1 {
+  max-width: none !important;
+  margin: 0 0 8px;
+  font-size: clamp(1.875rem, 4.1vw, 2.875rem) !important;
+  line-height: 1.08;
 }
-.mapping-library .mapping-project-hero .subtitle {
+.mapping-library .mapping-shared-masthead .subtitle {
   margin: 0;
-  max-width: 70ch !important;
+  max-width: none !important;
+  font-size: clamp(.9375rem, 1.4vw, 1.0625rem);
+  line-height: 1.45;
+}
+.mapping-landing .viewnav .container {
+  gap: clamp(4px, 1vw, 12px);
+}
+.mapping-landing .viewnav a {
+  min-height: 50px;
+  padding-inline: clamp(12px, 2vw, 22px);
+  border-bottom-width: 3px;
+  font-size: .9375rem;
+  font-weight: var(--weight-label);
+}
+.mapping-landing .viewnav a[aria-current="page"] {
+  background: var(--paper-deep);
 }
 .mapping-library .mapping-browse { padding-top: 22px; }
 .mapping-library .filters {
@@ -303,6 +322,11 @@
   color: var(--muted);
   scroll-margin-top: 16px;
   font-size: .9rem;
+}
+.mapping-library .resultsbar h2 {
+  margin: 0;
+  font: inherit;
+  font-weight: var(--weight-label);
 }
 .mapping-library .grid {
   display: grid;
@@ -409,11 +433,12 @@
   color: var(--ink);
 }
 .mapping-library .mapping-view-head { padding-top: 16px; }
-.mapping-library :is(.mapping-view-head h1, .detail-head h1) {
+.mapping-library :is(.mapping-view-head h2, .detail-head h1) {
   max-width: 32ch;
   font-size: clamp(1.9rem, 3.5vw, 2.8rem);
   line-height: 1.08;
 }
+.mapping-library .mapping-view-head h2 { font-weight: var(--weight-title); }
 .mapping-library :is(.mapping-view-head p, .detail-head p) { max-width: 70ch; }
 .mapping-library :is(.mapping-view-head, .detail-head) p:last-child { margin-bottom: 0; }
 .mapping-library :is(.mapping-view-head, .detail-head) .eyebrow { color: var(--bronze-dark); }
@@ -531,6 +556,20 @@
 }
 @media (max-width: 680px) {
   .mapping-library .controls.mapping-view-controls { grid-template-columns: minmax(0, 1fr); }
+  .mapping-landing .viewnav .container {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1.4fr 1.05fr;
+    gap: 0;
+    align-items: stretch;
+  }
+  .mapping-landing .viewnav a {
+    justify-content: center;
+    min-height: 48px;
+    padding: 6px 4px;
+    font-size: .875rem;
+    line-height: 1.2;
+    text-align: center;
+  }
 }
 @media (max-width: 520px) {
   .mapping-library :is(.fields, .controls) { grid-template-columns: minmax(0, 1fr); }

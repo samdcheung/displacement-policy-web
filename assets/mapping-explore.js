@@ -198,7 +198,17 @@ function showView() {
 
 document.querySelector(".viewnav").addEventListener("click", event => {
   const link = event.target.closest("a[data-view]");
-  if (link) link.search = location.search;
+  if (!link) return;
+  link.search = location.search;
+  if (link.dataset.view === "explore" && event.button === 0 &&
+      !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    if (location.hash) {
+      history.pushState(null, "", link.href);
+      showView();
+    }
+    window.scrollTo(0, 0);
+  }
 });
 window.addEventListener("hashchange", () => {
   const priorControl = document.activeElement;

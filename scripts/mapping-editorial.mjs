@@ -114,13 +114,13 @@ export function explorePage(data, { esc, documentShell, jsonForHtml }) {
   const catalog = [...data.entries, ...data.retained]
     .map(entry => `<li><a href="${entry.path}">${esc(entry.title)}</a></li>`).join("");
   const body = `<div class="mapping-library">
+    <section class="mapping-project-hero mapping-shared-masthead" aria-labelledby="mapping-title">
+      <div class="container mapping-hero-column">
+        <h1 id="mapping-title">Displacement Governance Mapping</h1><p class="subtitle">${subtitle}</p>
+      </div>
+    </section>
     ${mappingNavigation("explore")}
     <div id="overview">
-      <section class="mapping-project-hero" aria-labelledby="mapping-title">
-        <div class="container mapping-hero-column">
-          <h1 id="mapping-title">Displacement Governance Mapping</h1><p class="subtitle">${subtitle}</p>
-        </div>
-      </section>
       <div class="container mapping-browse">
         <section class="filters" aria-label="Search and filter entries">
           <div class="fields">
@@ -132,7 +132,7 @@ export function explorePage(data, { esc, documentShell, jsonForHtml }) {
           </div>
           <p class="note">Explore the <a href="/research/framework">Displacement Policy analytical framework</a> behind these themes.</p>
         </section>
-        <div class="resultsbar" id="results-top" tabindex="-1"><span id="count" aria-live="polite"></span>
+        <div class="resultsbar" id="results-top" tabindex="-1"><h2 id="count" aria-live="polite">Research entries</h2>
           <button type="button" id="reset" class="reset">Clear filters</button>
         </div>
         <p id="retained-note" class="note" hidden>Previously published entries without these classifications appear when the entry type, population, driver and theme filters are clear.</p>
