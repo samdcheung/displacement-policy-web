@@ -139,6 +139,11 @@ export function explorePage(data, { esc, documentShell, jsonForHtml }) {
         <div class="grid" id="results"></div>
         <nav id="pagination" class="pagination" aria-label="Mapping results pages" hidden></nav>
         <noscript><p>Enable JavaScript to use the Mapping filters and comparison views.</p></noscript>
+        <section class="sectionbox" aria-labelledby="about-mapping-title">
+          <h2 id="about-mapping-title">About the Mapping</h2>
+          <p>The Mapping focuses on Southeast Asia, drawing on international frameworks and experiences from other regions to support comparative analysis. Geographic and thematic coverage will expand in subsequent phases of the research programme.</p>
+          <p>We welcome feedback, suggestions for additional coverage and opportunities for research collaboration at <a href="mailto:info@displacementpolicy.org">info@displacementpolicy.org</a>.</p>
+        </section>
       </div>
     </div>
     <div id="insight" class="insight" hidden></div>
