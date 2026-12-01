@@ -33,15 +33,17 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
         return `<div class="related-inline">${ids.map(id => `<a href="${byId[id].path}">${esc(byId[id].title)}</a>`).join('')}</div>`;
     }
     const countryChoices = ['Philippines', 'Indonesia', 'Vietnam', 'Bangladesh'];
-    const systems = {
-        'Thailand-healthcare': 'Thailand — healthcare',
-        'Philippines-social-protection': 'Philippines — social protection',
-        'Thailand-employment': 'Thailand — employment',
-        'Thailand-education': 'Thailand — education',
-        'Malaysia-healthcare': 'Malaysia — healthcare',
-        'Singapore-healthcare': 'Singapore — healthcare',
-        'Bangladesh-social-protection': 'Bangladesh — social protection'
-    };
+    const systems = [
+        { route: 'Thailand-healthcare', country: 'Thailand', system: 'healthcare' },
+        { route: 'Philippines-social-protection', country: 'Philippines', system: 'social protection' },
+        { route: 'Thailand-employment', country: 'Thailand', system: 'employment' },
+        { route: 'Thailand-education', country: 'Thailand', system: 'education' },
+        { route: 'Malaysia-healthcare', country: 'Malaysia', system: 'healthcare' },
+        { route: 'Singapore-healthcare', country: 'Singapore', system: 'healthcare' },
+        { route: 'Bangladesh-social-protection', country: 'Bangladesh', system: 'social protection' }
+    ];
+    const systemCountries = [...new Set(systems.map(snapshot => snapshot.country))];
+    let systemFallback;
     let countryChoice;
     let systemChoice;
     let comparisonChoice;
@@ -70,26 +72,38 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <p>${esc(p.evaluation)}</p>${sourceLinks(p.docs)}${p.related ? relatedLinks(p.related) : ''}</div>
       </article>`).join('') || '<p>No projects in this selected inventory match the status.</p>';
     }
-    function chooser(label, id, values, current) {
-        const opt = v => `<option ${v === current ? 'selected' : ''}>${esc(v)}</option>`;
-        const external = v => v.startsWith('Bangladesh');
-        const grouped = `<optgroup label="Southeast Asia">${values.filter(v => !external(v)).map(opt).join('')}</optgroup><optgroup label="External comparator">${values.filter(external).map(opt).join('')}</optgroup>`;
-        return `<div class="controls">
-      <div>
-      <label for="${id}">${label}</label>
-      <select id="${id}">${grouped}</select>
-      </div>
-      </div>`;
+    function selectField(label, id, options) {
+        return `<div><label for="${id}">${label}</label>
+          <select id="${id}" aria-controls="mapping-research">${options}</select></div>`;
+    }
+    function option(value, label, current) {
+        return `<option value="${esc(value)}"${value === current ? " selected" : ""}>${esc(label)}</option>`;
+    }
+    function countrySelector(id, values, current) {
+        const groups = [
+            ['Southeast Asia', values.filter(country => country !== 'Bangladesh')],
+            ['External comparator', values.filter(country => country === 'Bangladesh')]
+        ];
+        const options = groups.filter(([, countries]) => countries.length).map(([label, countries]) =>
+            `<optgroup label="${label}">${countries.map(country => option(country, country, current)).join("")}</optgroup>`
+        ).join("");
+        return selectField("Country", id, options);
+    }
+    function systemTitle() {
+        return `${systemChoice.country} — ${systemChoice.system}`;
+    }
+    function systemControlLabel(system) {
+        return system[0].toUpperCase() + system.slice(1);
     }
     function countryProjects(c) {
         return ({ Philippines: useCases.projects, Indonesia: useCases.indonesiaProjects, Bangladesh: useCases.bangladeshProjects, Vietnam: useCases.vietnamProjects })[c] || [];
     }
     function renderNewCountry() {
-        const e = $('insight'), c = countryChoice, bd = c === 'Bangladesh', ps = countryProjects(c);
+        const e = $('mapping-research'), c = countryChoice, bd = c === 'Bangladesh', ps = countryProjects(c);
         const rows = bd ? useCases.bangladesh : useCases.vietnam;
         const ids = bd ? ['bangladesh-iso', 'bangladesh-help', 'bangladesh-registration', 'gcff'] : ['vietnam-resolution-120', 'mekong-delta-icr', 'mekong-delta-ieg', 'funding-futures'];
         const desc = bd ? 'How humanitarian assistance and development finance support refugee and host communities.' : 'How climate resilience, relocation responsibilities and development finance interact in the Mekong Delta.';
-        e.innerHTML = heroView((bd ? 'External comparator / ' : 'Countries / ') + c, c + ' — displacement financing', desc) + `<div class="container content">${chooser('Country', 'country-choice', countryChoices, c)}<p class="intro">Selected financing landscape, not a comprehensive national portfolio. Status reflects dated official listings or reports. ${bd ? 'Humanitarian requirements and development finance are different financial concepts.' : 'Adaptation finance and resettlement-related infrastructure are included for their governance relevance, not counted as dedicated displacement expenditure.'}</p>
+        e.innerHTML = heroView((bd ? 'External comparator / ' : 'Countries / ') + c, c + ' — displacement financing', desc) + `<div class="container content"><p class="intro">Selected financing landscape, not a comprehensive national portfolio. Status reflects dated official listings or reports. ${bd ? 'Humanitarian requirements and development finance are different financial concepts.' : 'Adaptation finance and resettlement-related infrastructure are included for their governance relevance, not counted as dedicated displacement expenditure.'}</p>
       <section class="sectionbox">
       <h2>${bd ? 'Humanitarian and domestic responsibilities' : 'Public finance and relocation responsibilities'}</h2>${dataRows(rows)}${relatedLinks(ids)}</section>
       <section class="sectionbox">
@@ -114,9 +128,9 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       </div>`;
     }
     function renderNewSystem() {
-        const e = $('insight'), work = systemChoice === 'Thailand — employment', rows = work ? useCases.employment : useCases.education;
+        const e = $('mapping-research'), work = systemChoice.system === 'employment', rows = work ? useCases.employment : useCases.education;
         const desc = work ? 'How temporary shelter refugees access employment, and how that connects to ordinary public institutions.' : 'How public schools and complementary learning centres provide education across legal and administrative categories.';
-        e.innerHTML = heroView('Public systems / Thailand', systemChoice, desc) + `<div class="container content">${chooser('Country and public system', 'system-choice', Object.values(systems), systemChoice)}<p class="intro">${work ? 'This snapshot covers the original shelter employment reform and reported developments through October 2026. It does not establish the latest permit rules for every population.' : 'This snapshot covers non-Thai and unregistered children, including the distinct arrangements for shelter residents. It is not a current entitlement guide.'}</p>
+        e.innerHTML = heroView('Public systems / Thailand', systemTitle(), desc) + `<div class="container content"><p class="intro">${work ? 'This snapshot covers the original shelter employment reform and reported developments through October 2026. It does not establish the latest permit rules for every population.' : 'This snapshot covers non-Thai and unregistered children, including the distinct arrangements for shelter residents. It is not a current entitlement guide.'}</p>
       <section class="sectionbox">
       <h2>How the system works</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
@@ -136,12 +150,12 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       </div>`;
     }
     function renderInsight(mode) {
-        const e = $('insight');
+        const e = $('mapping-research');
         if (mode === 'compare' && comparisonChoice === 'Migrant healthcare') {
             renderHealthComparison();
             return;
         }
-        if (mode === 'systems' && ['Malaysia — healthcare', 'Singapore — healthcare'].includes(systemChoice)) {
+        if (mode === 'systems' && ['Malaysia-healthcare', 'Singapore-healthcare'].includes(systemChoice.route)) {
             renderRegionalHealth();
             return;
         }
@@ -149,7 +163,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
             renderRefugeeComparison();
             return;
         }
-        if (mode === 'systems' && systemChoice === 'Bangladesh — social protection') {
+        if (mode === 'systems' && systemChoice.route === 'Bangladesh-social-protection') {
             renderBangladeshSystem();
             return;
         }
@@ -157,13 +171,13 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
             renderNewCountry();
             return;
         }
-        if (mode === 'systems' && ['Thailand — employment', 'Thailand — education'].includes(systemChoice)) {
+        if (mode === 'systems' && ['Thailand-employment', 'Thailand-education'].includes(systemChoice.route)) {
             renderNewSystem();
             return;
         }
         if (mode === 'countries' && countryChoice === 'Indonesia') {
             const ps = useCases.indonesiaProjects;
-            e.innerHTML = heroView('Countries / Indonesia', 'Indonesia — displacement financing', 'How national and regional budgets, disaster preparedness and reconstruction financing interact.') + `<div class="container content">${chooser('Country', 'country-choice', countryChoices, countryChoice)}<p class="intro">Selected financing overview, not a comprehensive national portfolio. The two operations below show different functions: reconstruction and financial preparedness. Status reflects the dated sources, not a live project feed.</p>
+            e.innerHTML = heroView('Countries / Indonesia', 'Indonesia — displacement financing', 'How national and regional budgets, disaster preparedness and reconstruction financing interact.') + `<div class="container content"><p class="intro">Selected financing overview, not a comprehensive national portfolio. The two operations below show different functions: reconstruction and financial preparedness. Status reflects the dated sources, not a live project feed.</p>
       <section class="sectionbox">
       <h2>Domestic public finance</h2>${dataRows(useCases.indonesia)}${relatedLinks(['indonesia-disaster-management-law', 'indonesia-disaster-risk-finance', 'palu-reconstruction'])}</section>
       <section class="sectionbox">
@@ -197,7 +211,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
             ;
         }
         else if (mode === 'countries') {
-            e.innerHTML = heroView('Countries / Philippines', 'Philippines — displacement financing', 'How domestic fiscal responsibilities and development finance interact across disaster recovery and conflict displacement.') + `<div class="container content">${chooser('Country', 'country-choice', countryChoices, countryChoice)}<p class="intro">This is a selected financing overview, not a national expenditure account or a comprehensive portfolio. Project status is drawn from the available project listings and dated reports.</p>
+            e.innerHTML = heroView('Countries / Philippines', 'Philippines — displacement financing', 'How domestic fiscal responsibilities and development finance interact across disaster recovery and conflict displacement.') + `<div class="container content"><p class="intro">This is a selected financing overview, not a national expenditure account or a comprehensive portfolio. Project status is drawn from the available project listings and dated reports.</p>
       <section class="sectionbox">
       <h2>Domestic public finance</h2>${dataRows(useCases.philippines)}${relatedLinks(['philippines-disaster-risk-reduction-management-act', 'marawi-compensation', 'philippines-4ps'])}</section>
       <section class="sectionbox">
@@ -230,8 +244,8 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       </div>`;
             ;
         }
-        else if (mode === 'systems' && systemChoice === 'Philippines — social protection') {
-            e.innerHTML = heroView('Public systems / Philippines', 'Philippines — social protection', 'How ordinary social assistance can respond to displacement-related shocks, and where coverage remains uncertain.') + `<div class="container content">${chooser('Country and public system', 'system-choice', Object.values(systems), systemChoice)}<p class="intro">This snapshot focuses on 4Ps, its eligibility, emergency adaptations and health insurance link. It is not a comprehensive inventory of social protection or a current entitlement guide.</p>
+        else if (mode === 'systems' && systemChoice.route === 'Philippines-social-protection') {
+            e.innerHTML = heroView('Public systems / Philippines', 'Philippines — social protection', 'How ordinary social assistance can respond to displacement-related shocks, and where coverage remains uncertain.') + `<div class="container content"><p class="intro">This snapshot focuses on 4Ps, its eligibility, emergency adaptations and health insurance link. It is not a comprehensive inventory of social protection or a current entitlement guide.</p>
       <section class="sectionbox">
       <h2>How the system works</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
@@ -252,7 +266,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
             ;
         }
         else if (mode === 'systems') {
-            e.innerHTML = heroView('Public systems / Thailand', 'Thailand — healthcare', 'A population-specific view of eligibility, service provision and financing, rather than a list of health-related documents.') + `<div class="container content">${chooser('Country and public system', 'system-choice', Object.values(systems), systemChoice)}<p class="intro">Thailand has a common public provider network but differentiated financing and eligibility pathways. This snapshot combines historical public-system research with developments reported in 2025–2026. It is not a comprehensive or current legal eligibility guide.</p>
+            e.innerHTML = heroView('Public systems / Thailand', 'Thailand — healthcare', 'How eligibility, service provision and financing vary by population.') + `<div class="container content"><p class="intro">Thailand has a common public provider network but differentiated financing and eligibility pathways. This snapshot combines historical public-system research with developments reported in 2025–2026. It is not a comprehensive or current legal eligibility guide.</p>
       <section class="sectionbox">
       <h2>How coverage works</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
@@ -276,11 +290,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
             ;
         }
         else {
-            e.innerHTML = heroView('Mapping / Compare', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
-      <p class="intro">Southeast Asia is the primary research area. Selected social protection coverage: Philippines, Indonesia and Vietnam. Select a public system, financing arrangement and characteristic to compare the available country information.</p>
-      <section class="sectionbox">
-      <h2>Comparison filters</h2>
-      <div class="controls">${comparisonChooser()}${sectorChooser()}<div>
+            $('mapping-selection').innerHTML = `${comparisonChooser()}${sectorChooser()}<div>
       <label for="financing-filter">Financing arrangement</label>
       <select id="financing-filter"><option value="all">Disaster recovery or climate adaptation loan / credit</option><option value="recovery">Disaster recovery loan</option><option value="adaptation">Climate adaptation credit</option>
       </select>
@@ -289,8 +299,10 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <label for="comparison-field">Social protection characteristic</label>
       <select id="comparison-field"><option value="formal">Formal emergency adjustment to ordinary assistance</option><option value="delivery">Reported delivery through ordinary assistance after / before a shock</option><option value="idp">Specifically displaced households receiving assistance</option>
       </select>
-      </div>
-      </div>
+      </div>`;
+            e.innerHTML = heroView('Mapping / Compare', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
+      <p class="intro">Southeast Asia is the primary research area. This comparison covers selected social protection arrangements in the Philippines, Indonesia and Vietnam.</p>
+      <section class="sectionbox">
       <div id="compare-result" aria-live="polite">
       </div>
       <button class="btn" id="export-csv">Download comparison CSV</button>
@@ -326,8 +338,8 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
         $('comparison-sector').onchange = () => { location.hash = $('comparison-sector').value === 'health' ? 'compare/health' : 'compare'; };
     }
     function renderBangladeshSystem() {
-        const e = $('insight');
-        e.innerHTML = heroView('External comparator / Bangladesh', 'Bangladesh — social protection', 'How ordinary social assistance, refugee assistance and development operations fit together.') + `<div class="container content">${chooser('Country and public system', 'system-choice', Object.values(systems), systemChoice)}<p class="intro">A selective snapshot, not a current entitlement guide. The national policy description is historical (June 2022); programme approvals and UNHCR priorities are newer.</p>
+        const e = $('mapping-research');
+        e.innerHTML = heroView('External comparator / Bangladesh', 'Bangladesh — social protection', 'How ordinary social assistance, refugee assistance and development operations fit together.') + `<div class="container content"><p class="intro">A selective snapshot, not a current entitlement guide. The national policy description is historical (June 2022); programme approvals and UNHCR priorities are newer.</p>
       <section class="sectionbox">
       <h2>How the system works</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
@@ -351,12 +363,8 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       </div>`;
     }
     function renderRefugeeComparison() {
-        const e = $('insight');
-        e.innerHTML = heroView('Mapping / Compare / External comparator', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
-      <p class="intro">External comparator, not part of Southeast Asia coverage. Burundi, Democratic Republic of the Congo, Rwanda and Uganda form the complete sample of the April 2026 World Bank study; not all recipients of refugee-hosting finance.</p>
-      <section class="sectionbox">
-      <h2>Comparison filters</h2>
-      <div class="controls">${comparisonChooser()}<div>
+        const e = $('mapping-research');
+        $('mapping-selection').innerHTML = `${comparisonChooser()}<div>
       <label for="refugee-finance">Financing arrangement</label>
       <select id="refugee-finance"><option>IDA refugee-hosting finance</option>
       </select>
@@ -365,8 +373,10 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <label for="refugee-field">Social protection characteristic</label>
       <select id="refugee-field"><option value="eligibility">Refugee eligibility in the named programme</option><option value="participation">Reported refugee participation in the named programme</option>
       </select>
-      </div>
-      </div>
+      </div>`;
+        e.innerHTML = heroView('Mapping / Compare / External comparator', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
+      <p class="intro">External comparator, not part of Southeast Asia coverage. Burundi, Democratic Republic of the Congo, Rwanda and Uganda form the complete sample of the April 2026 World Bank study; not all recipients of refugee-hosting finance.</p>
+      <section class="sectionbox">
       <div id="refugee-result" aria-live="polite">
       </div>
       <button class="btn" id="refugee-export">Download comparison CSV</button>
@@ -420,9 +430,9 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
         URL.revokeObjectURL(url);
     }
     function renderRegionalHealth() {
-        const e = $('insight'), my = systemChoice === 'Malaysia — healthcare', c = my ? 'Malaysia' : 'Singapore', rows = my ? useCases.malaysiaHealth : useCases.singaporeHealth;
+        const e = $('mapping-research'), my = systemChoice.country === 'Malaysia', c = my ? 'Malaysia' : 'Singapore', rows = my ? useCases.malaysiaHealth : useCases.singaporeHealth;
         const ids = my ? ['malaysia-foreign-worker-health-protection-scheme', 'malaysia-refugee-healthcare'] : ['singapore-migrant-worker-medical-insurance'];
-        e.innerHTML = heroView('Public systems / ' + c, systemChoice, my ? 'Distinguishing public hospital charges, voluntary refugee insurance and employment-linked coverage.' : 'Understanding insurance obligations, employer responsibility and the limits of employment-linked coverage.') + `<div class="container content">${chooser('Country and public system', 'system-choice', Object.values(systems), systemChoice)}<p class="intro">Selected pathways documented in the cited guidance, inspected November 2026. Not a comprehensive health-system or individual entitlement guide.</p>
+        e.innerHTML = heroView('Public systems / ' + c, systemTitle(), my ? 'Distinguishing public hospital charges, voluntary refugee insurance and employment-linked coverage.' : 'Understanding insurance obligations, employer responsibility and the limits of employment-linked coverage.') + `<div class="container content"><p class="intro">Selected pathways documented in the cited guidance, inspected November 2026. Not a comprehensive health-system or individual entitlement guide.</p>
       <section class="sectionbox">
       <h2>How the system works</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
@@ -443,12 +453,8 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       </div>`;
     }
     function renderHealthComparison() {
-        const e = $('insight');
-        e.innerHTML = heroView('Mapping / Compare', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
-      <p class="intro">Southeast Asia is the primary research area. This healthcare comparison covers three selected migrant-worker insurance arrangements, not overall healthcare access or refugee entitlements.</p>
-      <section class="sectionbox">
-      <h2>Comparison filters</h2>
-      <div class="controls">${comparisonChooser()}${sectorChooser()}<div>
+        const e = $('mapping-research');
+        $('mapping-selection').innerHTML = `${comparisonChooser()}${sectorChooser()}<div>
       <label for="health-finance">Financing arrangement</label>
       <select id="health-finance"><option value="all">All selected insurance arrangements</option><option value="public">Premium-based public scheme</option><option value="dedicated">Dedicated compulsory insurance</option>
       </select>
@@ -457,8 +463,10 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <label for="health-field">Institutional characteristic</label>
       <select id="health-field"><option value="insurance">Documented insurance pathway for hospital care</option><option value="premium">Employer permitted to recover premium from wages</option>
       </select>
-      </div>
-      </div>
+      </div>`;
+        e.innerHTML = heroView('Mapping / Compare', 'Compare countries', 'Explore selected institutional characteristics across countries, with financing information and original references.') + `<div class="container content">
+      <p class="intro">Southeast Asia is the primary research area. This healthcare comparison covers three selected migrant-worker insurance arrangements, not overall healthcare access or refugee entitlements.</p>
+      <section class="sectionbox">
       <p class="caution">Population: selected eligible migrant workers. Malaysia and Singapore's named arrangements are not national coverage rates. Thailand's employer premium-recovery rule is not established by the historical MHIS source. No regional census or causal inference.</p>
       <div id="health-result" aria-live="polite">
       </div>
@@ -556,25 +564,56 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
     }
     function showInsight(mode, selection) {
         countryChoice = countryChoices.includes(selection) ? selection : countryChoices[0];
-        systemChoice = Object.hasOwn(systems, selection) ? systems[selection] : systems['Thailand-healthcare'];
+        systemChoice = systems.find(snapshot => snapshot.route === selection) ?? systems[0];
         comparisonChoice = selection === 'refugee' ? 'Refugee hosting and social protection'
             : selection === 'health' ? 'Migrant healthcare' : 'Disaster financing and social protection';
+        const groupLabel = { countries: 'Country selection', systems: 'Public system selection', compare: 'Comparison filters' }[mode];
+        $('insight').innerHTML = `
+          <div class="container">
+            <div id="mapping-selection" class="controls mapping-view-controls" role="group" aria-label="${groupLabel}"></div>
+          </div>
+          <div id="mapping-research"></div>`;
         renderInsight(mode);
         if (mode === 'countries') {
+            $('mapping-selection').innerHTML = countrySelector('country-choice', countryChoices, countryChoice);
             $('country-choice').onchange = event => { location.hash = 'countries/' + event.target.value; };
             $('project-status').onchange = projectList;
             projectList();
             appendCountryProfiles();
         }
-        if (mode === 'systems') {
-            $('system-choice').onchange = event => {
-                const [key] = Object.entries(systems).find(([, label]) => label === event.target.value);
-                location.hash = 'systems/' + key;
-            };
+        if (mode === 'systems') renderSystemControls();
+    }
+    function renderSystemControls() {
+        const available = systems.filter(snapshot => snapshot.country === systemChoice.country);
+        const systemOptions = available.map(snapshot =>
+            option(snapshot.route, systemControlLabel(snapshot.system), systemChoice.route)).join("");
+        $('mapping-selection').innerHTML =
+            countrySelector('system-country', systemCountries, systemChoice.country)
+            + selectField('Public system', 'system-choice', systemOptions)
+            + '<p class="note mapping-selection-status" role="status"></p>';
+        if (systemFallback?.route === systemChoice.route) {
+            const status = $('mapping-selection').querySelector('[role="status"]');
+            const message = systemFallback.message;
+            requestAnimationFrame(() => { status.textContent = message; });
         }
+        systemFallback = undefined;
+        $('system-country').onchange = event => {
+            const country = event.target.value;
+            const choices = systems.filter(snapshot => snapshot.country === country);
+            const match = choices.find(snapshot => snapshot.system === systemChoice.system);
+            const next = match ?? choices[0];
+            if (!match) {
+                systemFallback = {
+                    route: next.route,
+                    message: `Showing ${systemControlLabel(next.system)} for ${country}. ${systemControlLabel(systemChoice.system)} is unavailable in the Mapping for this country.`
+                };
+            }
+            location.hash = 'systems/' + next.route;
+        };
+        $('system-choice').onchange = event => { location.hash = 'systems/' + event.target.value; };
     }
     function appendCountryProfiles() {
-        $('insight').querySelector('.content').insertAdjacentHTML('beforeend', `
+        $('mapping-research').querySelector('.content').insertAdjacentHTML('beforeend', `
       <section class="sectionbox">
         <h2>Country and regional governance profiles</h2>
         <div class="controls">

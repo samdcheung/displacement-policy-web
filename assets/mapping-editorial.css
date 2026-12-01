@@ -224,6 +224,16 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-block: 16px;
 }
+.mapping-library .controls.mapping-view-controls {
+  gap: 8px 18px;
+  margin: 0;
+  padding-block: 10px 4px;
+}
+.mapping-library .mapping-view-controls .mapping-selection-status {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.mapping-library .mapping-selection-status:empty { position: absolute; }
 .mapping-library .search { grid-column: 1 / -1; }
 .mapping-library label {
   display: block;
@@ -398,6 +408,7 @@
   background: var(--paper);
   color: var(--ink);
 }
+.mapping-library .mapping-view-head { padding-top: 16px; }
 .mapping-library :is(.mapping-view-head h1, .detail-head h1) {
   max-width: 32ch;
   font-size: clamp(1.9rem, 3.5vw, 2.8rem);
@@ -517,6 +528,9 @@
     border-top: 1px solid var(--line);
     padding: 18px 0 0;
   }
+}
+@media (max-width: 680px) {
+  .mapping-library .controls.mapping-view-controls { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 520px) {
   .mapping-library :is(.fields, .controls) { grid-template-columns: minmax(0, 1fr); }
