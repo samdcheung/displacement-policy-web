@@ -67,7 +67,7 @@ function referenceList(references) {
   return `<section class="reference-panel">
     <h2>References and resources</h2>
     <ul class="reference-list">${references.map(ref => `<li class="reference-item">
-      <a href="/mapping/references/${esc(ref.slug)}/">${esc(ref.referenceTitle)}</a>
+      <a href="/mapping/references/${esc(ref.slug)}">${esc(ref.referenceTitle)}</a>
       ${metaLine(referenceMetadata(ref))}
       ${sourceAnnotations(ref).map(note => `<p>${esc(note)}</p>`).join("")}
       ${ref.url ? `<a class="text-link" href="${esc(ref.url)}">View original source</a>` : ""}
@@ -106,7 +106,7 @@ function referencePage(reference, records, aliasSlug = null) {
       ${relatedRecords.length ? `<section><h2>Related research</h2>
         <ul class="related">${relatedRecords.map(record => `<li><a href="${esc(record.path)}">${esc(record.title)}</a></li>`).join("")}</ul>
       </section>` : ""}
-      <a href="/mapping/references/">Browse references and instruments</a>
+      <a href="/mapping/references">Browse references and instruments</a>
     </article></div>`;
   const description = notes[0] || [reference.referenceTitle, ...referenceMetadata(reference)].join(" · ");
   return documentShell({ title: reference.referenceTitle, description, path, canonicalPath, body });
@@ -115,7 +115,7 @@ function referencePage(reference, records, aliasSlug = null) {
 function referencesIndex(references) {
   const library = references.map(reference => ({
     title: reference.referenceTitle,
-    path: `/mapping/references/${reference.slug}/`,
+    path: `/mapping/references/${reference.slug}`,
     url: reference.url,
     metadata: referenceMetadata(reference),
     annotations: sourceAnnotations(reference)
@@ -186,7 +186,7 @@ async function main() {
   const editorial = await loadEditorialMapping(dataDir, records, references, aliases, profiles);
   const articles = [...editorial.entries, ...editorial.retained];
   const byPath = new Map(articles.map(article => [article.path, article]));
-  const articlesById = new Map(records.map(record => [record.id, byPath.get("/mapping/" + record.slug + "/")]));
+  const articlesById = new Map(records.map(record => [record.id, byPath.get("/mapping/" + record.slug)]));
   for (const article of articles) articlesById.set(article.id, article);
   const replaced = new Set(editorial.entries.map(entry => entry.slug));
   const shell = { esc, documentShell, jsonForHtml };

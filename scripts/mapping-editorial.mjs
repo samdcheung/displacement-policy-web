@@ -59,7 +59,7 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
   const slugs = new Set(developed.map(entry => entry.slug));
   const retained = records.filter(record => !slugs.has(record.slug)).map(record => ({
     id: record.id,
-    path: `/mapping/${record.slug}/`,
+    path: `/mapping/${record.slug}`,
     title: record.title,
     geo: record.countryRegion[0] === "Lao PDR" ? "Laos" : record.countryRegion[0],
     type: entryTypes[record.instrumentResponseType],
@@ -101,7 +101,7 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
     const original = legacy.get(entry.slug);
     return {
       ...entry,
-      path: `/mapping/${entry.slug}/`,
+      path: `/mapping/${entry.slug}`,
       search: original ? [
         original.title,
         ...(reviewedLegacySlugs.has(entry.slug) ? [] : [original.description, original.whyItMatters]),
@@ -162,10 +162,10 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
     entries, retained, taxonomy, useCases,
     profiles: profiles.map(profile => ({
       ...publicCountryProfile(profile),
-      relatedRoutes: profile.relatedMappingRecordIds.map(id => `/mapping/${recordsById.get(id).slug}/`),
+      relatedRoutes: profile.relatedMappingRecordIds.map(id => `/mapping/${recordsById.get(id).slug}`),
       references: profile.keyReferenceIds.map(id => {
         const ref = refs.get(id);
-        return { path: `/mapping/references/${ref.slug}/`, title: ref.referenceTitle };
+        return { path: `/mapping/references/${ref.slug}`, title: ref.referenceTitle };
       })
     }))
   };
@@ -222,8 +222,8 @@ export function explorePage(data, { esc, documentShell, jsonForHtml }) {
     </div>
     <div id="insight" class="insight" hidden></div>
     <div class="container mapping-resource-links">
-      <a href="/mapping/references/">References and instruments</a>
-      <a href="/mapping/methodology/">Methodology</a>
+      <a href="/mapping/references">References and instruments</a>
+      <a href="/mapping/methodology">Methodology</a>
     </div>
   </div><script type="module" src="/assets/mapping-explore.js"></script>`;
   return documentShell({
@@ -301,7 +301,7 @@ export function editorialPage(entry, original, entriesById, refsById, systemAddi
   const associated = new Map([...legacyRefs, ...indexed.filter(ref => ref.relatedEditorialEntryIds?.includes(entry.id))]
     .map(ref => [ref.id, ref]));
   const usedReferences = new Set();
-  const referenceHref = ref => `/mapping/references/${esc(ref.slug)}/`;
+  const referenceHref = ref => `/mapping/references/${esc(ref.slug)}`;
   const bibliography = entry.refs.map(([cite, url, locator], index) => {
     const matched = indexed.filter(ref => ref.url === url && !usedReferences.has(ref.id));
     matched.forEach(ref => usedReferences.add(ref.id));
@@ -341,7 +341,7 @@ export function editorialPage(entry, original, entriesById, refsById, systemAddi
   return documentShell({
     title: heading,
     description,
-    path: entry.path.slice(0, -1),
+    path: entry.path,
     body: body.replace(/^[ \t]+$/gm, "")
   });
 }

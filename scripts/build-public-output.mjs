@@ -7,10 +7,6 @@ const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const outDir = resolve(root, "public");
 const siteOrigin = "https://displacementpolicy.org";
 const isProduction = process.env.VERCEL_ENV === "production" || process.env.DP_EXCLUDE_UNPUBLISHED === "1";
-const obsoleteSitemapPaths = new Set([
-  "/mapping/oecd-social-protection-for-forcibly-displaced",
-  "/mapping/adb-safeguards-environmental-social-framework"
-]);
 
 const rootFiles = [
   "index.html",
@@ -107,7 +103,7 @@ async function removeUnpublishedPerspective(item) {
   }
 }
 
-async function writeSitemap(perspectives, mappingPaths, redirects) {
+async function writeSitemap(perspectives, publications, mappingPaths, redirects) {
   const sitemapPath = resolve(outDir, "sitemap.xml");
   const sitemap = await readFile(sitemapPath, "utf8");
   const locMatches = [...sitemap.matchAll(/<loc>https:\/\/displacementpolicy\.org([^<]*)<\/loc>/g)];
@@ -115,37 +111,17 @@ async function writeSitemap(perspectives, mappingPaths, redirects) {
   const unpublishedPerspectivePaths = new Set(
     perspectives.filter((item) => !isPublishedPerspective(item)).map((item) => item.href)
   );
+  const publishedPaths = [
+    ...perspectives.filter(isPublishedPerspective).map(item => item.href),
+    ...publications.filter(item => item.status === "published").map(item => item.href),
+    ...mappingPaths
+  ];
+  const candidates = new Set([...sitemapPaths, ...publishedPaths]);
   const nextPaths = [];
-  const seen = new Set();
-
-  for (const routePath of sitemapPaths) {
-    if (
-      redirects.has(routePath) ||
-      seen.has(routePath) ||
-      obsoleteSitemapPaths.has(routePath) ||
-      unpublishedPerspectivePaths.has(routePath)
-    ) {
-      continue;
-    }
-
-    if (await publicRouteExists(routePath)) {
-      seen.add(routePath);
-      nextPaths.push(routePath);
-    }
-  }
-
-  for (const routePath of mappingPaths) {
-    if (!seen.has(routePath) && await publicRouteExists(routePath)) {
-      seen.add(routePath);
-      nextPaths.push(routePath);
-    }
-  }
-
-  for (const item of perspectives.filter(isPublishedPerspective)) {
-    if (!seen.has(item.href) && await publicRouteExists(item.href)) {
-      seen.add(item.href);
-      nextPaths.push(item.href);
-    }
+  for (const routePath of candidates) {
+    if (redirects.has(routePath) || unpublishedPerspectivePaths.has(routePath)) continue;
+    if (!await publicRouteExists(routePath)) throw new Error(`Sitemap page is missing: ${routePath}`);
+    nextPaths.push(routePath);
   }
 
   const urls = nextPaths
@@ -166,7 +142,10 @@ for (const file of rootFiles) {
 }
 
 for (const directory of directories) {
-  await cp(resolve(root, directory), resolve(outDir, directory), { recursive: true });
+  await cp(resolve(root, directory), resolve(outDir, directory), {
+    recursive: true,
+    filter: path => !path.endsWith(" old.html")
+  });
 }
 
 await mkdir(resolve(outDir, "data"), { recursive: true });
@@ -195,6 +174,7 @@ await writeFile(resolve(outDir, "data", "mapping", "mapping-references.json"), J
 await cp(resolve(root, "data", "publications.json"), resolve(outDir, "data", "publications.json"));
 
 const perspectives = JSON.parse(await readFile(resolve(root, "data", "perspectives.json"), "utf8"));
+const publications = JSON.parse(await readFile(resolve(root, "data", "publications.json"), "utf8"));
 
 if (isProduction) {
   for (const item of perspectives.filter((entry) => !isPublishedPerspective(entry))) {
@@ -211,6 +191,6 @@ const mappingPaths = [
   ...[...legacy.records, ...editorial].map(entry => "/mapping/" + entry.slug),
   ...referenceData.references.map(reference => "/mapping/references/" + reference.slug)
 ];
-await writeSitemap(perspectives, mappingPaths, redirects);
+await writeSitemap(perspectives, publications, mappingPaths, redirects);
 
 console.log("Built Vercel public output directory.");

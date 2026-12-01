@@ -90,7 +90,7 @@ ${Object.entries(metadata).map(([key, value]) => `<meta property="${key}" conten
 <meta name="twitter:image" content="${image}"/>
 <meta name="twitter:image:alt" content="${esc(p.imageAlt)}"/>
 <meta name="citation_title" content="${esc(p.title)}"/>
-<meta name="citation_author" content="Cheung, Samuel"/>
+<meta name="citation_author" content="${esc(p.author)}"/>
 <meta name="citation_publication_date" content="${p.publishedDate.replaceAll('-', '/')}"/>
 <meta name="citation_pdf_url" content="${origin + p.pdf}"/>
 <link href="/assets/brand/dp-favicon.svg" rel="icon" type="image/svg+xml"/>

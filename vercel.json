@@ -1,54 +1,208 @@
 {
-    "framework":  null,
-    "buildCommand":  "npm run build",
-    "outputDirectory":  "public",
-    "cleanUrls":  true,
-    "trailingSlash":  false,
-    "routes":  [
-                   {
-                       "src":  "/mapping/indonesia-dtks-siks-ng",
-                       "status":  308,
-                       "headers":  {
-                                       "Location":  "/mapping/indonesia-dtsen"
-                                   }
-                   },
-                   {
-                       "src":  "/mapping/indonesia-dtks-siks-ng/",
-                       "status":  308,
-                       "headers":  {
-                                       "Location":  "/mapping/indonesia-dtsen/"
-                                   }
-                   },
-                   {
-                       "src":  "/mapping",
-                       "dest":  "/mapping.html"
-                   },
-                   {
-                       "handle":  "filesystem"
-                   },
-                   {
-                       "src":  "/research",
-                       "dest":  "/research.html"
-                   },
-                   {
-                       "src":  "/perspectives",
-                       "dest":  "/perspectives.html"
-                   },
-                   {
-                       "src":  "/about",
-                       "dest":  "/about.html"
-                   },
-                   {
-                       "src":  "/samuel-cheung",
-                       "dest":  "/samuel-cheung.html"
-                   },
-                   {
-                       "src":  "/publications",
-                       "dest":  "/publications.html"
-                   },
-                   {
-                       "src":  "/",
-                       "dest":  "/index.html"
-                   }
-               ]
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    {
+      "src": "/mapping/indonesia-dtks-siks-ng",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/indonesia-dtsen"
+      }
+    },
+    {
+      "src": "/mapping/indonesia-dtks-siks-ng/",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/indonesia-dtsen/"
+      }
+    },
+    {
+      "src": "/mapping/aalco-bangkok-principles",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/aalco-official-website"
+      }
+    },
+    {
+      "src": "/mapping/adb-safeguards-environmental-social-framework",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/adb-environmental-and-social-requirements"
+      }
+    },
+    {
+      "src": "/mapping/asean-declaration-rights-migrant-workers",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/asean-official-website"
+      }
+    },
+    {
+      "src": "/mapping/asean-five-point-consensus-myanmar",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/asean-chairman-s-statement-on-the-leaders-meeting-24-april-2021"
+      }
+    },
+    {
+      "src": "/mapping/global-compact-on-refugees",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/global-compact-on-refugees-official-platform"
+      }
+    },
+    {
+      "src": "/mapping/global-compact-safe-orderly-regular-migration",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/global-compact-for-migration-final-draft-pdf"
+      }
+    },
+    {
+      "src": "/mapping/guiding-principles-internal-displacement",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/un-digital-library-record"
+      }
+    },
+    {
+      "src": "/mapping/iasc-framework-durable-solutions-idps",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/unhcr-hosted-copy-of-iasc-framework"
+      }
+    },
+    {
+      "src": "/mapping/ifc-performance-standard-5",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/ifc-performance-standards-overview"
+      }
+    },
+    {
+      "src": "/mapping/kampala-convention",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/african-union-treaties-page"
+      }
+    },
+    {
+      "src": "/mapping/oecd-social-protection-for-forcibly-displaced",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/reliefweb-publication-entry"
+      }
+    },
+    {
+      "src": "/mapping/platform-disaster-displacement-nansen-protection-agenda",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/platform-on-disaster-displacement-official-website"
+      }
+    },
+    {
+      "src": "/mapping/sendai-framework-disaster-risk-reduction",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/undrr-sendai-framework-publication-page"
+      }
+    },
+    {
+      "src": "/mapping/un-action-agenda-internal-displacement",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/2024-action-agenda-progress-report"
+      }
+    },
+    {
+      "src": "/mapping/unhcr-registration-humanitarian-identity-infrastructure",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/unhcr-operational-data-portal"
+      }
+    },
+    {
+      "src": "/mapping/world-bank-adaptive-social-protection-framework",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/adaptive-social-protection-building-resilience-to-shocks-pdf"
+      }
+    },
+    {
+      "src": "/mapping/world-bank-ess5",
+      "status": 308,
+      "headers": {
+        "Location": "/mapping/references/world-bank-environmental-and-social-framework-pdf"
+      }
+    },
+    {
+      "src": "/blogposts/displacement-governance-limits-humanitarian-policy",
+      "status": 308,
+      "headers": {
+        "Location": "/perspectives/humanitarian-policy-reform-and-displacement-governance"
+      }
+    },
+    {
+      "src": "/blogposts/leadership-protection-governance",
+      "status": 308,
+      "headers": {
+        "Location": "/perspectives/when-protection-leadership-is-not-enough"
+      }
+    },
+    {
+      "src": "/blogposts/problem-no-one-owns",
+      "status": 308,
+      "headers": {
+        "Location": "/perspectives/problem-no-one-owns"
+      }
+    },
+    {
+      "src": "/blogposts/protection-cannot-stay-parallel",
+      "status": 308,
+      "headers": {
+        "Location": "/perspectives/states-are-the-solution-not-the-problem"
+      }
+    },
+    {
+      "src": "/blogposts/system-we-forgot-we-were-building",
+      "status": 308,
+      "headers": {
+        "Location": "/perspectives/the-system-we-forgot-we-were-building"
+      }
+    },
+    {
+      "src": "/mapping",
+      "dest": "/mapping.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/research",
+      "dest": "/research.html"
+    },
+    {
+      "src": "/perspectives",
+      "dest": "/perspectives.html"
+    },
+    {
+      "src": "/about",
+      "dest": "/about.html"
+    },
+    {
+      "src": "/samuel-cheung",
+      "dest": "/samuel-cheung.html"
+    },
+    {
+      "src": "/publications",
+      "dest": "/publications.html"
+    },
+    {
+      "src": "/",
+      "dest": "/index.html"
+    }
+  ]
 }
