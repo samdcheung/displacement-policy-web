@@ -39,11 +39,20 @@ export function setupCountries({ useCases, byId, records, systems }, { $, esc, h
   const links = items => `<ul>${items.map(item => `<li><a href="${esc(item.path)}">${esc(item.title)}</a></li>`).join("")}</ul>`;
   const label = text => text[0].toUpperCase() + text.slice(1);
   const recordsByPath = new Map(records.map(record => [record.path, record]));
+  function appendRows(existing = [], additions = [], key) {
+    const rows = new Map(existing.map(row => [row[key], row]));
+    for (const row of additions) {
+      if (!rows.has(row[key])) rows.set(row[key], row);
+    }
+    return [...rows.values()];
+  }
 
   function evidenceRows(rows = []) {
     return rows.map(row => `<div class="data-row">
       <h4>${esc(row.label)}</h4><p>${esc(row.text)}</p>
       <details class="country-source-note"><summary>Sources for ${esc(row.label.toLowerCase())}</summary>${sourceLinks(row.refs)}</details>
+      ${row.related?.length ? `<div class="related-inline">${row.related.map(id =>
+        `<a href="${esc(byId[id].path)}">${esc(byId[id].title)}</a>`).join("")}</div>` : ""}
     </div>`).join("");
   }
 
@@ -107,12 +116,21 @@ export function setupCountries({ useCases, byId, records, systems }, { $, esc, h
   return function renderCountry(profile) {
     const country = profile.country;
     const geo = country === "Lao PDR" ? "Laos" : country;
-    const countryFinance = finance[country] ?? {};
+    const existing = finance[country] ?? {};
+    const extra = useCases.countryResearchAdditions[country] ?? {};
+    const countryFinance = { ...existing };
+    for (const key of ["governance", "domestic", "development"]) {
+      countryFinance[key] = appendRows(existing[key], extra[key], "label");
+    }
+    countryFinance.projects = appendRows(existing.projects, extra.projects, "id").map(project => {
+      const projectLinks = extra.projectLinks?.[project.id];
+      return projectLinks ? { ...project, related: [...new Set([...(project.related ?? []), ...projectLinks])] } : project;
+    });
     const snapshots = systems.filter(snapshot => snapshot.country === country);
     const research = new Map([
       ...profile.relatedRoutes.map(path => recordsByPath.get(path)),
       ...records.filter(record => record.geo === geo),
-      ...(countryFinance.related ?? []).map(id => byId[id])
+      ...[...(existing.related ?? []), ...(extra.related ?? [])].map(id => byId[id])
     ].filter(Boolean).map(record => [record.path, record]));
     const comparison = countryFinance.comparison;
     const title = heroView("Countries", country,
@@ -128,7 +146,7 @@ export function setupCountries({ useCases, byId, records, systems }, { $, esc, h
         <h4>Policy opportunities</h4>
         ${profile.reformOpportunities.map(text => `<p>${esc(text)}</p>`).join("")}`,
       evidenceRows(countryFinance.domestic),
-      countryFinance.projects ? evidenceRows(countryFinance.development) + projectPortfolio(countryFinance.projects) : "",
+      evidenceRows(countryFinance.development) + (countryFinance.projects.length ? projectPortfolio(countryFinance.projects) : ""),
       `
         <h4>Priority systems identified in this profile</h4>${list(profile.priorityPublicSystems)}
         ${snapshots.length ? links(snapshots.map(snapshot => ({

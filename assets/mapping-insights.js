@@ -61,7 +61,8 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
         { route: 'Thailand-education', country: 'Thailand', system: 'education' },
         { route: 'Malaysia-healthcare', country: 'Malaysia', system: 'healthcare' },
         { route: 'Singapore-healthcare', country: 'Singapore', system: 'healthcare' },
-        { route: 'Bangladesh-social-protection', country: 'Bangladesh', system: 'social protection' }
+        { route: 'Bangladesh-social-protection', country: 'Bangladesh', system: 'social protection' },
+        ...useCases.systemResearchAdditions
     ];
     const systemCountries = [...new Set(systems.map(snapshot => snapshot.country))];
     let systemFallback;
@@ -90,6 +91,29 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
     function systemControlLabel(system) {
         return system[0].toUpperCase() + system.slice(1);
     }
+    function systemRows(rows, route) {
+        const existing = new Set(rows.map(row => row.label));
+        const additions = useCases.systemResearchAmendments.filter(amendment => amendment.route === route)
+            .map(amendment => amendment.row).filter(row => !existing.has(row.label));
+        return [...rows, ...additions];
+    }
+    function systemTableRows(rows) {
+        return rows.map(row => `<tr><th scope="row">${esc(row.label)}</th><td>${esc(row.text)}
+          ${sourceNote(row.refs)}${row.related?.length ? relatedLinks(row.related) : ""}</td></tr>`).join("");
+    }
+    function renderAdditionalSystem(snapshot) {
+        $('mapping-research').innerHTML = heroView("Public systems / " + snapshot.country, systemTitle(), snapshot.description)
+          + `<div class="container content">
+          <section class="sectionbox"><h2>How the system works</h2>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Data table, scroll horizontally if needed">
+              <table class="data-table"><thead><tr><th scope="col">Pathway</th>
+                <th scope="col">Access, administration and financing</th></tr></thead>
+                <tbody>${systemTableRows(snapshot.rows)}</tbody></table>
+            </div>
+            <p class="caution">${esc(snapshot.limitations)}</p>
+            <h3>Related research</h3>${relatedLinks(snapshot.related)}
+          </section></div>`;
+    }
     function renderNewSystem() {
         const e = $('mapping-research'), work = systemChoice.system === 'employment', rows = work ? useCases.employment : useCases.education;
         const desc = work ? 'How temporary shelter refugees access employment, and how that connects to ordinary public institutions.' : 'How public schools and complementary learning centres provide education across legal and administrative categories.';
@@ -102,8 +126,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <tr><th scope="col" style="width:26%">Pathway or function</th><th scope="col">Access, administration and financing</th>
       </tr>
       </thead>
-      <tbody>${rows.map(r => `<tr><td>${esc(r.label)}</td><td>${esc(r.text)}${sourceNote(r.refs)}</td>
-      </tr>`).join('')}</tbody>
+      <tbody>${systemTableRows(systemRows(rows, systemChoice.route))}</tbody>
       </table>
       </div>${relatedLinks(work ? ['thailand-refugee-employment', 'thai-migrant-health', 'asean-consensus-migrant-workers-rights'] : ['thailand-education-access', 'thailand-education-research', 'thailand-refugee-employment'])}</section>
       <section class="sectionbox">
@@ -114,6 +137,10 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
     }
     function renderInsight(mode) {
         const e = $('mapping-research');
+        if (mode === 'systems' && systemChoice.rows) {
+            renderAdditionalSystem(systemChoice);
+            return;
+        }
         if (mode === 'compare' && comparisonChoice === 'Migrant healthcare') {
             renderHealthComparison();
             return;
@@ -165,8 +192,7 @@ export function setupInsights({ useCases, byId, profiles, entries, retained }, $
       <tr><th scope="col" style="width:26%">Population or pathway</th><th scope="col">Access and financing</th>
       </tr>
       </thead>
-      <tbody>${useCases.health.map(r => `<tr><td>${esc(r.label)}</td><td>${esc(r.text)}${sourceNote(r.refs)}</td>
-      </tr>`).join('')}</tbody>
+      <tbody>${systemTableRows(systemRows(useCases.health, systemChoice.route))}</tbody>
       </table>
       </div>${relatedLinks(['thai-migrant-health', 'thailand-universal-coverage-scheme', 'thailand-refugee-camp-border-assistance-architecture'])}</section>
       <section class="sectionbox">

@@ -6,6 +6,14 @@ const regional = new Set([
   "Philippines", "Singapore", "Thailand", "Timor-Leste", "Vietnam"
 ]);
 const stableSlug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const releaseInventory = { developed: 68, retained: 10, updatedRoutes: 23, discoverable: 78 };
+const reviewedLegacySlugs = new Set([
+  "bangsamoro-idp-rights-act", "indonesia-presidential-regulation-125-2016-refugees",
+  "vietnam-residence-law-household-registration-reform", "thailand-cabinet-resolution-statelessness-2024",
+  "cambodia-land-law-economic-land-concessions", "lao-pdr-compensation-resettlement-development-projects",
+  "singapore-migrant-worker-dormitory-housing-reform", "myanmar-maternal-child-cash-transfer",
+  "myanmar-idp-cccm-cluster-governance"
+]);
 const entryTypes = {
   "Law or regulation": "Laws and policies",
   "Policy or strategy": "Laws and policies",
@@ -46,6 +54,7 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
   const recordsById = new Map(records.map(record => [record.id, record]));
   const refs = new Map(references.map(reference => [reference.id, reference]));
   const reserved = new Set(["references", "methodology", ...aliases.map(alias => alias.slug)]);
+  const referenceSlugs = new Set(references.map(reference => reference.slug));
   const ids = new Set(developed.map(entry => entry.id));
   const slugs = new Set(developed.map(entry => entry.slug));
   const retained = records.filter(record => !slugs.has(record.slug)).map(record => ({
@@ -69,17 +78,16 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
   }));
 
   const allIds = new Set([...ids, ...retained.map(entry => entry.id)]);
-  if (developed.length !== 34 || ids.size !== 34 || slugs.size !== 34 ||
-      retained.length !== 19 || allIds.size !== 53) {
-    throw new Error("Expected 34 editorial entries, including 14 same-route updates, and 19 retained records.");
-  }
-  if (developed.filter(entry => regional.has(entry.geo)).length !== 24 ||
-      retained.filter(entry => regional.has(entry.geo)).length !== 17) {
-    throw new Error("Unexpected Southeast Asia coverage in the editorial or retained entries.");
+  const updatedRoutes = developed.filter(entry => legacy.has(entry.slug)).length;
+  if (developed.length !== releaseInventory.developed || ids.size !== developed.length || slugs.size !== developed.length ||
+      retained.length !== releaseInventory.retained || allIds.size !== releaseInventory.discoverable ||
+      updatedRoutes !== releaseInventory.updatedRoutes) {
+    throw new Error("Mapping release inventory does not match the expected developed, retained and updated route counts.");
   }
   for (const entry of developed) {
     if (!stableSlug.test(entry.id) || !stableSlug.test(entry.slug) || reserved.has(entry.slug) ||
-        !entry.refs.length || entry.related.some(id => !ids.has(id))) {
+        !entry.refs.length || referenceSlugs.has(entry.slug) ||
+        entry.related.some(id => id === entry.id || !allIds.has(id))) {
       throw new Error(`Invalid editorial entry, reserved route, or related record in ${entry.id}.`);
     }
     for (const [name, themes] of Object.entries(entry.themes)) {
@@ -95,7 +103,8 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
       ...entry,
       path: `/mapping/${entry.slug}/`,
       search: original ? [
-        original.title, original.description, original.whyItMatters,
+        original.title,
+        ...(reviewedLegacySlugs.has(entry.slug) ? [] : [original.description, original.whyItMatters]),
         ...original.referenceIds.map(id => refs.get(id)?.referenceTitle)
       ] : []
     };
@@ -120,7 +129,7 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
       for (const item of value) checkSources(item);
     } else if (value && typeof value === "object") {
       if (Object.hasOwn(value, "url")) checkUrl(value.url);
-      if (value.related?.some(id => !ids.has(id))) throw new Error("Unresolved project entry.");
+      if (value.related?.some(id => !allIds.has(id))) throw new Error("Unresolved related research in the use cases.");
       for (const item of Object.values(value)) checkSources(item);
     }
   }
@@ -128,7 +137,27 @@ export async function loadEditorialMapping(dataDir, records, references, aliases
     if (!["https:", "http:"].includes(new URL(url).protocol)) throw new Error(`Invalid source URL ${url}`);
   }
   entries.forEach(entry => entry.refs.forEach(([, url]) => checkUrl(url)));
+  for (const reference of references) {
+    if (reference.relatedEditorialEntryIds?.some(id => !allIds.has(id))) {
+      throw new Error(`Unresolved source association for ${reference.id}.`);
+    }
+  }
   checkSources(useCases);
+  const countries = new Set(profiles.map(profile => profile.country));
+  const additions = useCases.systemResearchAdditions;
+  const amendments = useCases.systemResearchAmendments;
+  const thailandRoutes = new Set(["Thailand-healthcare", "Thailand-employment", "Thailand-education"]);
+  const countryAdditions = Object.entries(useCases.countryResearchAdditions);
+  const projectIds = new Set(useCases.projects.map(project => project.id));
+  const projectLinks = Object.entries(useCases.countryResearchAdditions.Philippines.projectLinks);
+  if (additions.length !== 5 || new Set(additions.map(row => row.route)).size !== additions.length ||
+      additions.some(row => row.route !== `${row.country}-${row.system.replaceAll(" ", "-")}` || !countries.has(row.country) || !row.rows.length) ||
+      amendments.length !== thailandRoutes.size || new Set(amendments.map(row => row.route)).size !== amendments.length ||
+      amendments.some(({ route, row }) => !thailandRoutes.has(route) || !row.label || !row.refs.length) ||
+      projectLinks.some(([id, related]) => !projectIds.has(id) || related.some(entryId => !allIds.has(entryId))) ||
+      countryAdditions.length !== 6 || countryAdditions.some(([country]) => !countries.has(country))) {
+    throw new Error("Country or public-system additions do not match the release inventory.");
+  }
   return {
     entries, retained, taxonomy, useCases,
     profiles: profiles.map(profile => ({
@@ -216,7 +245,7 @@ function citationText(text, references, esc) {
   });
 }
 
-function entryViews(entry, esc) {
+function entryViews(entry, systemAdditions, esc) {
   const links = [];
   if (["world-bank-whr", "great-lakes-social-protection", "burundi-merankabandi"].includes(entry.id) || entry.geo === "Bangladesh") {
     links.push(["compare/refugee", "Refugee-hosting comparison"]);
@@ -236,11 +265,18 @@ function entryViews(entry, esc) {
   if (["Philippines", "Bangladesh"].includes(entry.geo) && entry.sector.includes("Social protection")) {
     links.push([`systems/${entry.geo}-social-protection`, `${entry.geo} social protection snapshot`]);
   }
+  for (const snapshot of systemAdditions) {
+    const sector = snapshot.system === "healthcare" ? "health" : snapshot.system;
+    if (snapshot.related.includes(entry.id) || (entry.geo === snapshot.country &&
+        entry.sector.some(value => value.toLowerCase() === sector))) {
+      links.push([`systems/${snapshot.route}`, `${snapshot.country} ${snapshot.system} snapshot`]);
+    }
+  }
   return links.length ? `<h2>Explore further</h2><ul>${links.map(([href, label]) =>
     `<li><a href="/mapping#${href}">${esc(label)}</a></li>`).join("")}</ul>` : "";
 }
 
-export function editorialPage(entry, original, entriesById, refsById, { esc, documentShell }) {
+export function editorialPage(entry, original, entriesById, refsById, systemAdditions, { esc, documentShell }) {
   const preserveDtsen = entry.slug === "indonesia-dtsen";
   const heading = preserveDtsen ? original.title : entry.title;
   const description = preserveDtsen ? original.description : entry.summary;
@@ -251,22 +287,28 @@ export function editorialPage(entry, original, entriesById, refsById, { esc, doc
     ["Mobility pathway", entry.pathways.join(", ")], ["Public system", entry.sector.join(", ")]
   ];
   const narrative = entry.sections.map(([title, text], index) => {
-    const context = index === 0 ? original?.description
-      : title === "Significance for displacement governance" ? original?.whyItMatters : "";
+    const existing = reviewedLegacySlugs.has(entry.slug) ? null : original;
+    const context = index === 0 ? existing?.description
+      : title === "Significance for displacement governance" ? existing?.whyItMatters : "";
     const label = preserveDtsen && index === 0 ? "DTSEN, DTKS and SIKS-NG" : title;
     const contextParagraph = context && !text.includes(context) ? `<p>${esc(context)}</p>` : "";
-    return `<section><h2>${esc(label)}</h2>${contextParagraph}<p>${citationText(text, entry.refs, esc)}</p></section>`;
+    const paragraphs = text.split(/\r?\n/).map(text => text.trim()).filter(Boolean)
+      .map(paragraph => `<p>${citationText(paragraph, entry.refs, esc)}</p>`).join("");
+    return `<section><h2>${esc(label)}</h2>${contextParagraph}${paragraphs}</section>`;
   }).join("");
   const legacyRefs = (original?.referenceIds ?? []).map(id => refsById.get(id));
+  const indexed = [...refsById.values()];
+  const associated = new Map([...legacyRefs, ...indexed.filter(ref => ref.relatedEditorialEntryIds?.includes(entry.id))]
+    .map(ref => [ref.id, ref]));
   const usedReferences = new Set();
   const referenceHref = ref => `/mapping/references/${esc(ref.slug)}/`;
   const bibliography = entry.refs.map(([cite, url, locator], index) => {
-    const matched = legacyRefs.filter(ref => ref.url === url && !usedReferences.has(ref.id));
+    const matched = indexed.filter(ref => ref.url === url && !usedReferences.has(ref.id));
     matched.forEach(ref => usedReferences.add(ref.id));
     const relatedSources = matched.map(ref => `<small><a href="${referenceHref(ref)}">${esc(ref.referenceTitle)}</a></small>`).join("");
     return `<li class="ref" id="reference-${index + 1}"><a href="${esc(url)}">${esc(cite)}</a>
       <small>${esc(locator)}</small>${relatedSources}</li>`;
-  }).join("") + legacyRefs.filter(ref => !usedReferences.has(ref.id)).map(ref =>
+  }).join("") + [...associated.values()].filter(ref => !usedReferences.has(ref.id)).map(ref =>
     `<li class="ref"><a href="${referenceHref(ref)}">${esc(ref.referenceTitle)}</a>
       <small>${esc([ref.authorInstitution, ref.year, ref.referenceType].filter(Boolean).join(" · "))}</small>
       ${sourceAnnotations(ref).map(note => `<small>${esc(note)}</small>`).join("")}
@@ -289,7 +331,7 @@ export function editorialPage(entry, original, entriesById, refsById, { esc, doc
         <h2>At a glance</h2><dl>${metadata.filter(([, value]) => value).map(([label, value]) =>
           `<dt>${label}</dt><dd>${esc(value)}</dd>`).join("")}</dl>
         <ul><li><a href="${esc(entry.refs[0][1])}">Primary reference</a></li><li><a href="#references">All references</a></li></ul>
-        ${entryViews(entry, esc)}
+        ${entryViews(entry, systemAdditions, esc)}
         <h2>Research themes</h2>
         ${Object.entries(entry.themes).map(([group, themes]) => `<p class="theme-group"><strong>${esc(group)}</strong></p>
           <ul class="tags">${themes.map(theme => `<li><a class="tag" href="/mapping?theme=${encodeURIComponent(`theme:${theme}`)}${regional.has(entry.geo) ? "" : `&amp;geo=${encodeURIComponent(entry.geo)}`}">${esc(theme)}</a></li>`).join("")}</ul>`).join("")}

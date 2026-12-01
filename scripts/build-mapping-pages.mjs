@@ -9,7 +9,7 @@ const dataDir = resolve(root, "data", "mapping");
 const recordsPath = resolve(dataDir, "mapping-records.json");
 const referencesPath = resolve(dataDir, "mapping-references.json");
 const profilesPath = resolve(dataDir, "mapping-country-profiles.json");
-const legacyDiagnosticPath = resolve(root, "data", "archive", "mapping-diagnostic-v1", "mapping-diagnostic.json");
+const aliasesPath = resolve(root, "scripts", "mapping-reference-aliases.json");
 
 const pageDescription = "A qualitative mapping of governance, institutional responsibility, and fiscal authority across displacement-related sectors in Southeast Asia.";
 const heroImage = "/assets/images/southeast-asia-mapping-hero-20260707.png";
@@ -90,7 +90,12 @@ function recordPage(record, references) {
 }
 
 function referencePage(reference, records, aliasSlug = null) {
-  const relatedRecords = asArray(reference.relatedMappingRecordIds).map(id => records.get(id)).filter(Boolean);
+  const linkedIds = [...asArray(reference.relatedMappingRecordIds), ...asArray(reference.relatedEditorialEntryIds)];
+  const relatedRecords = [...new Map(linkedIds.map(id => {
+    const entry = records.get(id);
+    if (!entry) throw new Error("Missing related research: " + id);
+    return [entry.path, entry];
+  })).values()];
   const path = aliasSlug ? `/mapping/${aliasSlug}` : `/mapping/references/${reference.slug}`;
   const canonicalPath = `/mapping/references/${reference.slug}`;
   const notes = sourceAnnotations(reference);
@@ -99,7 +104,7 @@ function referencePage(reference, records, aliasSlug = null) {
       ${notes.map(note => `<p>${esc(note)}</p>`).join("")}
       ${reference.url ? `<p><a href="${esc(reference.url)}">View original source</a></p>` : ""}
       ${relatedRecords.length ? `<section><h2>Related research</h2>
-        <ul class="related">${relatedRecords.map(record => `<li><a href="/mapping/${esc(record.slug)}/">${esc(record.title)}</a></li>`).join("")}</ul>
+        <ul class="related">${relatedRecords.map(record => `<li><a href="${esc(record.path)}">${esc(record.title)}</a></li>`).join("")}</ul>
       </section>` : ""}
       <a href="/mapping/references/">Browse references and instruments</a>
     </article></div>`;
@@ -150,37 +155,14 @@ function methodologyPage() {
 }
 
 
-function scoreReference(legacyCase, reference) {
-  const haystack = [reference.referenceTitle, reference.citation, reference.relevance, reference.applicability, reference.authorInstitution].filter(clean).join(" ").toLowerCase();
-  const titleWords = new Set(String(legacyCase.title || legacyCase.slug || "").toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 3));
-  const sourceWords = asArray(legacyCase.evidence?.officialSources).concat(asArray(legacyCase.evidence?.secondarySources)).flatMap((source) => String(source.label || "").toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 4));
-  let score = 0;
-  for (const word of titleWords) if (haystack.includes(word)) score += 3;
-  for (const word of sourceWords) if (haystack.includes(word)) score += 1;
-  return score;
-}
-
-async function legacyAliases(newSlugs, references) {
-  try {
-    const legacy = JSON.parse(await readFile(legacyDiagnosticPath, "utf8"));
-    const aliases = [];
-    for (const item of asArray(legacy.cases)) {
-      if (!item.slug || newSlugs.has(item.slug)) continue;
-      let best = null;
-      let bestScore = -1;
-      for (const ref of references) {
-        const score = scoreReference(item, ref);
-        if (score > bestScore) {
-          best = ref;
-          bestScore = score;
-        }
-      }
-      if (best) aliases.push({ slug: item.slug, reference: best, score: bestScore });
-    }
-    return aliases;
-  } catch {
-    return [];
-  }
+async function legacyAliases(references) {
+  const targets = JSON.parse(await readFile(aliasesPath, "utf8"));
+  const bySlug = new Map(references.map(reference => [reference.slug, reference]));
+  return Object.entries(targets).map(([slug, referenceSlug]) => {
+    const reference = bySlug.get(referenceSlug);
+    if (!reference) throw new Error("Missing canonical reference for alias " + slug);
+    return { slug, reference };
+  });
 }
 
 async function write(path, html) {
@@ -195,13 +177,17 @@ async function main() {
   const records = asArray(recordsData.records);
   const references = asArray(referencesData.references);
   const profiles = asArray(profilesData.countries);
-  const recordsById = byId(records);
   const referencesById = byId(references);
   const mappingDir = resolve(root, "mapping");
 
-  const aliases = await legacyAliases(new Set(records.map(record => record.slug)), references);
+  const aliases = await legacyAliases(references);
+  const reserved = new Set(["references", "methodology", ...aliases.map(alias => alias.slug)]);
+  if (records.some(record => reserved.has(record.slug))) throw new Error("Legacy route conflicts with a reserved Mapping path.");
   const editorial = await loadEditorialMapping(dataDir, records, references, aliases, profiles);
-  const editorialById = byId(editorial.entries);
+  const articles = [...editorial.entries, ...editorial.retained];
+  const byPath = new Map(articles.map(article => [article.path, article]));
+  const articlesById = new Map(records.map(record => [record.id, byPath.get("/mapping/" + record.slug + "/")]));
+  for (const article of articles) articlesById.set(article.id, article);
   const replaced = new Set(editorial.entries.map(entry => entry.slug));
   const shell = { esc, documentShell, jsonForHtml };
 
@@ -212,13 +198,13 @@ async function main() {
   }
   for (const entry of editorial.entries) {
     const original = records.find(record => record.slug === entry.slug);
-    await write(resolve(mappingDir, entry.slug, "index.html"), editorialPage(entry, original, editorialById, referencesById, shell));
+    await write(resolve(mappingDir, entry.slug, "index.html"), editorialPage(entry, original, articlesById, referencesById, editorial.useCases.systemResearchAdditions, shell));
   }
   await write(resolve(mappingDir, "references", "index.html"), referencesIndex(references));
-  for (const reference of references) await write(resolve(mappingDir, "references", reference.slug, "index.html"), referencePage(reference, recordsById));
+  for (const reference of references) await write(resolve(mappingDir, "references", reference.slug, "index.html"), referencePage(reference, articlesById));
   await write(resolve(mappingDir, "methodology", "index.html"), methodologyPage());
 
-  for (const alias of aliases) await write(resolve(mappingDir, alias.slug, "index.html"), referencePage(alias.reference, recordsById, alias.slug));
+  for (const alias of aliases) await write(resolve(mappingDir, alias.slug, "index.html"), referencePage(alias.reference, articlesById, alias.slug));
 
   const expectedRoutes = [resolve(root, "mapping.html"), resolve(mappingDir, "references", "index.html"), resolve(mappingDir, "methodology", "index.html"), ...new Set([...records, ...editorial.entries].map(record => resolve(mappingDir, record.slug, "index.html"))), ...references.map((reference) => resolve(mappingDir, "references", reference.slug, "index.html")), ...aliases.map((alias) => resolve(mappingDir, alias.slug, "index.html"))];
   const missing = [];
@@ -226,19 +212,7 @@ async function main() {
     try { await readFile(route, "utf8"); } catch { missing.push(route); }
   }
   if (missing.length) throw new Error(`Missing generated mapping routes:\n${missing.join("\n")}`);
-  console.log(`Built Mapping with 34 editorial entries, including 14 updates at existing URLs, and ${records.length} records, ${references.length} reference pages, ${profiles.length} country profiles, ${aliases.length} preserved legacy URLs.`);
+  console.log(`Built Mapping with ${editorial.entries.length} editorial entries, ${editorial.retained.length} retained entries, ${references.length} reference pages, ${profiles.length} country profiles, ${aliases.length} preserved legacy URLs.`);
 }
 
 await main();
-
-
-
-
-
-
-
-
-
-
-
-

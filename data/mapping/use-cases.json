@@ -385,7 +385,10 @@
         }
       ],
       "evaluation": "Implementation reporting identified; completion or independent evaluation not established.",
-      "interpretation": "A contingent drawdown provides liquidity after disasters through a broader risk-financing instrument."
+      "interpretation": "A contingent drawdown provides liquidity after disasters through a broader risk-financing instrument.",
+      "related": [
+        "philippines-disaster-climate-cat-ddo"
+      ]
     }
   ],
   "comparison": [
@@ -537,7 +540,7 @@
     },
     {
       "label": "Reconstruction and subsequent local responsibilities",
-      "text": "The Central Sulawesi project financed resilient housing and public facilities. Its completion review describes asset handover to local governments, with staff and maintenance capacity risks and no assured earmarked maintenance funding. These risks do not establish actual service failure.",
+      "text": "The Central Sulawesi project financed resilient housing and public facilities. Its completion review describes asset handover to local governments, with staff and maintenance capacity risks and no assured earmarked maintenance funding. These risks do not establish actual service failure. General-purpose regional transfers do not establish actual maintenance expenditure.",
       "refs": [
         {
           "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
@@ -552,12 +555,38 @@
           "date": null,
           "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
           "locator": "Section 7, Institutional and Financial risks, pp. 13–14"
+        },
+        {
+          "title": "World Bank IEG, P169403, ICRR0024701, section 7, pp. 13–14",
+          "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+          "locator": "",
+          "publisher": "",
+          "date": null
+        },
+        {
+          "title": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction",
+          "url": "https://perpajakan.ddtc.co.id/en/legal-resource/central-tax-regulations/undang-undang-1-tahun-2022",
+          "locator": "",
+          "publisher": "",
+          "date": null
+        },
+        {
+          "title": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction — official Indonesian PDF",
+          "url": "https://jdih.pkp.go.id/produk-hukum/file/uu-nomor-1-tahun-2022.pdf",
+          "locator": "",
+          "publisher": "",
+          "date": null
         }
+      ],
+      "related": [
+        "palu-reconstruction",
+        "palu-evaluation",
+        "indonesia-general-allocation-fund-dau"
       ]
     },
     {
       "label": "Cross-border refugee financing",
-      "text": "The Cabinet Secretariat’s summary of the 2016 refugee regulation identifies national budget financing through relevant ministries and agencies and other lawful sources. Local authorities have shelter-related responsibilities. Actual transfers, local expenditure and access to ordinary programmes are not established.",
+      "text": "The Cabinet Secretariat’s summary of the 2016 refugee regulation identifies national budget financing through relevant ministries and agencies and other lawful sources. Local authorities have shelter-related responsibilities. Actual transfers, local expenditure and access to ordinary programmes are not established. Article 40 of the 2016 regulation identifies the national budget of relevant ministries and agencies as a possible funding source.",
       "refs": [
         {
           "title": "President Jokowi Signs Presidential Regulation on Handling of Refugees from Abroad",
@@ -572,7 +601,38 @@
           "date": null,
           "url": "https://setkab.go.id/en/president-jokowi-signs-presidential-regulation-on-handling-of-refugees-from-abroad/",
           "locator": "Shelter paragraphs following Article 17"
+        },
+        {
+          "title": "Government of Indonesia, Presidential Regulation 125/2016, especially Articles 2, 5–7, 40 and 42; official register and linked original",
+          "url": "https://peraturan.bpk.go.id/Details/41029/perpres-no-125-tahun-2016",
+          "locator": "",
+          "publisher": "",
+          "date": null
+        },
+        {
+          "title": "Cabinet Secretariat, announcement of regulation",
+          "url": "https://setkab.go.id/presiden-jokowi-teken-perpres-penanganan-pengungsi-dari-luar-negeri/",
+          "locator": "",
+          "publisher": "",
+          "date": null
+        },
+        {
+          "title": "UNHCR country overview, domestic legal framework and inclusion priorities",
+          "url": "https://www.unhcr.org/where-we-work/countries/indonesia",
+          "locator": "",
+          "publisher": "",
+          "date": null
+        },
+        {
+          "title": "Cabinet Secretariat, discussion of refugee financing and policy reform (historical)",
+          "url": "https://setkab.go.id/upaya-penanganan-pengungsi-luar-negeri-di-indonesia/",
+          "locator": "",
+          "publisher": "",
+          "date": null
         }
+      ],
+      "related": [
+        "indonesia-presidential-regulation-125-2016-refugees"
       ]
     }
   ],
@@ -1050,7 +1110,7 @@
     },
     {
       "label": "Historical relocation experience",
-      "text": "Earlier research in Long An and Dong Thap documents varied safety, water, livelihoods and debt outcomes. Household debt is not automatically public fiscal exposure.",
+      "text": "Earlier research in Long An and Dong Thap documents varied safety, water, livelihoods and debt outcomes. Household debt is not automatically public fiscal exposure. The historical research describes preferential household loans and difficulties some households experienced maintaining incomes and servicing debt.",
       "refs": [
         {
           "title": "Migration, Resettlement and Climate Change in Viet Nam",
@@ -1072,7 +1132,17 @@
           "date": null,
           "url": "https://environmentalmigration.iom.int/sites/g/files/tmzbdl1411/files/documents/2023-09/migration-and-climate-change_bw.pdf",
           "locator": "Executive summary, p.3; Box 4 discussion"
+        },
+        {
+          "title": "Chun, J. M. (11 June 2015). Planned relocations in the Mekong Delta, Vietnam: A successful model for climate change adaptation, a cautionary tale, or both? Brookings",
+          "url": "https://www.brookings.edu/articles/planned-relocations-in-the-mekong-delta-vietnam-a-successful-model-for-climate-change-adaptation-a-cautionary-tale-or-both/",
+          "locator": "published research summary, paragraphs on targeting, loan design, participation and outcomes; full report linked on page",
+          "publisher": "",
+          "date": null
         }
+      ],
+      "related": [
+        "vietnam-mekong-delta-relocation-household-finance"
       ]
     },
     {
@@ -1104,23 +1174,18 @@
       "status": "Closed",
       "approved": "10 June 2016",
       "amount": "US$310m original IDA credit + US$6.09m additional GEF grant",
-      "closing": "Closed 30 June 2025",
+      "closing": "World Bank completion reporting confirms closure",
       "purpose": "Climate-smart planning, water and land management, institutional capacity and livelihood transformation.",
       "components": [
         [
           "IDA credit",
           "US$310m",
-          "US$261.8m disbursed, per IEG"
+          "Original financing"
         ],
         [
           "GEF additional grant",
           "US$6.09m",
-          "US$5.3m disbursed, per IEG"
-        ],
-        [
-          "Borrower contribution",
-          "US$77m planned",
-          "US$64.9m actual, per IEG"
+          "Additional grant financing"
         ]
       ],
       "docs": [
@@ -1684,6 +1749,1827 @@
         }
       ],
       "entry": "singapore-migrant-worker-medical-insurance"
+    }
+  ],
+  "countryResearchAdditions": {
+    "Philippines": {
+      "domestic": [
+        {
+          "label": "General-purpose local transfers",
+          "text": "General-purpose National Tax Allotment (NTA) transfers finance devolved local responsibilities. The FY2026 final allocation of approximately PHP1.19 trillion used the 2024 census. For provinces, cities and municipalities the statutory distribution weights population, land area and equal shares; barangays have separate rules. Population-based allocation may not reflect changes in service demand contemporaneously.",
+          "refs": [
+            {
+              "title": "Republic Act 7160 (10 October 1991), Local Government Code, sections 17, 285–286",
+              "url": "https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "DBM, Local Budget Memorandum 92B (26 December 2025), pp. 1–2, items 1–3 and 6",
+              "url": "https://www.dbm.gov.ph/wp-content/uploads/Issuances/2025/Local-Budget-Memorandum/LOCAL-BUDGET-MEMORANDUM-NO-92B.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "philippines-national-tax-allotment"
+          ]
+        },
+        {
+          "label": "Targeted local recovery financing",
+          "text": "The FY2026 budget also appropriates PHP15.33 billion for Disaster Rehabilitation and Reconstruction Assistance Program for LGUs. Eligible uses include housing and resettlement, health, education, livelihoods and social protection, including qualifying conflict-related recovery. This is a targeted recovery mechanism rather than ordinary recurrent local funding.",
+          "refs": [
+            {
+              "title": "FY2026 General Appropriations Act, National Disaster Risk Reduction and Management Fund, Official Gazette 5 January 2026, p. 669, special provisions 4–6",
+              "url": "https://www.dbm.gov.ph/wp-content/uploads/GAA/GAA2026/VolumeIB/NDRRMF.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "philippines-disaster-rehabilitation-reconstruction-assistance-lgus"
+          ]
+        },
+        {
+          "label": "Domestic climate adaptation funding",
+          "text": "The People’s Survival Fund provides domestic financing for local adaptation, with a statutory opening and minimum balance of PHP1 billion under RA 10174. The balance requirement is distinct from annual appropriations and available uncommitted funds.",
+          "refs": [
+            {
+              "title": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20",
+              "url": "https://www.lawphil.net/statutes/repacts/ra2012/ra_10174_2012.html",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20 — alternate official e-library",
+              "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/50257",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Department of Finance, People's Survival Fund, About",
+              "url": "https://psf.dof.gov.ph/about/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Department of Finance, PSF nationwide caravan announcement (2025)",
+              "url": "https://www.dof.gov.ph/peoples-survival-fund-kicks-off-nationwide-caravan-to-empower-lgus-in-driving-climate-adaptation-and-resilience/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "philippines-peoples-survival-fund"
+          ]
+        },
+        {
+          "label": "Resettlement and regional IDP responsibilities",
+          "text": "The Yolanda turnover circular allocates responsibilities for transferred housing and infrastructure to LGUs, but does not specify a recurrent financing formula. The Bangsamoro IDP framework provides a distinct regional protection mandate. These arrangements connect legal responsibilities with public financing without establishing actual expenditures.",
+          "refs": [
+            {
+              "title": "NHA, Memorandum Circular 2021-011, 5 March 2021, pp. 1–2, sections 2.2 and 2.6",
+              "url": "https://law.upd.edu.ph/wp-content/uploads/2021/06/NHA-Memorandum-Circular-No-2021-011.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Republic Act 12216, 29 May 2025, sections 6 (III), 13, 18; NHA charter",
+              "url": "https://lawphil.net/statutes/repacts/ra2025/ra_12216_2025.html",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Bangsamoro Parliament, BAA No. 62 (27 September 2024), official act listing",
+              "url": "https://parliament.bangsamoro.gov.ph/bta-acts/an-act-protecting-and-promoting-the-rights-of-internally-displaced-persons-of-the-bangsamoro-autonomous-region-in-muslim-mindanao-providing-mechanisms-therefor-and-for-other-purposes/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "United Nations Philippines, BARMM law to protect internally displaced persons comes into effect",
+              "url": "https://philippines.un.org/en/285310-barmm-law-protect-internally-displaced-persons-comes-effect",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "BARMM Official Gazette, implementing rules, signed 5 March 2025",
+              "url": "https://officialgazette.bangsamoro.gov.ph/2025/09/17/irr-of-baa-no-62/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNHCR, parliamentary approval and displacement scope",
+              "url": "https://www.unhcr.org/ph/news/barmm-parliament-approves-idp-bill-3rd-reading",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNHCR, IRR signing and MSSD/BIDCC roles",
+              "url": "https://www.unhcr.org/ph/news/stories/stronger-protection-those-internally-displaced-bangsamoro-within-reach",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "philippines-yolanda-resettlement-handover",
+            "bangsamoro-idp-rights-act"
+          ]
+        }
+      ],
+      "projectLinks": {
+        "P180585": [
+          "philippines-disaster-climate-cat-ddo"
+        ]
+      }
+    },
+    "Indonesia": {
+      "domestic": [
+        {
+          "label": "General and targeted regional transfers",
+          "text": "Law 1/2022 links the General Allocation Fund to estimated fiscal gaps and service requirements; its architecture includes designated and unrestricted funding. Ministry of Finance Regulation 29/2024 describes a separate central-to-regional rehabilitation and reconstruction grant mechanism. These arrangements potentially address different phases of recovery, but neither establishes funding adequacy or actual expenditure at reconstructed settlements.",
+          "refs": [
+            {
+              "title": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction",
+              "url": "https://perpajakan.ddtc.co.id/en/legal-resource/central-tax-regulations/undang-undang-1-tahun-2022",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction — official Indonesian PDF",
+              "url": "https://jdih.pkp.go.id/produk-hukum/file/uu-nomor-1-tahun-2022.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, PMK 29/2024, official regulatory summary",
+              "url": "https://jdih.kemenkeu.go.id/dok/pmk-29-tahun-2024/summary",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, PMK 29/2024, official regulatory summary — full regulation landing page",
+              "url": "https://jdih.kemenkeu.go.id/dok/pmk-29-tahun-2024",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-general-allocation-fund-dau",
+            "indonesia-post-disaster-rehabilitation-reconstruction-grants"
+          ]
+        },
+        {
+          "label": "Ordinary social assistance financing",
+          "text": "PKH and Sembako demonstrate that ordinary social benefits depend on programme selection and distinct delivery arrangements. Sembako’s 2023 regulation provides for nationally financed benefits and allows operating costs to draw on national and regional budgets. National programme distributions do not identify displacement-specific expenditure.",
+          "refs": [
+            {
+              "title": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+              "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+              "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28 — accessible legal reproduction",
+              "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+              "url": "https://cekbansos.kemensos.go.id/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+              "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 4/2023, 26 July 2023, Articles 1, 5–6, payment provisions, 25–29",
+              "url": "https://peraturan.bpk.go.id/Download/339294/Permensos_Nomor_4_Tahun_2023.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-program-keluarga-harapan-pkh",
+            "indonesia-program-sembako-food-assistance"
+          ]
+        }
+      ],
+      "development": []
+    },
+    "Vietnam": {
+      "domestic": [
+        {
+          "label": "Budget decentralization and contingencies",
+          "text": "The state budget framework distinguishes balancing and targeted transfers from exceptional contingency financing. UNICEF-hosted research in May 2026 documents constraints on commune-level disaster response funding and the need to escalate financing to higher levels.",
+          "refs": [
+            {
+              "title": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42",
+              "url": "https://thuvienphapluat.vn/van-ban/EN/Tai-chinh-nha-nuoc/Integrated-document-89-VBHN-VPQH-2026-Law-State-Budget/708058/tieng-anh.aspx?tab=0",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42 — original law",
+              "url": "https://english.luatvietnam.vn/law-no-89-2025-qh15-on-the-state-budget-dated-june-25-2025-of-the-national-assembly-405621-doc1.html",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Vietnam Government Portal, 24 November 2025, government announcement of Decisions 2572/QD-TTg and 2549/QD-TTg",
+              "url": "https://en.baochinhphu.vn/govt-continues-to-provide-emergency-relief-for-four-flood-ravaged-provinces-111251124092010056.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Study on Financing Options for Shock-Responsive Social Protection in Viet Nam (2026), pp. 28–29, footnotes 50–57, hosted by UNICEF Viet Nam",
+              "url": "https://www.unicef.org/vietnam/media/19896/file/Final%20Report%20on%20Financing%20Options%20for%20SRSP%202026%20-Viet-11%20May%202026.pdf.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-state-budget-decentralization-contingency-finance",
+            "vietnam-shock-responsive-social-protection-financing"
+          ]
+        },
+        {
+          "label": "Routine social assistance and receiving commune responsibilities",
+          "text": "Decree 335/2026 places routine social assistance and administration within state budget rules and provides an intercommune transfer procedure for existing beneficiaries who change residence and request continued assistance. The applicable local rate and payment administration depend on the receiving commune.",
+          "refs": [
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+              "url": "https://vanban.chinhphu.vn/?classid=1&docid=219249&pageid=27160",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+              "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-335-2026-nd-cp-470340.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-335-2026-nd-cp-quy-dinh-chinh-sach-tro-giup-xa-hoi-119260823121930492.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/chinh-phu-tang-muc-chuan-tro-giup-xa-hoi-119260823061658298.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+              "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-335-2026-ND-CP-chinh-sach-tro-giup-xa-hoi-721324.aspx",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+              "url": "https://camnangluat.vn/dieu/nghi-dinh-335-2026-nd-cp-dieu-8/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+              "url": "https://phuninh.danang.gov.vn/Portals/0/337_TB%20Tro%20giup%20XH.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 335/2026/ND-CP, Arts. 4, 8(3), 27, 32, pp. 2, 6, 22, 25–27",
+              "url": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/9/335_2026_ND-CP%20nen.639249925557550195.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-regular-social-assistance-portability"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "id": "FP013",
+          "title": "Improving resilience of vulnerable coastal communities to climate change",
+          "bank": "GCF / UNDP",
+          "status": "Closed",
+          "approved": "30 Jun 2016",
+          "amount": "US$29.523m GCF financing",
+          "closing": "GCF lists completion on 11 Jul 2024. UNDP held a completion workshop in December 2024.",
+          "purpose": "Climate-resilient housing, mangrove restoration and disaster risk information.",
+          "interpretation": "UNDP reports 4,966 resilient houses and incorporation of the model into the national poverty reduction programme. This concerns in-situ resilience, not verified prevented displacement or sustained recurrent expenditure.",
+          "evaluation": "Final evaluation listed by GCF; no findings attributed.",
+          "components": [
+            [
+              "GCF financing",
+              "US$29.523m",
+              "Project portfolio"
+            ],
+            [
+              "Overall budget",
+              "US$42m",
+              "Reported by UNDP at completion; not additive"
+            ]
+          ],
+          "docs": [
+            {
+              "title": "GCF, FP013 project portfolio, GCF financing",
+              "url": "https://www.greenclimate.fund/portfolio/projects/fp013?page=1",
+              "locator": "Project timeline and financing",
+              "date": null,
+              "kind": "financing"
+            },
+            {
+              "title": "UNDP, Improving Resilience of Vulnerable Coastal Communities to Climate Change in Viet Nam, design and implementation",
+              "url": "https://www.adaptation-undp.org/projects/improving-resilience-vulnerable-coastal-communities-climate-change-viet-nam",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "UNDP (17 December 2024), project completion workshop and outputs",
+              "url": "https://www.undp.org/vietnam/press-releases/building-sustainable-future-coastal-communities-face-climate-change",
+              "locator": "",
+              "date": null,
+              "kind": "completion"
+            },
+            {
+              "title": "Government News (17 August 2024), Ca Mau safe houses, local cost-sharing and output",
+              "url": "https://en.baochinhphu.vn/undp-hands-over-safe-houses-to-needy-residents-in-ca-mau-111240817101744747.htm",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "GCF (14 February 2025), final evaluation report, FP013",
+              "url": "https://www.greenclimate.fund/document/final-evaluation-report-fp013-improving-resilience-vulnerable-coastal-communities-climate",
+              "locator": "Official evaluation listing; no findings attributed.",
+              "date": null,
+              "kind": "evaluation"
+            }
+          ],
+          "related": [
+            "vietnam-gcf-coastal-resilience-housing-fp013"
+          ]
+        }
+      ]
+    },
+    "Myanmar": {
+      "governance": [
+        {
+          "label": "Institutional continuity and financing interruption",
+          "text": "The interruption of government-implemented development financing after 2021 is distinct from the persistence of essential services through community, ethnic and international institutions. The maternal and child cash transfer experience illustrates the difference between household-level effects of an earlier intervention, interrupted programme expansion and subsequent partner-delivered assistance.",
+          "refs": [
+            {
+              "title": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+              "url": "https://doi.org/10.1016/j.tjnut.2023.02.009",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+              "url": "https://www.unicef.org/myanmar/press-releases/department-social-welfare-unveils-key-findings-formative-evaluation-maternal-and",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+              "url": "https://documents1.worldbank.org/curated/en/099060426111037556/pdf/P164129-5ae624ef-fafc-4c3c-ada2-8c9b0850de85.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Cash transfers lift poor families out of despair",
+              "url": "https://www.unicef.org/myanmar/stories/cash-transfers-lift-poor-families-out-despair",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Social Protection investment case, April 2026",
+              "url": "https://www.unicef.org/myanmar/media/13611/file/Myanmar%20Investment%20Case_Social%20Protection_April%202026.pdf.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-maternal-child-cash-transfer"
+          ]
+        }
+      ],
+      "development": [
+        {
+          "label": "Third-party development financing",
+          "text": "The World Bank-managed MCLAP grant is listed at US$25 million with WFP, FAO and ICRC implementing targeted support. SCORE documentation describes ICRC and UNOPS delivery. Financing envelopes and project status do not establish actual expenditure or outcomes.",
+          "refs": [
+            {
+              "title": "World Bank, Restructuring Paper, P181475, November 2026, section I, paras. 1–4 and Table 1",
+              "url": "https://documents1.worldbank.org/curated/en/099111626075548030/pdf/P181475-8de69de2-274a-4c15-97db-ecf679e7386d.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Supporting the People of Myanmar, MCLAP project listing",
+              "url": "https://www.worldbank.org/en/brief/2024/10/02/supporting-the-people-of-myanmar",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, public disclosure catalogue for P181475 restructuring paper",
+              "url": "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099111626075548030",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Concept environmental and social review documentation, P508006, March 2025, paras. 10–13, pp. 4–5",
+              "url": "https://documents1.worldbank.org/curated/en/099032725221060185/pdf/P508006-74814908-455e-4e3b-824f-b6417a4d07b3.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Financing Agreement E4550-MM, disclosure June 2025",
+              "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099060525095021268",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Implementation Status and Results Report, sequence 2, December 2025",
+              "url": "https://documents1.worldbank.org/curated/en/099120925091017156/pdf/P508006-48091f73-ea19-41f7-a5ad-efea0b9662fc.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-community-livelihood-assistance-project",
+            "myanmar-strengthening-community-resilience-project"
+          ]
+        }
+      ],
+      "domestic": [],
+      "projects": [
+        {
+          "id": "P164129",
+          "title": "Maternal and Child Cash Transfers for Improved Nutrition",
+          "bank": "World Bank IDA",
+          "status": "Closed",
+          "approved": "26 Sep 2019",
+          "amount": "IDA credit; amount not stated",
+          "closing": "IEG records project closure on 31 Mar 2025",
+          "purpose": "Government-oriented expansion of maternal and child cash transfers.",
+          "interpretation": "Financing interrupted after 2021; subsequent partner-delivered assistance does not establish continuity of government enrolment.",
+          "evaluation": "The 2026 IEG review distinguishes financing cancellation from project closure.",
+          "components": [
+            [
+              "IDA credit",
+              "Amount not stated",
+              "Undisbursed financing cancelled June 2024"
+            ]
+          ],
+          "docs": [
+            {
+              "title": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+              "url": "https://doi.org/10.1016/j.tjnut.2023.02.009",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+              "url": "https://www.unicef.org/myanmar/press-releases/department-social-welfare-unveils-key-findings-formative-evaluation-maternal-and",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+              "url": "https://documents1.worldbank.org/curated/en/099060426111037556/pdf/P164129-5ae624ef-fafc-4c3c-ada2-8c9b0850de85.pdf",
+              "locator": "",
+              "date": null,
+              "kind": "evaluation"
+            },
+            {
+              "title": "UNICEF Myanmar, Cash transfers lift poor families out of despair",
+              "url": "https://www.unicef.org/myanmar/stories/cash-transfers-lift-poor-families-out-despair",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "UNICEF Myanmar, Social Protection investment case, April 2026",
+              "url": "https://www.unicef.org/myanmar/media/13611/file/Myanmar%20Investment%20Case_Social%20Protection_April%202026.pdf.pdf",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            }
+          ],
+          "related": [
+            "myanmar-maternal-child-cash-transfer"
+          ]
+        },
+        {
+          "id": "P181475",
+          "title": "Community Livelihood Assistance Project",
+          "bank": "World Bank / JSDF",
+          "status": "Unknown",
+          "approved": "31 Mar 2025",
+          "amount": "US$25m grant",
+          "closing": "Scheduled for 15 Jan 2027 in the November 2026 restructuring paper",
+          "purpose": "Targeted community livelihood assistance.",
+          "interpretation": "WFP, FAO and ICRC implementation; grant amount not actual expenditure.",
+          "evaluation": "No outcome established by project listing.",
+          "components": [
+            [
+              "JSDF grant",
+              "US$25m",
+              "World Bank public project listing"
+            ]
+          ],
+          "docs": [
+            {
+              "title": "World Bank, Restructuring Paper, P181475, November 2026, section I, paras. 1–4 and Table 1",
+              "url": "https://documents1.worldbank.org/curated/en/099111626075548030/pdf/P181475-8de69de2-274a-4c15-97db-ecf679e7386d.pdf",
+              "locator": "Section I, paragraphs 1–4 and table 1",
+              "date": null,
+              "kind": "implementation"
+            },
+            {
+              "title": "World Bank, Supporting the People of Myanmar, MCLAP project listing",
+              "url": "https://www.worldbank.org/en/brief/2024/10/02/supporting-the-people-of-myanmar",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "World Bank, public disclosure catalogue for P181475 restructuring paper",
+              "url": "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099111626075548030",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            }
+          ],
+          "related": [
+            "myanmar-community-livelihood-assistance-project"
+          ]
+        },
+        {
+          "id": "P508006",
+          "title": "Strengthening Community Resilience Project",
+          "bank": "World Bank IDA",
+          "status": "Unknown",
+          "approved": "29 May 2025",
+          "amount": "IDA financing; amount not stated",
+          "closing": "Current closing status not confirmed",
+          "purpose": "Third-party delivery supporting vulnerable communities.",
+          "interpretation": "ICRC and UNOPS financing architecture; component amounts and current implementation not established.",
+          "evaluation": "Implementation report listed; no outcomes inferred.",
+          "components": [
+            [
+              "IDA-supported operation",
+              "Amount not stated",
+              "Financing documentation"
+            ]
+          ],
+          "docs": [
+            {
+              "title": "World Bank, Concept environmental and social review documentation, P508006, March 2025, paras. 10–13, pp. 4–5",
+              "url": "https://documents1.worldbank.org/curated/en/099032725221060185/pdf/P508006-74814908-455e-4e3b-824f-b6417a4d07b3.pdf",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "World Bank, Supporting the People of Myanmar, SCORE listing",
+              "url": "https://www.worldbank.org/en/brief/2024/10/02/supporting-the-people-of-myanmar",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "World Bank, Financing Agreement E4550-MM, disclosure June 2025",
+              "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099060525095021268",
+              "locator": "",
+              "date": null,
+              "kind": "other"
+            },
+            {
+              "title": "World Bank, Implementation Status and Results Report, sequence 2, December 2025",
+              "url": "https://documents1.worldbank.org/curated/en/099120925091017156/pdf/P508006-48091f73-ea19-41f7-a5ad-efea0b9662fc.pdf",
+              "locator": "Page 1, approval date; sections 4 and 7, implementation and key dates",
+              "date": null,
+              "kind": "implementation"
+            }
+          ],
+          "related": [
+            "myanmar-strengthening-community-resilience-project"
+          ]
+        }
+      ]
+    },
+    "Lao PDR": {
+      "domestic": [
+        {
+          "label": "Compensation and livelihood restoration obligations",
+          "text": "The 2016 compensation decree’s published English translation assigns project owners obligations to budget for compensation and livelihood restoration and cover shortfalls. This is a dated legal framework; the applicable obligations depend on each project’s legal and contractual arrangements.",
+          "refs": [
+            {
+              "title": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction",
+              "url": "https://www.refworld.org/legal/decreees/natlegbod/2016/en/147828",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction — English PDF",
+              "url": "https://www.refworld.org/sites/default/files/2024-04/decree_on_compensation_and_resettlement_management_in_development_projects_no._84_gol_5_april_2016.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Law on Resettlement and Vocation (2018), promulgation",
+              "url": "https://www.refworld.org/legal/decreees/natlegbod/2018/151562",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Law on Resettlement and Vocation (2018), promulgation — text and synopsis",
+              "url": "https://data.laos.opendevelopmentmekong.net/laws_record/law-on-resettlement-and-vocation",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "lao-pdr-compensation-resettlement-development-projects"
+          ]
+        },
+        {
+          "label": "Continuity of downstream livelihood support",
+          "text": "The historical Nam Theun 2 independent evaluation identifies an actual discontinuity in downstream livelihood support after the designated US$16 million allocation and an additional US$2.3 million extension were exhausted and successor government funding did not materialize. The downstream population is distinct from the physically relocated plateau households.",
+          "refs": [
+            {
+              "title": "World Bank IEG, Lao PDR Nam Theun 2 project performance assessment report, objective 3 and objective 4, printed pp. 59–61",
+              "url": "https://ieg.worldbankgroup.org/sites/default/files/Data/reports/ppar_laopdrnamtheun2.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "laos-nam-theun-2-resettlement-livelihoods"
+          ]
+        }
+      ],
+      "development": [
+        {
+          "label": "Aligned sovereign and humanitarian insurance",
+          "text": "The July 2025 SEADRIF sovereign policy provides up to US$16 million over its two-year term. WFP’s separately subscribed 2026 policy provides up to US$1.1 million over twelve months. Their aligned reported-impact triggers coordinate financing activation rather than creating a joint entitlement. SEADRIF reported US$2 million paid in September 2025 and approximately US$2.28 million in combined government/WFP payments in September 2026. The combined total covers both recipients. Coverage, premiums, payments and actual expenditure are distinct.",
+          "refs": [
+            {
+              "title": "SEADRIF (18 July 2025), Lao PDR and SEADRIF sign sovereign disaster insurance, policy terms and premium support",
+              "url": "https://seadrif.org/news/lao-pdr-and-seadrif-sign-sovereign-disaster-insurance-with-world-s-first-reported-impact-trigger/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, SEADRIF: Strengthening Financial Resilience in Southeast Asia, P170913, Implementation Completion and Results Report, data sheet and paras 27–30 (printed pp. 8–9)",
+              "url": "https://documents1.worldbank.org/curated/en/099021126140515159/pdf/BOSIB-617e47c3-bdcf-4fbd-9747-15c7cda142d4.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "SEADRIF (September 2025), US$2m payout announcement",
+              "url": "https://seadrif.org/news/seadrif-insurance-company-makes-payout-of-us2-million-to-support-lao-pdr-government/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "SEADRIF (4 September 2026), additional financing and cumulative payouts",
+              "url": "https://seadrif.org/news/seadrif-releases-additional-financing-as-lao-pdr-flood-impacts-grow-taking-total-payouts-to-us2-28-million/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "WFP (2026), SEADRIF and WFP introduce impact-based insurance for vulnerable people in Lao PDR, coverage, financing, trigger and response plan",
+              "url": "https://www.wfp.org/news/seadrif-and-wfp-introduce-impact-based-insurance-vulnerable-people-lao-pdr",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "SEADRIF (1 September 2026), first combined payouts",
+              "url": "https://seadrif.org/news/seadrif-delivers-us1-14-million-in-payouts-to-lao-pdr-government-and-wfp-in-five-business-days-following-heavy-rainfall-and-widespread-flooding/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "laos-seadrif-sovereign-disaster-risk-insurance",
+            "laos-seadrif-wfp-shock-responsive-insurance"
+          ]
+        }
+      ]
+    },
+    "Thailand": {
+      "development": [
+        {
+          "label": "Refugee inclusion financing",
+          "text": "Externally financed refugee inclusion support and community-based migrant health protection operate alongside statutory health and employment arrangements. The EU announced a EUR15 million programme on 20 April 2026 covering shelter services, employment readiness, healthcare and child protection and inclusion. TBC’s mid-2026 report describes pressure on essential assistance and a changing employment context. Neither establishes that ordinary Thai budgets now finance all continuing services.",
+          "refs": [
+            {
+              "title": "EU Delegation to Thailand, European Union launches new programme to support sustainable solutions for Myanmar displaced persons in Thailand, 20 April 2026",
+              "url": "https://www.eeas.europa.eu/delegations/thailand/european-union-launches-new-programme-support-sustainable-solutions-myanmar-displaced-persons_en",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "TBC, Mid-Year Overview: January–June 2026, context and financial overview, pp. 14–15, expenditure table",
+              "url": "https://www.theborderconsortium.org/wp-content/uploads/2026/11/Mid-Year-Overview-Report-Jan-Jun-2026-1.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "The impact of the health microinsurance M-FUND on the utilization of health services among migrant workers and their dependents in Thailand: A case-control study (2024), Journal of Migration and Health",
+              "url": "https://doi.org/10.1016/j.jmh.2024.100236",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "L'Initiative / Expertise France, M-Fund: A low-cost, not-for-profit health access fund for migrants in the Greater Mekong Subregion, project dates, funding and description",
+              "url": "https://linitiative.expertisefrance.fr/en/projects-we-support/m-fund-head-insurance-for-migrants/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "thailand-eu-refugee-inclusion-self-reliance-financing",
+            "thailand-myanmar-border-consortium-financing",
+            "thailand-m-fund-migrant-health-protection"
+          ]
+        }
+      ]
+    }
+  },
+  "systemResearchAdditions": [
+    {
+      "route": "Indonesia-social-protection",
+      "country": "Indonesia",
+      "system": "social protection",
+      "description": "Indonesia connects national welfare data with separately financed benefits. Eligibility, enrolment, payment and service capacity remain distinct.",
+      "rows": [
+        {
+          "label": "DTSEN",
+          "text": "National targeting information and proposals for updates; programme criteria and available quotas determine selection separately.",
+          "refs": [
+            {
+              "title": "Regulation 3/2025, Arts. 14, 16–17",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 3/2025, Arts. 14, 16–17 — legal reproduction",
+              "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+              "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+              "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+              "url": "https://cekbansos.kemensos.go.id/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+              "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-registry",
+            "indonesia-program-keluarga-harapan-pkh"
+          ]
+        },
+        {
+          "label": "PKH",
+          "text": "Conditional cash assistance for selected poor and vulnerable families; the official 2026 regulation listing and legal summary connect selection to DTSEN.",
+          "refs": [
+            {
+              "title": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+              "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+              "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28 — accessible legal reproduction",
+              "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+              "url": "https://cekbansos.kemensos.go.id/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+              "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-program-keluarga-harapan-pkh"
+          ]
+        },
+        {
+          "label": "Sembako",
+          "text": "Food assistance financed nationally; operating costs may draw on national and regional budgets under the 2023 regulation.",
+          "refs": [
+            {
+              "title": "Minister of Social Affairs Regulation 4/2023, 26 July 2023, Articles 1, 5–6, payment provisions, 25–29",
+              "url": "https://peraturan.bpk.go.id/Download/339294/Permensos_Nomor_4_Tahun_2023.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 13–17, 27",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-program-sembako-food-assistance"
+          ]
+        },
+        {
+          "label": "Emergency response",
+          "text": "Regulation 3/2025, Art. 16 permits exceptions to mandatory DTSEN use and reporting of recipients for proposed registry inclusion.",
+          "refs": [
+            {
+              "title": "Regulation 3/2025, Arts. 14, 16–17",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 3/2025, Arts. 14, 16–17 — legal reproduction",
+              "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+              "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+              "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+              "url": "https://cekbansos.kemensos.go.id/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+              "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-registry",
+            "indonesia-program-keluarga-harapan-pkh"
+          ]
+        },
+        {
+          "label": "Delivery",
+          "text": "Government reports aggregate programme distributions through September 2026. PKH and Sembako populations may overlap.",
+          "refs": [
+            {
+              "title": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+              "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+              "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28",
+              "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28 — accessible legal reproduction",
+              "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+              "url": "https://cekbansos.kemensos.go.id/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+              "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+              "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Minister of Social Affairs Regulation 4/2023, 26 July 2023, Articles 1, 5–6, payment provisions, 25–29",
+              "url": "https://peraturan.bpk.go.id/Download/339294/Permensos_Nomor_4_Tahun_2023.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "indonesia-program-keluarga-harapan-pkh",
+            "indonesia-program-sembako-food-assistance"
+          ]
+        }
+      ],
+      "limitations": "Registry inclusion does not establish enrolment, benefit receipt or uninterrupted payments after movement. Aggregate national distributions do not establish displacement-specific access or expenditure.",
+      "related": [
+        "indonesia-registry",
+        "indonesia-program-keluarga-harapan-pkh",
+        "indonesia-program-sembako-food-assistance"
+      ]
+    },
+    {
+      "route": "Vietnam-social-protection",
+      "country": "Vietnam",
+      "system": "social protection",
+      "description": "Routine categorical assistance is administered through communes and financed under state budget rules. Decree 335/2026 establishes a specific procedure for existing beneficiaries who move.",
+      "rows": [
+        {
+          "label": "Regular benefits",
+          "text": "VND540,000 reference amount under the 2026 decree, with category-specific multipliers.",
+          "refs": [
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+              "url": "https://vanban.chinhphu.vn/?classid=1&docid=219249&pageid=27160",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+              "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-335-2026-nd-cp-470340.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-335-2026-nd-cp-quy-dinh-chinh-sach-tro-giup-xa-hoi-119260823121930492.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/chinh-phu-tang-muc-chuan-tro-giup-xa-hoi-119260823061658298.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+              "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-335-2026-ND-CP-chinh-sach-tro-giup-xa-hoi-721324.aspx",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+              "url": "https://camnangluat.vn/dieu/nghi-dinh-335-2026-nd-cp-dieu-8/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+              "url": "https://phuninh.danang.gov.vn/Portals/0/337_TB%20Tro%20giup%20XH.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 335/2026/ND-CP, Arts. 4, 8(3), 27, 32, pp. 2, 6, 22, 25–27",
+              "url": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/9/335_2026_ND-CP%20nen.639249925557550195.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-regular-social-assistance-portability"
+          ]
+        },
+        {
+          "label": "Change of residence",
+          "text": "Article 8(3): recipient requests continued assistance; dossier transmitted to receiving commune, which determines the local rate from the month origin payment stopped.",
+          "refs": [
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+              "url": "https://vanban.chinhphu.vn/?classid=1&docid=219249&pageid=27160",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+              "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-335-2026-nd-cp-470340.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-335-2026-nd-cp-quy-dinh-chinh-sach-tro-giup-xa-hoi-119260823121930492.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/chinh-phu-tang-muc-chuan-tro-giup-xa-hoi-119260823061658298.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+              "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-335-2026-ND-CP-chinh-sach-tro-giup-xa-hoi-721324.aspx",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+              "url": "https://camnangluat.vn/dieu/nghi-dinh-335-2026-nd-cp-dieu-8/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+              "url": "https://phuninh.danang.gov.vn/Portals/0/337_TB%20Tro%20giup%20XH.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 335/2026/ND-CP, Arts. 4, 8(3), 27, 32, pp. 2, 6, 22, 25–27",
+              "url": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/9/335_2026_ND-CP%20nen.639249925557550195.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "National Assembly, Residence Law 68/2020/QH14, scope and Article 38; English legal reproduction",
+              "url": "https://english.luatvietnam.vn/law-no-68-2020-qh14-dated-november-13-2020-of-the-national-assembly-on-residence-195560-doc1.html",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 154/2024/ND-CP",
+              "url": "https://vanban.chinhphu.vn/?classid=0&docid=211821&pageid=27160",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 154/2024/ND-CP — Ministry of Public Security, replacement of Decree 62/2021",
+              "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-thi-hanh-luat-cu-tru-d1-t1590",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank (2016), Vietnam's household registration system",
+              "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/158711468188364218",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-regular-social-assistance-portability",
+            "vietnam-residence-law-household-registration-reform"
+          ]
+        },
+        {
+          "label": "Payment administration",
+          "text": "State budget rules and local payment records, treasury withdrawals and reporting; Phu Ninh notice documents implementation instructions.",
+          "refs": [
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+              "url": "https://vanban.chinhphu.vn/?classid=1&docid=219249&pageid=27160",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+              "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-335-2026-nd-cp-470340.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-335-2026-nd-cp-quy-dinh-chinh-sach-tro-giup-xa-hoi-119260823121930492.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government policy portal, new social assistance decree and reference amount",
+              "url": "https://xaydungchinhsach.chinhphu.vn/chinh-phu-tang-muc-chuan-tro-giup-xa-hoi-119260823061658298.htm",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+              "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-335-2026-ND-CP-chinh-sach-tro-giup-xa-hoi-721324.aspx",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+              "url": "https://camnangluat.vn/dieu/nghi-dinh-335-2026-nd-cp-dieu-8/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+              "url": "https://phuninh.danang.gov.vn/Portals/0/337_TB%20Tro%20giup%20XH.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "Government of Vietnam, Decree 335/2026/ND-CP, Arts. 4, 8(3), 27, 32, pp. 2, 6, 22, 25–27",
+              "url": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/9/335_2026_ND-CP%20nen.639249925557550195.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-regular-social-assistance-portability"
+          ]
+        },
+        {
+          "label": "Emergency support",
+          "text": "Separate emergency funding channels; May 2026 study describes escalation when commune resources are insufficient.",
+          "refs": [
+            {
+              "title": "Study on Financing Options for Shock-Responsive Social Protection in Viet Nam (2026), pp. 28–29, footnotes 50–57, hosted by UNICEF Viet Nam",
+              "url": "https://www.unicef.org/vietnam/media/19896/file/Final%20Report%20on%20Financing%20Options%20for%20SRSP%202026%20-Viet-11%20May%202026.pdf.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "vietnam-shock-responsive-social-protection-financing"
+          ]
+        }
+      ],
+      "limitations": "Formal benefit portability for existing recipients does not establish automatic new enrolment or uninterrupted payments. Receiving-system costs and actual additional fiscal transfers are not established by these sources.",
+      "related": [
+        "vietnam-regular-social-assistance-portability",
+        "vietnam-residence-law-household-registration-reform",
+        "vietnam-shock-responsive-social-protection-financing"
+      ]
+    },
+    {
+      "route": "Myanmar-social-protection",
+      "country": "Myanmar",
+      "system": "social protection",
+      "description": "The institutional landscape includes government-oriented historical programmes, externally financed cash assistance and third-party community interventions. These arrangements serve different beneficiaries at different times.",
+      "rows": [
+        {
+          "label": "Pre-coup MCCT",
+          "text": "Government-oriented programme expansion supported by development credit; earlier trial evidence distinct from the IDA operation.",
+          "refs": [
+            {
+              "title": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+              "url": "https://doi.org/10.1016/j.tjnut.2023.02.009",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+              "url": "https://www.unicef.org/myanmar/press-releases/department-social-welfare-unveils-key-findings-formative-evaluation-maternal-and",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+              "url": "https://documents1.worldbank.org/curated/en/099060426111037556/pdf/P164129-5ae624ef-fafc-4c3c-ada2-8c9b0850de85.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Cash transfers lift poor families out of despair",
+              "url": "https://www.unicef.org/myanmar/stories/cash-transfers-lift-poor-families-out-despair",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Social Protection investment case, April 2026",
+              "url": "https://www.unicef.org/myanmar/media/13611/file/Myanmar%20Investment%20Case_Social%20Protection_April%202026.pdf.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-maternal-child-cash-transfer"
+          ]
+        },
+        {
+          "label": "Subsequent maternal and child assistance",
+          "text": "UNICEF and partner-implemented assistance, distinct from continuity of government enrolment.",
+          "refs": [
+            {
+              "title": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+              "url": "https://doi.org/10.1016/j.tjnut.2023.02.009",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+              "url": "https://www.unicef.org/myanmar/press-releases/department-social-welfare-unveils-key-findings-formative-evaluation-maternal-and",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+              "url": "https://documents1.worldbank.org/curated/en/099060426111037556/pdf/P164129-5ae624ef-fafc-4c3c-ada2-8c9b0850de85.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Cash transfers lift poor families out of despair",
+              "url": "https://www.unicef.org/myanmar/stories/cash-transfers-lift-poor-families-out-despair",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "UNICEF Myanmar, Social Protection investment case, April 2026",
+              "url": "https://www.unicef.org/myanmar/media/13611/file/Myanmar%20Investment%20Case_Social%20Protection_April%202026.pdf.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-maternal-child-cash-transfer"
+          ]
+        },
+        {
+          "label": "Humanitarian cash",
+          "text": "Humanitarian coordination and planning guidance; not statutory entitlement or confirmed payment.",
+          "refs": [
+            {
+              "title": "OCHA, Myanmar HNRP 2026, pp. 31, 49–50 and underfunding scenario",
+              "url": "https://myanmar.un.org/sites/default/files/2026-01/MMR_HNRP_2026_EN_0.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-idp-cccm-cluster-governance"
+          ]
+        },
+        {
+          "label": "Community livelihoods",
+          "text": "Third-party development operations supporting vulnerable communities.",
+          "refs": [
+            {
+              "title": "World Bank, Restructuring Paper, P181475, November 2026, section I, paras. 1–4 and Table 1",
+              "url": "https://documents1.worldbank.org/curated/en/099111626075548030/pdf/P181475-8de69de2-274a-4c15-97db-ecf679e7386d.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Supporting the People of Myanmar, MCLAP project listing",
+              "url": "https://www.worldbank.org/en/brief/2024/10/02/supporting-the-people-of-myanmar",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, public disclosure catalogue for P181475 restructuring paper",
+              "url": "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099111626075548030",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Concept environmental and social review documentation, P508006, March 2025, paras. 10–13, pp. 4–5",
+              "url": "https://documents1.worldbank.org/curated/en/099032725221060185/pdf/P508006-74814908-455e-4e3b-824f-b6417a4d07b3.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Financing Agreement E4550-MM, disclosure June 2025",
+              "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099060525095021268",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "World Bank, Implementation Status and Results Report, sequence 2, December 2025",
+              "url": "https://documents1.worldbank.org/curated/en/099120925091017156/pdf/P508006-48091f73-ea19-41f7-a5ad-efea0b9662fc.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-community-livelihood-assistance-project",
+            "myanmar-strengthening-community-resilience-project"
+          ]
+        }
+      ],
+      "limitations": "The evidence does not establish continuity of individual enrolment or payments across these pathways.",
+      "related": [
+        "myanmar-maternal-child-cash-transfer",
+        "myanmar-idp-cccm-cluster-governance",
+        "myanmar-community-livelihood-assistance-project",
+        "myanmar-strengthening-community-resilience-project"
+      ]
+    },
+    {
+      "route": "Myanmar-healthcare",
+      "country": "Myanmar",
+      "system": "healthcare",
+      "description": "Health services have long involved government, ethnic, community and international institutions. Than et al.’s 2024 study describes changing cooperation and substantial disruption after the 2021 coup.",
+      "rows": [
+        {
+          "label": "Government provision",
+          "text": "Historically public institutions, workforce and facilities; disruption and institutional adaptation after 2021.",
+          "refs": [
+            {
+              "title": "Than et al. (2024), Assessing the role of non-state actors in health service delivery and health system resilience in Myanmar, International Journal for Equity in Health 23:221, historical context, Results and Discussion",
+              "url": "https://doi.org/10.1186/s12939-024-02292-3",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-non-state-health-systems"
+          ]
+        },
+        {
+          "label": "Ethnic and community providers",
+          "text": "Longstanding alternative institutions; continuing staffing, supplies, referral and financing needs.",
+          "refs": [
+            {
+              "title": "Than et al. (2024), Assessing the role of non-state actors in health service delivery and health system resilience in Myanmar, International Journal for Equity in Health 23:221, historical context, Results and Discussion",
+              "url": "https://doi.org/10.1186/s12939-024-02292-3",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-non-state-health-systems"
+          ]
+        },
+        {
+          "label": "Cross-border pathways",
+          "text": "Different providers and financing arrangements, including M-FUND on the Thai side.",
+          "refs": [
+            {
+              "title": "The impact of the health microinsurance M-FUND on the utilization of health services among migrant workers and their dependents in Thailand: A case-control study (2024), Journal of Migration and Health",
+              "url": "https://doi.org/10.1016/j.jmh.2024.100236",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "L'Initiative / Expertise France, M-Fund: A low-cost, not-for-profit health access fund for migrants in the Greater Mekong Subregion, project dates, funding and description",
+              "url": "https://linitiative.expertisefrance.fr/en/projects-we-support/m-fund-head-insurance-for-migrants/",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "thailand-m-fund-migrant-health-protection"
+          ]
+        }
+      ],
+      "limitations": "Coordination is not evidence of a unified health system, nationwide coverage or portable entitlements. Service access and household costs vary by pathway.",
+      "related": [
+        "myanmar-ethnic-non-state-health-systems",
+        "thailand-m-fund-migrant-health-protection"
+      ]
+    },
+    {
+      "route": "Myanmar-education",
+      "country": "Myanmar",
+      "system": "education",
+      "description": "Different education administrations have distinct curricula, institutions and financing requirements. Enrolment in the ministry system is not total national school attendance.",
+      "rows": [
+        {
+          "label": "Government schools",
+          "text": "Historical ministry-system enrolment and institutional disruption.",
+          "refs": [
+            {
+              "title": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+              "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+              "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-community-education-systems"
+          ]
+        },
+        {
+          "label": "Ethnic education",
+          "text": "Distinct administrations, curricula and locally organized delivery; community and external support.",
+          "refs": [
+            {
+              "title": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+              "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+              "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-community-education-systems"
+          ]
+        },
+        {
+          "label": "Other community provision",
+          "text": "Monastic, faith-based and other providers with varying arrangements.",
+          "refs": [
+            {
+              "title": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+              "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+              "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-community-education-systems"
+          ]
+        },
+        {
+          "label": "Cross-border education",
+          "text": "Thai public-school and complementary migrant-learning arrangements; recognition and progression are distinct from access.",
+          "refs": [
+            {
+              "title": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+              "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            },
+            {
+              "title": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+              "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+              "locator": "",
+              "publisher": "",
+              "date": null
+            }
+          ],
+          "related": [
+            "myanmar-ethnic-community-education-systems",
+            "thailand-education-access",
+            "thailand-education-research"
+          ]
+        }
+      ],
+      "limitations": "School networks and ministry enrolment cannot be summed into a displacement coverage rate. Teacher financing, learning documentation and progression matter for continuity.",
+      "related": [
+        "myanmar-ethnic-community-education-systems",
+        "thailand-education-access",
+        "thailand-education-research"
+      ]
+    }
+  ],
+  "systemResearchAmendments": [
+    {
+      "route": "Thailand-healthcare",
+      "row": {
+        "label": "Community-based migrant health protection",
+        "text": "M-FUND is a community-based contribution and subsidy pathway, distinct from statutory migrant insurance and direct donor-funded care.",
+        "refs": [
+          {
+            "title": "The impact of the health microinsurance M-FUND on the utilization of health services among migrant workers and their dependents in Thailand: A case-control study (2024), Journal of Migration and Health",
+            "url": "https://doi.org/10.1016/j.jmh.2024.100236",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          },
+          {
+            "title": "L'Initiative / Expertise France, M-Fund: A low-cost, not-for-profit health access fund for migrants in the Greater Mekong Subregion, project dates, funding and description",
+            "url": "https://linitiative.expertisefrance.fr/en/projects-we-support/m-fund-head-insurance-for-migrants/",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          },
+          {
+            "title": "Than et al. (2024), Assessing the role of non-state actors in health service delivery and health system resilience in Myanmar, International Journal for Equity in Health 23:221, historical context, Results and Discussion",
+            "url": "https://doi.org/10.1186/s12939-024-02292-3",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          }
+        ],
+        "related": [
+          "thailand-m-fund-migrant-health-protection",
+          "myanmar-ethnic-non-state-health-systems"
+        ]
+      }
+    },
+    {
+      "route": "Thailand-education",
+      "row": {
+        "label": "Cross-border learning continuity",
+        "text": "Myanmar’s ethnic and community education institutions operate alongside Thai public-school and migrant-learning arrangements. Access to education does not establish recognition of learning records or seamless progression.",
+        "refs": [
+          {
+            "title": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+            "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          },
+          {
+            "title": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+            "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          }
+        ],
+        "related": [
+          "myanmar-ethnic-community-education-systems"
+        ]
+      }
+    },
+    {
+      "route": "Thailand-employment",
+      "row": {
+        "label": "Transition from humanitarian assistance",
+        "text": "TBC and EU inclusion financing document the transition context. Neither establishes replacement of humanitarian assistance by employment or changes to legal eligibility.",
+        "refs": [
+          {
+            "title": "TBC, Mid-Year Overview: January–June 2026, context and financial overview, pp. 14–15, expenditure table",
+            "url": "https://www.theborderconsortium.org/wp-content/uploads/2026/11/Mid-Year-Overview-Report-Jan-Jun-2026-1.pdf",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          },
+          {
+            "title": "EU Delegation to Thailand, European Union launches new programme to support sustainable solutions for Myanmar displaced persons in Thailand, 20 April 2026",
+            "url": "https://www.eeas.europa.eu/delegations/thailand/european-union-launches-new-programme-support-sustainable-solutions-myanmar-displaced-persons_en",
+            "locator": "",
+            "publisher": "",
+            "date": null
+          }
+        ],
+        "related": [
+          "thailand-myanmar-border-consortium-financing",
+          "thailand-eu-refugee-inclusion-self-reliance-financing"
+        ]
+      }
     }
   ]
 }

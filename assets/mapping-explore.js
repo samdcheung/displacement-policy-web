@@ -3,7 +3,7 @@ import { setupInsights } from "./mapping-insights.js";
 
 const { entries, retained, taxonomy, useCases, profiles } =
   JSON.parse(document.getElementById("mapping-data").textContent);
-const byId = Object.fromEntries(entries.map(entry => [entry.id, entry]));
+const byId = Object.fromEntries([...entries, ...retained].map(entry => [entry.id, entry]));
 const $ = id => document.getElementById(id);
 const pageSize = 6;
 const filterIds = ["q", "geo", "type", "context", "driver", "sector", "theme"];

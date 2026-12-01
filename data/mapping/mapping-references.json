@@ -3,7 +3,7 @@
     "title": "References and Instruments",
     "version": "editorial-workbook",
     "description": "Canonical instruments and supporting sources linked to the country displacement governance mapping.",
-    "referenceCount": 218
+    "referenceCount": 317
   },
   "references": [
     {
@@ -562,7 +562,10 @@
       "relatedMappingRecordIds": [
         "vietnam-mekong-delta-climate-resettlement"
       ],
-      "sourceStatus": "New source from mapping update"
+      "sourceStatus": "New source from mapping update",
+      "relatedEditorialEntryIds": [
+        "vietnam-mekong-delta-relocation-household-finance"
+      ]
     },
     {
       "id": "calp-network",
@@ -676,7 +679,10 @@
       "relatedMappingRecordIds": [
         "cambodia-land-law-economic-land-concessions"
       ],
-      "sourceStatus": "Official source"
+      "sourceStatus": "Official source",
+      "relatedEditorialEntryIds": [
+        "cambodia-land-law-economic-land-concessions"
+      ]
     },
     {
       "id": "dasl-worker-dormitories-singapore-h2-2024-industry-report",
@@ -3190,7 +3196,10 @@
       "relatedMappingRecordIds": [
         "bangsamoro-idp-rights-act"
       ],
-      "sourceStatus": "New source from mapping update"
+      "sourceStatus": "New source from mapping update",
+      "relatedEditorialEntryIds": [
+        "bangsamoro-idp-rights-act"
+      ]
     },
     {
       "id": "unhcr-press-release-on-thai-cabinet-statelessness-resolution",
@@ -3496,7 +3505,10 @@
       "relatedMappingRecordIds": [
         "myanmar-maternal-child-cash-transfer"
       ],
-      "sourceStatus": "New source from mapping update"
+      "sourceStatus": "New source from mapping update",
+      "relatedEditorialEntryIds": [
+        "myanmar-maternal-child-cash-transfer"
+      ]
     },
     {
       "id": "unidad-en-l-nea",
@@ -4042,6 +4054,1986 @@
         "cambodia-ethnic-vietnamese-statelessness-documentation"
       ],
       "sourceStatus": "New source from mapping update"
+    },
+    {
+      "id": "bangsamoro-parliament-baa-no-62-27-september-2024-official-act-listi-7c0f9e8190f2",
+      "slug": "bangsamoro-parliament-baa-no-62-27-september-2024-official-act-listi-7c0f9e8190f2",
+      "referenceTitle": "Bangsamoro Parliament, BAA No. 62 (27 September 2024), official act listing",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://parliament.bangsamoro.gov.ph/bta-acts/an-act-protecting-and-promoting-the-rights-of-internally-displaced-persons-of-the-bangsamoro-autonomous-region-in-muslim-mindanao-providing-mechanisms-therefor-and-for-other-purposes/",
+      "citation": "Bangsamoro Parliament, BAA No. 62 (27 September 2024), official act listing",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "bangsamoro-idp-rights-act"
+      ]
+    },
+    {
+      "id": "united-nations-philippines-barmm-law-to-protect-internally-displaced-9f6f02c0209d",
+      "slug": "united-nations-philippines-barmm-law-to-protect-internally-displaced-9f6f02c0209d",
+      "referenceTitle": "United Nations Philippines, BARMM law to protect internally displaced persons comes into effect",
+      "referenceType": "",
+      "authorInstitution": "United Nations Philippines",
+      "year": 2024,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://philippines.un.org/en/285310-barmm-law-protect-internally-displaced-persons-comes-effect",
+      "citation": "United Nations Philippines, BARMM law to protect internally displaced persons comes into effect",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "bangsamoro-idp-rights-act"
+      ]
+    },
+    {
+      "id": "barmm-official-gazette-implementing-rules-signed-5-march-2025-d3d1b9d9275e",
+      "slug": "barmm-official-gazette-implementing-rules-signed-5-march-2025-d3d1b9d9275e",
+      "referenceTitle": "BARMM Official Gazette, implementing rules, signed 5 March 2025",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://officialgazette.bangsamoro.gov.ph/2025/09/17/irr-of-baa-no-62/",
+      "citation": "BARMM Official Gazette, implementing rules, signed 5 March 2025",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "bangsamoro-idp-rights-act"
+      ]
+    },
+    {
+      "id": "unhcr-parliamentary-approval-and-displacement-scope-726aebbb34ec",
+      "slug": "unhcr-parliamentary-approval-and-displacement-scope-726aebbb34ec",
+      "referenceTitle": "UNHCR, parliamentary approval and displacement scope",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.unhcr.org/ph/news/barmm-parliament-approves-idp-bill-3rd-reading",
+      "citation": "UNHCR, parliamentary approval and displacement scope",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "bangsamoro-idp-rights-act"
+      ]
+    },
+    {
+      "id": "government-of-indonesia-presidential-regulation-125-2016-especially-a8c1570d2ac2",
+      "slug": "government-of-indonesia-presidential-regulation-125-2016-especially-a8c1570d2ac2",
+      "referenceTitle": "Government of Indonesia, Presidential Regulation 125/2016, especially Articles 2, 5–7, 40 and 42; official register and linked original",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://peraturan.bpk.go.id/Details/41029/perpres-no-125-tahun-2016",
+      "citation": "Government of Indonesia, Presidential Regulation 125/2016, especially Articles 2, 5–7, 40 and 42; official register and linked original",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-presidential-regulation-125-2016-refugees"
+      ]
+    },
+    {
+      "id": "cabinet-secretariat-announcement-of-regulation-c76812f6833a",
+      "slug": "cabinet-secretariat-announcement-of-regulation-c76812f6833a",
+      "referenceTitle": "Cabinet Secretariat, announcement of regulation",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://setkab.go.id/presiden-jokowi-teken-perpres-penanganan-pengungsi-dari-luar-negeri/",
+      "citation": "Cabinet Secretariat, announcement of regulation",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-presidential-regulation-125-2016-refugees"
+      ]
+    },
+    {
+      "id": "unhcr-country-overview-domestic-legal-framework-and-inclusion-priori-ae5c3e159c62",
+      "slug": "unhcr-country-overview-domestic-legal-framework-and-inclusion-priori-ae5c3e159c62",
+      "referenceTitle": "UNHCR country overview, domestic legal framework and inclusion priorities",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://www.unhcr.org/where-we-work/countries/indonesia",
+      "citation": "UNHCR country overview, domestic legal framework and inclusion priorities",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-presidential-regulation-125-2016-refugees"
+      ]
+    },
+    {
+      "id": "cabinet-secretariat-discussion-of-refugee-financing-and-policy-refor-67ea73357fb2",
+      "slug": "cabinet-secretariat-discussion-of-refugee-financing-and-policy-refor-67ea73357fb2",
+      "referenceTitle": "Cabinet Secretariat, discussion of refugee financing and policy reform (historical)",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://setkab.go.id/upaya-penanganan-pengungsi-luar-negeri-di-indonesia/",
+      "citation": "Cabinet Secretariat, discussion of refugee financing and policy reform (historical)",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-presidential-regulation-125-2016-refugees"
+      ]
+    },
+    {
+      "id": "national-assembly-residence-law-68-2020-qh14-scope-and-article-38-en-87436fa1967a",
+      "slug": "national-assembly-residence-law-68-2020-qh14-scope-and-article-38-en-87436fa1967a",
+      "referenceTitle": "National Assembly, Residence Law 68/2020/QH14, scope and Article 38; English legal reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://english.luatvietnam.vn/law-no-68-2020-qh14-dated-november-13-2020-of-the-national-assembly-on-residence-195560-doc1.html",
+      "citation": "National Assembly, Residence Law 68/2020/QH14, scope and Article 38; English legal reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-residence-law-household-registration-reform"
+      ]
+    },
+    {
+      "id": "government-of-vietnam-decree-154-2024-nd-cp-513712884ec2",
+      "slug": "government-of-vietnam-decree-154-2024-nd-cp-513712884ec2",
+      "referenceTitle": "Government of Vietnam, Decree 154/2024/ND-CP",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=211821&pageid=27160",
+      "citation": "Government of Vietnam, Decree 154/2024/ND-CP",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-residence-law-household-registration-reform"
+      ]
+    },
+    {
+      "id": "government-of-vietnam-decree-154-2024-nd-cp-ministry-of-public-secur-59ce37370096",
+      "slug": "government-of-vietnam-decree-154-2024-nd-cp-ministry-of-public-secur-59ce37370096",
+      "referenceTitle": "Government of Vietnam, Decree 154/2024/ND-CP — Ministry of Public Security, replacement of Decree 62/2021",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-thi-hanh-luat-cu-tru-d1-t1590",
+      "citation": "Government of Vietnam, Decree 154/2024/ND-CP — Ministry of Public Security, replacement of Decree 62/2021",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-residence-law-household-registration-reform"
+      ]
+    },
+    {
+      "id": "world-bank-2016-vietnam-s-household-registration-system-182e21ee0ed6",
+      "slug": "world-bank-2016-vietnam-s-household-registration-system-182e21ee0ed6",
+      "referenceTitle": "World Bank (2016), Vietnam's household registration system",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/158711468188364218",
+      "citation": "World Bank (2016), Vietnam's household registration system",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-residence-law-household-registration-reform"
+      ]
+    },
+    {
+      "id": "government-of-vietnam-decree-335-2026-nd-cp-article-8-3-p-6-87852df3a672",
+      "slug": "government-of-vietnam-decree-335-2026-nd-cp-article-8-3-p-6-87852df3a672",
+      "referenceTitle": "Government of Vietnam, Decree 335/2026/ND-CP, Article 8(3), p. 6",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/9/335_2026_ND-CP%20nen.639249925557550195.pdf",
+      "citation": "Government of Vietnam, Decree 335/2026/ND-CP, Article 8(3), p. 6; Government of Vietnam, Decree 335/2026/ND-CP, Arts. 4, 8(3), 27, 32, pp. 2, 6, 22, 25–27",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-residence-law-household-registration-reform",
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "cabinet-resolution-of-29-october-2024-reproduced-by-refworld-42e5895cf603",
+      "slug": "cabinet-resolution-of-29-october-2024-reproduced-by-refworld-42e5895cf603",
+      "referenceTitle": "Cabinet resolution of 29 October 2024, reproduced by Refworld",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://www.refworld.org/legal/decreees/natlegbod/2024/151644",
+      "citation": "Cabinet resolution of 29 October 2024, reproduced by Refworld",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-cabinet-resolution-statelessness-2024"
+      ]
+    },
+    {
+      "id": "royal-thai-government-cabinet-extension-announcement-30-june-2026-9700f504954b",
+      "slug": "royal-thai-government-cabinet-extension-announcement-30-june-2026-9700f504954b",
+      "referenceTitle": "Royal Thai Government, Cabinet extension announcement, 30 June 2026",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://www.thaigov.go.th/th/news/165803",
+      "citation": "Royal Thai Government, Cabinet extension announcement, 30 June 2026",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-cabinet-resolution-statelessness-2024"
+      ]
+    },
+    {
+      "id": "thailand-statement-to-the-77th-unhcr-executive-committee-october-202-42fa92645385",
+      "slug": "thailand-statement-to-the-77th-unhcr-executive-committee-october-202-42fa92645385",
+      "referenceTitle": "Thailand, statement to the 77th UNHCR Executive Committee, October 2026, paragraph 8",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-10/37-thailand-statement-english.pdf",
+      "citation": "Thailand, statement to the 77th UNHCR Executive Committee, October 2026, paragraph 8",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-cabinet-resolution-statelessness-2024"
+      ]
+    },
+    {
+      "id": "sub-decree-146-english-reproduction-ff6f5969be62",
+      "slug": "sub-decree-146-english-reproduction-ff6f5969be62",
+      "referenceTitle": "Sub-Decree 146, English reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Cambodia"
+      ],
+      "url": "https://data.opendevelopmentcambodia.net/en/laws_record/sub-decree-on-economic-land-concession",
+      "citation": "Sub-Decree 146, English reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "cambodia-land-law-economic-land-concessions"
+      ]
+    },
+    {
+      "id": "un-special-rapporteur-a-human-rights-analysis-of-economic-and-other-e45f016b4f32",
+      "slug": "un-special-rapporteur-a-human-rights-analysis-of-economic-and-other-e45f016b4f32",
+      "referenceTitle": "UN Special Rapporteur, A human rights analysis of economic and other land concessions in Cambodia (2012)",
+      "referenceType": "Report",
+      "authorInstitution": "United Nations",
+      "year": 2012,
+      "countryRegion": [
+        "Cambodia"
+      ],
+      "url": "https://docs.un.org/en/A/HRC/21/63/Add.1/Rev.1",
+      "citation": "UN Special Rapporteur, A human rights analysis of economic and other land concessions in Cambodia (2012), A/HRC/21/63/Add.1/Rev.1, sections VI and VII",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "cambodia-land-law-economic-land-concessions"
+      ]
+    },
+    {
+      "id": "un-human-rights-council-resolution-60-33-land-issues-and-titling-adbd54c0c852",
+      "slug": "un-human-rights-council-resolution-60-33-land-issues-and-titling-adbd54c0c852",
+      "referenceTitle": "UN Human Rights Council, resolution 60/33, land issues and titling",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Cambodia"
+      ],
+      "url": "https://mandates.un.org/mandate/A/HRC/RES/60/33",
+      "citation": "UN Human Rights Council, resolution 60/33, land issues and titling",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "cambodia-land-law-economic-land-concessions"
+      ]
+    },
+    {
+      "id": "government-of-laos-decree-84-2016-especially-articles-17-24-refworld-32a443f16803",
+      "slug": "government-of-laos-decree-84-2016-especially-articles-17-24-refworld-32a443f16803",
+      "referenceTitle": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://www.refworld.org/legal/decreees/natlegbod/2016/en/147828",
+      "citation": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "lao-pdr-compensation-resettlement-development-projects"
+      ]
+    },
+    {
+      "id": "government-of-laos-decree-84-2016-especially-articles-17-24-refworld-078ab59968a4",
+      "slug": "government-of-laos-decree-84-2016-especially-articles-17-24-refworld-078ab59968a4",
+      "referenceTitle": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction — English PDF",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://www.refworld.org/sites/default/files/2024-04/decree_on_compensation_and_resettlement_management_in_development_projects_no._84_gol_5_april_2016.pdf",
+      "citation": "Government of Laos, Decree 84/2016, especially Articles 17–24; Refworld reproduction — English PDF",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "lao-pdr-compensation-resettlement-development-projects"
+      ]
+    },
+    {
+      "id": "law-on-resettlement-and-vocation-2018-promulgation-3c4a8517f019",
+      "slug": "law-on-resettlement-and-vocation-2018-promulgation-3c4a8517f019",
+      "referenceTitle": "Law on Resettlement and Vocation (2018), promulgation",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://www.refworld.org/legal/decreees/natlegbod/2018/151562",
+      "citation": "Law on Resettlement and Vocation (2018), promulgation",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "lao-pdr-compensation-resettlement-development-projects"
+      ]
+    },
+    {
+      "id": "law-on-resettlement-and-vocation-2018-promulgation-text-and-synopsis-ff8365b8df85",
+      "slug": "law-on-resettlement-and-vocation-2018-promulgation-text-and-synopsis-ff8365b8df85",
+      "referenceTitle": "Law on Resettlement and Vocation (2018), promulgation — text and synopsis",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://data.laos.opendevelopmentmekong.net/laws_record/law-on-resettlement-and-vocation",
+      "citation": "Law on Resettlement and Vocation (2018), promulgation — text and synopsis",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "lao-pdr-compensation-resettlement-development-projects"
+      ]
+    },
+    {
+      "id": "mom-dormitory-transition-scheme-c263787f1036",
+      "slug": "mom-dormitory-transition-scheme-c263787f1036",
+      "referenceTitle": "MOM, Dormitory Transition Scheme",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Singapore"
+      ],
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/requirements-for-dormitory-operators/dormitory-transition-scheme",
+      "citation": "MOM, Dormitory Transition Scheme",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "singapore-migrant-worker-dormitory-housing-reform"
+      ]
+    },
+    {
+      "id": "mom-opening-of-nesst-tukang-17-january-2026-4dceae2ae85d",
+      "slug": "mom-opening-of-nesst-tukang-17-january-2026-4dceae2ae85d",
+      "referenceTitle": "MOM, opening of NESST Tukang, 17 January 2026",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Singapore"
+      ],
+      "url": "https://www.mom.gov.sg/newsroom/speeches/2026/0117-opening-of-nesst-tukang-dormitory",
+      "citation": "MOM, opening of NESST Tukang, 17 January 2026",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "singapore-migrant-worker-dormitory-housing-reform"
+      ]
+    },
+    {
+      "id": "mom-transition-grant-announcement-17-january-2026-466d5a01885e",
+      "slug": "mom-transition-grant-announcement-17-january-2026-466d5a01885e",
+      "referenceTitle": "MOM, transition grant announcement, 17 January 2026",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Singapore"
+      ],
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0117-dts-grant",
+      "citation": "MOM, transition grant announcement, 17 January 2026",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "singapore-migrant-worker-dormitory-housing-reform"
+      ]
+    },
+    {
+      "id": "mom-parliamentary-answer-on-nesst-funding-2-march-2026-answers-1-3-e116c08b75b0",
+      "slug": "mom-parliamentary-answer-on-nesst-funding-2-march-2026-answers-1-3-e116c08b75b0",
+      "referenceTitle": "MOM, parliamentary answer on NESST funding, 2 March 2026, answers 1–3",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Singapore"
+      ],
+      "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0302-written-answer-to-pq-on-nesst-singapore-limited",
+      "citation": "MOM, parliamentary answer on NESST funding, 2 March 2026, answers 1–3",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "singapore-migrant-worker-dormitory-housing-reform"
+      ]
+    },
+    {
+      "id": "nha-memorandum-circular-2021-011-5-march-2021-pp-1-2-sections-2-2-an-128cc66f0f23",
+      "slug": "nha-memorandum-circular-2021-011-5-march-2021-pp-1-2-sections-2-2-an-128cc66f0f23",
+      "referenceTitle": "NHA, Memorandum Circular 2021-011, 5 March 2021, pp. 1–2, sections 2.2 and 2.6",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://law.upd.edu.ph/wp-content/uploads/2021/06/NHA-Memorandum-Circular-No-2021-011.pdf",
+      "citation": "NHA, Memorandum Circular 2021-011, 5 March 2021, pp. 1–2, sections 2.2 and 2.6",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-yolanda-resettlement-handover"
+      ]
+    },
+    {
+      "id": "republic-act-12216-29-may-2025-sections-6-iii-13-18-nha-charter-6ce3740b6e4f",
+      "slug": "republic-act-12216-29-may-2025-sections-6-iii-13-18-nha-charter-6ce3740b6e4f",
+      "referenceTitle": "Republic Act 12216, 29 May 2025, sections 6 (III), 13, 18; NHA charter",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://lawphil.net/statutes/repacts/ra2025/ra_12216_2025.html",
+      "citation": "Republic Act 12216, 29 May 2025, sections 6 (III), 13, 18; NHA charter",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-yolanda-resettlement-handover"
+      ]
+    },
+    {
+      "id": "world-bank-ieg-lao-pdr-nam-theun-2-project-performance-assessment-re-4ad235e29b55",
+      "slug": "world-bank-ieg-lao-pdr-nam-theun-2-project-performance-assessment-re-4ad235e29b55",
+      "referenceTitle": "World Bank IEG, Lao PDR Nam Theun 2 project performance assessment report, objective 3 and objective 4, printed pp. 59–61",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://ieg.worldbankgroup.org/sites/default/files/Data/reports/ppar_laopdrnamtheun2.pdf",
+      "citation": "World Bank IEG, Lao PDR Nam Theun 2 project performance assessment report, objective 3 and objective 4, printed pp. 59–61",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-nam-theun-2-resettlement-livelihoods"
+      ]
+    },
+    {
+      "id": "republic-act-7160-10-october-1991-local-government-code-sections-17-c6604ad5febc",
+      "slug": "republic-act-7160-10-october-1991-local-government-code-sections-17-c6604ad5febc",
+      "referenceTitle": "Republic Act 7160 (10 October 1991), Local Government Code, sections 17, 285–286",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",
+      "citation": "Republic Act 7160 (10 October 1991), Local Government Code, sections 17, 285–286",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-national-tax-allotment"
+      ]
+    },
+    {
+      "id": "dbm-local-budget-memorandum-92b-26-december-2025-pp-1-2-items-1-3-an-9f403ef19fe3",
+      "slug": "dbm-local-budget-memorandum-92b-26-december-2025-pp-1-2-items-1-3-an-9f403ef19fe3",
+      "referenceTitle": "DBM, Local Budget Memorandum 92B (26 December 2025), pp. 1–2, items 1–3 and 6",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.dbm.gov.ph/wp-content/uploads/Issuances/2025/Local-Budget-Memorandum/LOCAL-BUDGET-MEMORANDUM-NO-92B.pdf",
+      "citation": "DBM, Local Budget Memorandum 92B (26 December 2025), pp. 1–2, items 1–3 and 6",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-national-tax-allotment"
+      ]
+    },
+    {
+      "id": "fy2026-general-appropriations-act-national-disaster-risk-reduction-a-079a060ba5f9",
+      "slug": "fy2026-general-appropriations-act-national-disaster-risk-reduction-a-079a060ba5f9",
+      "referenceTitle": "FY2026 General Appropriations Act, National Disaster Risk Reduction and Management Fund, Official Gazette 5 January 2026, p. 669, special provisions 4–6",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.dbm.gov.ph/wp-content/uploads/GAA/GAA2026/VolumeIB/NDRRMF.pdf",
+      "citation": "FY2026 General Appropriations Act, National Disaster Risk Reduction and Management Fund, Official Gazette 5 January 2026, p. 669, special provisions 4–6",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-disaster-rehabilitation-reconstruction-assistance-lgus"
+      ]
+    },
+    {
+      "id": "indonesia-law-1-2022-on-financial-relations-between-the-central-gove-031cf8a0e368",
+      "slug": "indonesia-law-1-2022-on-financial-relations-between-the-central-gove-031cf8a0e368",
+      "referenceTitle": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://perpajakan.ddtc.co.id/en/legal-resource/central-tax-regulations/undang-undang-1-tahun-2022",
+      "citation": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-general-allocation-fund-dau"
+      ]
+    },
+    {
+      "id": "indonesia-law-1-2022-on-financial-relations-between-the-central-gove-0996fa10a333",
+      "slug": "indonesia-law-1-2022-on-financial-relations-between-the-central-gove-0996fa10a333",
+      "referenceTitle": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction — official Indonesian PDF",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://jdih.pkp.go.id/produk-hukum/file/uu-nomor-1-tahun-2022.pdf",
+      "citation": "Indonesia, Law 1/2022 on Financial Relations between the Central Government and Regional Governments, arts. 124–130; searchable legal reproduction — official Indonesian PDF",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-general-allocation-fund-dau"
+      ]
+    },
+    {
+      "id": "ministry-of-finance-pmk-29-2024-official-regulatory-summary-9d054d00ae65",
+      "slug": "ministry-of-finance-pmk-29-2024-official-regulatory-summary-9d054d00ae65",
+      "referenceTitle": "Ministry of Finance, PMK 29/2024, official regulatory summary",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://jdih.kemenkeu.go.id/dok/pmk-29-tahun-2024/summary",
+      "citation": "Ministry of Finance, PMK 29/2024, official regulatory summary",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-post-disaster-rehabilitation-reconstruction-grants"
+      ]
+    },
+    {
+      "id": "ministry-of-finance-pmk-29-2024-official-regulatory-summary-full-reg-93f8b63a6728",
+      "slug": "ministry-of-finance-pmk-29-2024-official-regulatory-summary-full-reg-93f8b63a6728",
+      "referenceTitle": "Ministry of Finance, PMK 29/2024, official regulatory summary — full regulation landing page",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://jdih.kemenkeu.go.id/dok/pmk-29-tahun-2024",
+      "citation": "Ministry of Finance, PMK 29/2024, official regulatory summary — full regulation landing page",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-post-disaster-rehabilitation-reconstruction-grants"
+      ]
+    },
+    {
+      "id": "law-89-2025-qh15-25-june-2025-state-budget-law-and-2026-integrated-t-cd30144cdec9",
+      "slug": "law-89-2025-qh15-25-june-2025-state-budget-law-and-2026-integrated-t-cd30144cdec9",
+      "referenceTitle": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://thuvienphapluat.vn/van-ban/EN/Tai-chinh-nha-nuoc/Integrated-document-89-VBHN-VPQH-2026-Law-State-Budget/708058/tieng-anh.aspx?tab=0",
+      "citation": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-state-budget-decentralization-contingency-finance"
+      ]
+    },
+    {
+      "id": "law-89-2025-qh15-25-june-2025-state-budget-law-and-2026-integrated-t-1c44156bc368",
+      "slug": "law-89-2025-qh15-25-june-2025-state-budget-law-and-2026-integrated-t-1c44156bc368",
+      "referenceTitle": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42 — original law",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://english.luatvietnam.vn/law-no-89-2025-qh15-on-the-state-budget-dated-june-25-2025-of-the-national-assembly-405621-doc1.html",
+      "citation": "Law 89/2025/QH15 (25 June 2025), State Budget Law, and 2026 integrated text 89/VBHN-VPQH, arts. 10, 38–42 — original law",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-state-budget-decentralization-contingency-finance"
+      ]
+    },
+    {
+      "id": "vietnam-government-portal-24-november-2025-government-announcement-o-a274a595c7b2",
+      "slug": "vietnam-government-portal-24-november-2025-government-announcement-o-a274a595c7b2",
+      "referenceTitle": "Vietnam Government Portal, 24 November 2025, government announcement of Decisions 2572/QD-TTg and 2549/QD-TTg",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://en.baochinhphu.vn/govt-continues-to-provide-emergency-relief-for-four-flood-ravaged-provinces-111251124092010056.htm",
+      "citation": "Vietnam Government Portal, 24 November 2025, government announcement of Decisions 2572/QD-TTg and 2549/QD-TTg",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-state-budget-decentralization-contingency-finance"
+      ]
+    },
+    {
+      "id": "study-on-financing-options-for-shock-responsive-social-protection-in-ad0735b06226",
+      "slug": "study-on-financing-options-for-shock-responsive-social-protection-in-ad0735b06226",
+      "referenceTitle": "Study on Financing Options for Shock-Responsive Social Protection in Viet Nam (2026), pp. 28–29, footnotes 50–57, hosted by UNICEF Viet Nam",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://www.unicef.org/vietnam/media/19896/file/Final%20Report%20on%20Financing%20Options%20for%20SRSP%202026%20-Viet-11%20May%202026.pdf.pdf",
+      "citation": "Study on Financing Options for Shock-Responsive Social Protection in Viet Nam (2026), pp. 28–29, footnotes 50–57, hosted by UNICEF Viet Nam",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-shock-responsive-social-protection-financing"
+      ]
+    },
+    {
+      "id": "minister-of-social-affairs-regulation-8-2026-program-keluarga-harapa-b41c24d60489",
+      "slug": "minister-of-social-affairs-regulation-8-2026-program-keluarga-harapa-b41c24d60489",
+      "referenceTitle": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+      "referenceType": "Administrative regulation",
+      "authorInstitution": "Ministry of Social Affairs, Indonesia",
+      "year": 2026,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://peraturan.bpk.go.id/Details/354099/permensos-no-8-tahun-2026",
+      "citation": "Minister of Social Affairs Regulation 8/2026, Program Keluarga Harapan, BPK official legal index",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh"
+      ]
+    },
+    {
+      "id": "regulation-8-2026-legal-reproduction-beneficiary-selection-article-6-4521f75e6e88",
+      "slug": "regulation-8-2026-legal-reproduction-beneficiary-selection-article-6-4521f75e6e88",
+      "referenceTitle": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://api-law.crpg.info/peraturan/permensos/8/2026",
+      "citation": "Regulation 8/2026, legal reproduction, beneficiary selection, Article 6 and Article 30",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh"
+      ]
+    },
+    {
+      "id": "minister-of-social-affairs-regulation-3-2025-articles-3-12-13-17-27-ef7efef1d3b9",
+      "slug": "minister-of-social-affairs-regulation-3-2025-articles-3-12-13-17-27-ef7efef1d3b9",
+      "referenceTitle": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+      "citation": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28; Minister of Social Affairs Regulation 3/2025, Articles 13–17, 27; Regulation 3/2025, Arts. 14, 16–17",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh",
+        "indonesia-program-sembako-food-assistance",
+        "indonesia-registry"
+      ]
+    },
+    {
+      "id": "minister-of-social-affairs-regulation-3-2025-articles-3-12-13-17-27-ff3a50772423",
+      "slug": "minister-of-social-affairs-regulation-3-2025-articles-3-12-13-17-27-ff3a50772423",
+      "referenceTitle": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28 — accessible legal reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://pasal.id/peraturan/permen/permensos-no-3-tahun-2025",
+      "citation": "Minister of Social Affairs Regulation 3/2025, Articles 3–12, 13–17, 27–28 — accessible legal reproduction; Regulation 3/2025, Arts. 14, 16–17 — legal reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh",
+        "indonesia-registry"
+      ]
+    },
+    {
+      "id": "ministry-of-social-affairs-cek-bansos-portal-dtsen-deciles-and-corre-596ecda96012",
+      "slug": "ministry-of-social-affairs-cek-bansos-portal-dtsen-deciles-and-corre-596ecda96012",
+      "referenceTitle": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://cekbansos.kemensos.go.id/",
+      "citation": "Ministry of Social Affairs, Cek Bansos portal, DTSEN deciles and correction pathway",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh"
+      ]
+    },
+    {
+      "id": "state-secretariat-28-may-2025-announcement-of-pkh-and-sembako-distri-0f7f18272f56",
+      "slug": "state-secretariat-28-may-2025-announcement-of-pkh-and-sembako-distri-0f7f18272f56",
+      "referenceTitle": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://www.setneg.go.id/baca/index/pemerintah_salurkan_bansos_pkh_dan_sembako_bagi_165_juta_keluarga",
+      "citation": "State Secretariat, 28 May 2025, announcement of PKH and Sembako distribution",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh"
+      ]
+    },
+    {
+      "id": "ministry-of-finance-apbn-kita-october-2026-social-assistance-expendi-18a9b57912c6",
+      "slug": "ministry-of-finance-apbn-kita-october-2026-social-assistance-expendi-18a9b57912c6",
+      "referenceTitle": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://media.kemenkeu.go.id/getmedia/f0eff271-3eb8-43de-b2ac-a82ff4f48318/Publikasi-Web-Konpers-APBN-KiTa-%28Oktober-2026%29_1.pdf?ext=.pdf",
+      "citation": "Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September, slide headed Realisasi Belanja Bantuan Sosial; Ministry of Finance, APBN KiTa, October 2026, social assistance expenditure through 30 September",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-keluarga-harapan-pkh",
+        "indonesia-program-sembako-food-assistance"
+      ]
+    },
+    {
+      "id": "minister-of-social-affairs-regulation-4-2023-26-july-2023-articles-1-393176b0f18a",
+      "slug": "minister-of-social-affairs-regulation-4-2023-26-july-2023-articles-1-393176b0f18a",
+      "referenceTitle": "Minister of Social Affairs Regulation 4/2023, 26 July 2023, Articles 1, 5–6, payment provisions, 25–29",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Indonesia"
+      ],
+      "url": "https://peraturan.bpk.go.id/Download/339294/Permensos_Nomor_4_Tahun_2023.pdf",
+      "citation": "Minister of Social Affairs Regulation 4/2023, 26 July 2023, Articles 1, 5–6, payment provisions, 25–29",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "indonesia-program-sembako-food-assistance"
+      ]
+    },
+    {
+      "id": "government-decree-335-2026-nd-cp-21-august-2026-official-register-cc5f5409bbae",
+      "slug": "government-decree-335-2026-nd-cp-21-august-2026-official-register-cc5f5409bbae",
+      "referenceTitle": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=219249&pageid=27160",
+      "citation": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "government-decree-335-2026-nd-cp-21-august-2026-official-register-of-8407e1a6ceba",
+      "slug": "government-decree-335-2026-nd-cp-21-august-2026-official-register-of-8407e1a6ceba",
+      "referenceTitle": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-335-2026-nd-cp-470340.htm",
+      "citation": "Government, Decree 335/2026/ND-CP, 21 August 2026, official register — official Gazette listing",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "government-policy-portal-new-social-assistance-decree-and-reference-28a76b50e76b",
+      "slug": "government-policy-portal-new-social-assistance-decree-and-reference-28a76b50e76b",
+      "referenceTitle": "Government policy portal, new social assistance decree and reference amount",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-335-2026-nd-cp-quy-dinh-chinh-sach-tro-giup-xa-hoi-119260823121930492.htm",
+      "citation": "Government policy portal, new social assistance decree and reference amount",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "government-policy-portal-new-social-assistance-decree-and-reference-cdf304de583d",
+      "slug": "government-policy-portal-new-social-assistance-decree-and-reference-cdf304de583d",
+      "referenceTitle": "Government policy portal, new social assistance decree and reference amount",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://xaydungchinhsach.chinhphu.vn/chinh-phu-tang-muc-chuan-tro-giup-xa-hoi-119260823061658298.htm",
+      "citation": "Government policy portal, new social assistance decree and reference amount",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "decree-335-2026-articles-4-8-27-28-31-33-legal-reproduction-5f549fd08fa2",
+      "slug": "decree-335-2026-articles-4-8-27-28-31-33-legal-reproduction-5f549fd08fa2",
+      "referenceTitle": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-335-2026-ND-CP-chinh-sach-tro-giup-xa-hoi-721324.aspx",
+      "citation": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "decree-335-2026-articles-4-8-27-28-31-33-legal-reproduction-article-21754aeda643",
+      "slug": "decree-335-2026-articles-4-8-27-28-31-33-legal-reproduction-article-21754aeda643",
+      "referenceTitle": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://camnangluat.vn/dieu/nghi-dinh-335-2026-nd-cp-dieu-8/",
+      "citation": "Decree 335/2026, Articles 4–8, 27–28, 31–33, legal reproduction — Article 8 reproduction",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "phu-ninh-commune-people-s-committee-implementation-notice-1-october-13d18e1c16f8",
+      "slug": "phu-ninh-commune-people-s-committee-implementation-notice-1-october-13d18e1c16f8",
+      "referenceTitle": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://phuninh.danang.gov.vn/Portals/0/337_TB%20Tro%20giup%20XH.pdf",
+      "citation": "Phu Ninh commune People's Committee, implementation notice, 1 October 2026, sections I–II, pp. 1–5 and concluding instructions",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-regular-social-assistance-portability"
+      ]
+    },
+    {
+      "id": "than-et-al-2024-assessing-the-role-of-non-state-actors-in-health-ser-7c81bba06ea4",
+      "slug": "than-et-al-2024-assessing-the-role-of-non-state-actors-in-health-ser-7c81bba06ea4",
+      "referenceTitle": "Than et al. (2024), Assessing the role of non-state actors in health service delivery and health system resilience in Myanmar, International Journal for Equity in Health 23:221, historical context, Results and Discussion",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://doi.org/10.1186/s12939-024-02292-3",
+      "citation": "Than et al. (2024), Assessing the role of non-state actors in health service delivery and health system resilience in Myanmar, International Journal for Equity in Health 23:221, historical context, Results and Discussion",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-ethnic-non-state-health-systems"
+      ]
+    },
+    {
+      "id": "ericc-helpdesk-august-2025-access-to-education-within-parallel-educa-16221aff04b2",
+      "slug": "ericc-helpdesk-august-2025-access-to-education-within-parallel-educa-16221aff04b2",
+      "referenceTitle": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://ericchelpdesk.org/wp-content/uploads/2025/10/016-Myanmar_ParallelEducationSystems_PolicyBrief.pdf",
+      "citation": "ERICC Helpdesk (August 2025), Access to education within parallel education systems in Myanmar, pp. 3, 5–6, Table 1 and section 2.3",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-ethnic-community-education-systems"
+      ]
+    },
+    {
+      "id": "the-asia-foundation-strength-in-diversity-towards-universal-educatio-1ec80636e08e",
+      "slug": "the-asia-foundation-strength-in-diversity-towards-universal-educatio-1ec80636e08e",
+      "referenceTitle": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://asiafoundation.org/wp-content/uploads/2024/08/PolicyBrief-Strength-in-Diversity-Towards-Universal-Education-in-Myanmar_ENG.pdf",
+      "citation": "The Asia Foundation, Strength in Diversity: Towards Universal Education in Myanmar (historical policy brief), ethnic basic education providers and community schools",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-ethnic-community-education-systems"
+      ]
+    },
+    {
+      "id": "the-impact-of-the-health-microinsurance-m-fund-on-the-utilization-of-0327e832d359",
+      "slug": "the-impact-of-the-health-microinsurance-m-fund-on-the-utilization-of-0327e832d359",
+      "referenceTitle": "The impact of the health microinsurance M-FUND on the utilization of health services among migrant workers and their dependents in Thailand: A case-control study (2024), Journal of Migration and Health",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://doi.org/10.1016/j.jmh.2024.100236",
+      "citation": "The impact of the health microinsurance M-FUND on the utilization of health services among migrant workers and their dependents in Thailand: A case-control study (2024), Journal of Migration and Health",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-m-fund-migrant-health-protection"
+      ]
+    },
+    {
+      "id": "l-initiative-expertise-france-m-fund-a-low-cost-not-for-profit-healt-0a2859238336",
+      "slug": "l-initiative-expertise-france-m-fund-a-low-cost-not-for-profit-healt-0a2859238336",
+      "referenceTitle": "L'Initiative / Expertise France, M-Fund: A low-cost, not-for-profit health access fund for migrants in the Greater Mekong Subregion, project dates, funding and description",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://linitiative.expertisefrance.fr/en/projects-we-support/m-fund-head-insurance-for-migrants/",
+      "citation": "L'Initiative / Expertise France, M-Fund: A low-cost, not-for-profit health access fund for migrants in the Greater Mekong Subregion, project dates, funding and description",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-m-fund-migrant-health-protection"
+      ]
+    },
+    {
+      "id": "world-bank-restructuring-paper-p181475-november-2026-section-i-paras-9cb31e571597",
+      "slug": "world-bank-restructuring-paper-p181475-november-2026-section-i-paras-9cb31e571597",
+      "referenceTitle": "World Bank, Restructuring Paper, P181475, November 2026, section I, paras. 1–4 and Table 1",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099111626075548030/pdf/P181475-8de69de2-274a-4c15-97db-ecf679e7386d.pdf",
+      "citation": "World Bank, Restructuring Paper, P181475, November 2026, section I, paras. 1–4 and Table 1",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-community-livelihood-assistance-project"
+      ]
+    },
+    {
+      "id": "world-bank-supporting-the-people-of-myanmar-mclap-project-listing-262b19e584a8",
+      "slug": "world-bank-supporting-the-people-of-myanmar-mclap-project-listing-262b19e584a8",
+      "referenceTitle": "World Bank, Supporting the People of Myanmar, MCLAP project listing",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://www.worldbank.org/en/brief/2024/10/02/supporting-the-people-of-myanmar",
+      "citation": "World Bank, Supporting the People of Myanmar, MCLAP project listing; World Bank, Supporting the People of Myanmar, SCORE listing",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-community-livelihood-assistance-project",
+        "myanmar-strengthening-community-resilience-project"
+      ]
+    },
+    {
+      "id": "world-bank-public-disclosure-catalogue-for-p181475-restructuring-pap-433b88c3344a",
+      "slug": "world-bank-public-disclosure-catalogue-for-p181475-restructuring-pap-433b88c3344a",
+      "referenceTitle": "World Bank, public disclosure catalogue for P181475 restructuring paper",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099111626075548030",
+      "citation": "World Bank, public disclosure catalogue for P181475 restructuring paper",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-community-livelihood-assistance-project"
+      ]
+    },
+    {
+      "id": "world-bank-concept-environmental-and-social-review-documentation-p50-56a8f6a8bec9",
+      "slug": "world-bank-concept-environmental-and-social-review-documentation-p50-56a8f6a8bec9",
+      "referenceTitle": "World Bank, Concept environmental and social review documentation, P508006, March 2025, paras. 10–13, pp. 4–5",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099032725221060185/pdf/P508006-74814908-455e-4e3b-824f-b6417a4d07b3.pdf",
+      "citation": "World Bank, Concept environmental and social review documentation, P508006, March 2025, paras. 10–13, pp. 4–5",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-strengthening-community-resilience-project"
+      ]
+    },
+    {
+      "id": "world-bank-financing-agreement-e4550-mm-disclosure-june-2025-dfa527bf8a07",
+      "slug": "world-bank-financing-agreement-e4550-mm-disclosure-june-2025-dfa527bf8a07",
+      "referenceTitle": "World Bank, Financing Agreement E4550-MM, disclosure June 2025",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099060525095021268",
+      "citation": "World Bank, Financing Agreement E4550-MM, disclosure June 2025",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-strengthening-community-resilience-project"
+      ]
+    },
+    {
+      "id": "world-bank-implementation-status-and-results-report-sequence-2-decem-ea231aac2963",
+      "slug": "world-bank-implementation-status-and-results-report-sequence-2-decem-ea231aac2963",
+      "referenceTitle": "World Bank, Implementation Status and Results Report, sequence 2, December 2025",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099120925091017156/pdf/P508006-48091f73-ea19-41f7-a5ad-efea0b9662fc.pdf",
+      "citation": "World Bank, Implementation Status and Results Report, sequence 2, December 2025",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-strengthening-community-resilience-project"
+      ]
+    },
+    {
+      "id": "tbc-mid-year-overview-january-june-2026-context-and-financial-overvi-19947eea8f1a",
+      "slug": "tbc-mid-year-overview-january-june-2026-context-and-financial-overvi-19947eea8f1a",
+      "referenceTitle": "TBC, Mid-Year Overview: January–June 2026, context and financial overview, pp. 14–15, expenditure table",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://www.theborderconsortium.org/wp-content/uploads/2026/11/Mid-Year-Overview-Report-Jan-Jun-2026-1.pdf",
+      "citation": "TBC, Mid-Year Overview: January–June 2026, context and financial overview, pp. 14–15, expenditure table",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-myanmar-border-consortium-financing"
+      ]
+    },
+    {
+      "id": "eu-delegation-to-thailand-european-union-launches-new-programme-to-s-7b8279862aa6",
+      "slug": "eu-delegation-to-thailand-european-union-launches-new-programme-to-s-7b8279862aa6",
+      "referenceTitle": "EU Delegation to Thailand, European Union launches new programme to support sustainable solutions for Myanmar displaced persons in Thailand, 20 April 2026",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Thailand"
+      ],
+      "url": "https://www.eeas.europa.eu/delegations/thailand/european-union-launches-new-programme-support-sustainable-solutions-myanmar-displaced-persons_en",
+      "citation": "EU Delegation to Thailand, European Union launches new programme to support sustainable solutions for Myanmar displaced persons in Thailand, 20 April 2026",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "thailand-eu-refugee-inclusion-self-reliance-financing"
+      ]
+    },
+    {
+      "id": "maffioli-et-al-2023-a-prepandemic-nutrition-sensitive-social-protect-a5eb86f8dbfd",
+      "slug": "maffioli-et-al-2023-a-prepandemic-nutrition-sensitive-social-protect-a5eb86f8dbfd",
+      "referenceTitle": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://doi.org/10.1016/j.tjnut.2023.02.009",
+      "citation": "Maffioli et al. (2023), A Prepandemic Nutrition-Sensitive Social Protection Program Has Sustained Benefits for Food Security and Diet Diversity in Myanmar during a Severe Economic Crisis, Journal of Nutrition 153:1052–1062",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-maternal-child-cash-transfer"
+      ]
+    },
+    {
+      "id": "unicef-myanmar-4-february-2020-department-of-social-welfare-unveils-af4fd2021074",
+      "slug": "unicef-myanmar-4-february-2020-department-of-social-welfare-unveils-af4fd2021074",
+      "referenceTitle": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://www.unicef.org/myanmar/press-releases/department-social-welfare-unveils-key-findings-formative-evaluation-maternal-and",
+      "citation": "UNICEF Myanmar, 4 February 2020, Department of Social Welfare unveils key findings of formative evaluation of MCCT in Chin and Rakhine",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-maternal-child-cash-transfer"
+      ]
+    },
+    {
+      "id": "world-bank-ieg-mcct-for-improved-nutrition-p164129-icr-review-2026-p-95f47affd8ba",
+      "slug": "world-bank-ieg-mcct-for-improved-nutrition-p164129-icr-review-2026-p-95f47affd8ba",
+      "referenceTitle": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099060426111037556/pdf/P164129-5ae624ef-fafc-4c3c-ada2-8c9b0850de85.pdf",
+      "citation": "World Bank IEG, MCCT for improved nutrition P164129, ICR Review (2026), pp. 2–3, financial reconciliation",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-maternal-child-cash-transfer"
+      ]
+    },
+    {
+      "id": "unicef-myanmar-social-protection-investment-case-april-2026-d8640b062744",
+      "slug": "unicef-myanmar-social-protection-investment-case-april-2026-d8640b062744",
+      "referenceTitle": "UNICEF Myanmar, Social Protection investment case, April 2026",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://www.unicef.org/myanmar/media/13611/file/Myanmar%20Investment%20Case_Social%20Protection_April%202026.pdf.pdf",
+      "citation": "UNICEF Myanmar, Social Protection investment case, April 2026",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-maternal-child-cash-transfer"
+      ]
+    },
+    {
+      "id": "ocha-myanmar-hnrp-2026-pp-31-49-50-and-underfunding-scenario-29e5cd73e030",
+      "slug": "ocha-myanmar-hnrp-2026-pp-31-49-50-and-underfunding-scenario-29e5cd73e030",
+      "referenceTitle": "OCHA, Myanmar HNRP 2026, pp. 31, 49–50 and underfunding scenario",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Myanmar"
+      ],
+      "url": "https://myanmar.un.org/sites/default/files/2026-01/MMR_HNRP_2026_EN_0.pdf",
+      "citation": "OCHA, Myanmar HNRP 2026, pp. 31, 49–50 and underfunding scenario",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "myanmar-idp-cccm-cluster-governance"
+      ]
+    },
+    {
+      "id": "seadrif-18-july-2025-lao-pdr-and-seadrif-sign-sovereign-disaster-ins-da923da7b9b3",
+      "slug": "seadrif-18-july-2025-lao-pdr-and-seadrif-sign-sovereign-disaster-ins-da923da7b9b3",
+      "referenceTitle": "SEADRIF (18 July 2025), Lao PDR and SEADRIF sign sovereign disaster insurance, policy terms and premium support",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://seadrif.org/news/lao-pdr-and-seadrif-sign-sovereign-disaster-insurance-with-world-s-first-reported-impact-trigger/",
+      "citation": "SEADRIF (18 July 2025), Lao PDR and SEADRIF sign sovereign disaster insurance, policy terms and premium support",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-sovereign-disaster-risk-insurance"
+      ]
+    },
+    {
+      "id": "world-bank-seadrif-strengthening-financial-resilience-in-southeast-a-d30bca66b2f6",
+      "slug": "world-bank-seadrif-strengthening-financial-resilience-in-southeast-a-d30bca66b2f6",
+      "referenceTitle": "World Bank, SEADRIF: Strengthening Financial Resilience in Southeast Asia, P170913, Implementation Completion and Results Report, data sheet and paras 27–30 (printed pp. 8–9)",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099021126140515159/pdf/BOSIB-617e47c3-bdcf-4fbd-9747-15c7cda142d4.pdf",
+      "citation": "World Bank, SEADRIF: Strengthening Financial Resilience in Southeast Asia, P170913, Implementation Completion and Results Report, data sheet and paras 27–30 (printed pp. 8–9)",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-sovereign-disaster-risk-insurance"
+      ]
+    },
+    {
+      "id": "seadrif-september-2025-us-2m-payout-announcement-030db1b2ba4a",
+      "slug": "seadrif-september-2025-us-2m-payout-announcement-030db1b2ba4a",
+      "referenceTitle": "SEADRIF (September 2025), US$2m payout announcement",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://seadrif.org/news/seadrif-insurance-company-makes-payout-of-us2-million-to-support-lao-pdr-government/",
+      "citation": "SEADRIF (September 2025), US$2m payout announcement",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-sovereign-disaster-risk-insurance"
+      ]
+    },
+    {
+      "id": "seadrif-4-september-2026-additional-financing-and-cumulative-payouts-daa2907c2f5b",
+      "slug": "seadrif-4-september-2026-additional-financing-and-cumulative-payouts-daa2907c2f5b",
+      "referenceTitle": "SEADRIF (4 September 2026), additional financing and cumulative payouts",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://seadrif.org/news/seadrif-releases-additional-financing-as-lao-pdr-flood-impacts-grow-taking-total-payouts-to-us2-28-million/",
+      "citation": "SEADRIF (4 September 2026), additional financing and cumulative payouts; SEADRIF (4 September 2026), additional combined payouts",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-sovereign-disaster-risk-insurance",
+        "laos-seadrif-wfp-shock-responsive-insurance"
+      ]
+    },
+    {
+      "id": "wfp-2026-seadrif-and-wfp-introduce-impact-based-insurance-for-vulner-25855a5fcd97",
+      "slug": "wfp-2026-seadrif-and-wfp-introduce-impact-based-insurance-for-vulner-25855a5fcd97",
+      "referenceTitle": "WFP (2026), SEADRIF and WFP introduce impact-based insurance for vulnerable people in Lao PDR, coverage, financing, trigger and response plan",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://www.wfp.org/news/seadrif-and-wfp-introduce-impact-based-insurance-vulnerable-people-lao-pdr",
+      "citation": "WFP (2026), SEADRIF and WFP introduce impact-based insurance for vulnerable people in Lao PDR, coverage, financing, trigger and response plan",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-wfp-shock-responsive-insurance"
+      ]
+    },
+    {
+      "id": "seadrif-1-september-2026-first-combined-payouts-31af45c5bd51",
+      "slug": "seadrif-1-september-2026-first-combined-payouts-31af45c5bd51",
+      "referenceTitle": "SEADRIF (1 September 2026), first combined payouts",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Laos"
+      ],
+      "url": "https://seadrif.org/news/seadrif-delivers-us1-14-million-in-payouts-to-lao-pdr-government-and-wfp-in-five-business-days-following-heavy-rainfall-and-widespread-flooding/",
+      "citation": "SEADRIF (1 September 2026), first combined payouts",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "laos-seadrif-wfp-shock-responsive-insurance"
+      ]
+    },
+    {
+      "id": "frld-bim-funding-criteria-mobility-and-response-planning-913e730c4881",
+      "slug": "frld-bim-funding-criteria-mobility-and-response-planning-913e730c4881",
+      "referenceTitle": "FRLD, BIM funding criteria, mobility and response planning",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Global"
+      ],
+      "url": "https://www.frld.org/nodebimfundingcriteria",
+      "citation": "FRLD, BIM funding criteria, mobility and response planning",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "fund-responding-loss-damage-mobility-financing"
+      ]
+    },
+    {
+      "id": "frld-barbados-implementation-modalities-allocation-pipeline-access-m-64c7ec712176",
+      "slug": "frld-barbados-implementation-modalities-allocation-pipeline-access-m-64c7ec712176",
+      "referenceTitle": "FRLD, Barbados Implementation Modalities, allocation, pipeline, access modalities and meeting schedule",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Global"
+      ],
+      "url": "https://www.frld.org/nodebim",
+      "citation": "FRLD, Barbados Implementation Modalities, allocation, pipeline, access modalities and meeting schedule",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "fund-responding-loss-damage-mobility-financing"
+      ]
+    },
+    {
+      "id": "frld-ninth-board-meeting-july-2026-decisions-and-pipeline-documentat-20105a5c3153",
+      "slug": "frld-ninth-board-meeting-july-2026-decisions-and-pipeline-documentat-20105a5c3153",
+      "referenceTitle": "FRLD, ninth Board meeting, July 2026, decisions and pipeline documentation",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Global"
+      ],
+      "url": "https://www.frld.org/nodeninth-meeting-board-frld",
+      "citation": "FRLD, ninth Board meeting, July 2026, decisions and pipeline documentation",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "fund-responding-loss-damage-mobility-financing"
+      ]
+    },
+    {
+      "id": "republic-act-10174-2012-inserted-sections-18-25-of-ra9729-especially-a6b46ff05b9a",
+      "slug": "republic-act-10174-2012-inserted-sections-18-25-of-ra9729-especially-a6b46ff05b9a",
+      "referenceTitle": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.lawphil.net/statutes/repacts/ra2012/ra_10174_2012.html",
+      "citation": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-peoples-survival-fund"
+      ]
+    },
+    {
+      "id": "republic-act-10174-2012-inserted-sections-18-25-of-ra9729-especially-46cd4a2614fe",
+      "slug": "republic-act-10174-2012-inserted-sections-18-25-of-ra9729-especially-46cd4a2614fe",
+      "referenceTitle": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20 — alternate official e-library",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/50257",
+      "citation": "Republic Act 10174, 2012, inserted sections 18–25 of RA9729, especially sections 19–20 — alternate official e-library",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-peoples-survival-fund"
+      ]
+    },
+    {
+      "id": "department-of-finance-people-s-survival-fund-about-6e1f44cd329e",
+      "slug": "department-of-finance-people-s-survival-fund-about-6e1f44cd329e",
+      "referenceTitle": "Department of Finance, People's Survival Fund, About",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://psf.dof.gov.ph/about/",
+      "citation": "Department of Finance, People's Survival Fund, About",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-peoples-survival-fund"
+      ]
+    },
+    {
+      "id": "department-of-finance-psf-nationwide-caravan-announcement-2025-ac0e424d83d1",
+      "slug": "department-of-finance-psf-nationwide-caravan-announcement-2025-ac0e424d83d1",
+      "referenceTitle": "Department of Finance, PSF nationwide caravan announcement (2025)",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.dof.gov.ph/peoples-survival-fund-kicks-off-nationwide-caravan-to-empower-lgus-in-driving-climate-adaptation-and-resilience/",
+      "citation": "Department of Finance, PSF nationwide caravan announcement (2025)",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-peoples-survival-fund"
+      ]
+    },
+    {
+      "id": "world-bank-16-november-2023-approval-announcement-programme-objectiv-5a0ceedcace7",
+      "slug": "world-bank-16-november-2023-approval-announcement-programme-objectiv-5a0ceedcace7",
+      "referenceTitle": "World Bank (16 November 2023), approval announcement, programme objectives",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.worldbank.org/en/news/press-release/2023/11/17/wb-delivers-financial-boost-to-ph-to-strengthen-climate-preparedness-at-schools-health-facilities-commu",
+      "citation": "World Bank (16 November 2023), approval announcement, programme objectives",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-disaster-climate-cat-ddo"
+      ]
+    },
+    {
+      "id": "world-bank-p180585-implementation-support-mission-30-june-9-july-202-00c4ee4a813e",
+      "slug": "world-bank-p180585-implementation-support-mission-30-june-9-july-202-00c4ee4a813e",
+      "referenceTitle": "World Bank, P180585 implementation support mission, 30 June–9 July 2025, paras 3–7 and sector pillars",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://documents1.worldbank.org/curated/en/099082925095533438/pdf/P180585-1daa0a1b-f8fc-4ac2-9e96-c5841e051d4f.pdf",
+      "citation": "World Bank, P180585 implementation support mission, 30 June–9 July 2025, paras 3–7 and sector pillars",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-disaster-climate-cat-ddo"
+      ]
+    },
+    {
+      "id": "world-bank-28-november-2025-financing-release-announcement-05e23ff3dcf0",
+      "slug": "world-bank-28-november-2025-financing-release-announcement-05e23ff3dcf0",
+      "referenceTitle": "World Bank (28 November 2025), financing release announcement",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Philippines"
+      ],
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/28/world-bank-releases-us-500-million-to-assist-philippines-after-typhoon-kalmaegi-tino",
+      "citation": "World Bank (28 November 2025), financing release announcement",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-disaster-climate-cat-ddo"
+      ]
+    },
+    {
+      "id": "gcf-fp013-project-portfolio-gcf-financing-4232f30f5709",
+      "slug": "gcf-fp013-project-portfolio-gcf-financing-4232f30f5709",
+      "referenceTitle": "GCF, FP013 project portfolio, GCF financing",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://www.greenclimate.fund/portfolio/projects/fp013?page=1",
+      "citation": "GCF, FP013 project portfolio, GCF financing",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-gcf-coastal-resilience-housing-fp013"
+      ]
+    },
+    {
+      "id": "undp-improving-resilience-of-vulnerable-coastal-communities-to-clima-0567e06ffc24",
+      "slug": "undp-improving-resilience-of-vulnerable-coastal-communities-to-clima-0567e06ffc24",
+      "referenceTitle": "UNDP, Improving Resilience of Vulnerable Coastal Communities to Climate Change in Viet Nam, design and implementation",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://www.adaptation-undp.org/projects/improving-resilience-vulnerable-coastal-communities-climate-change-viet-nam",
+      "citation": "UNDP, Improving Resilience of Vulnerable Coastal Communities to Climate Change in Viet Nam, design and implementation",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-gcf-coastal-resilience-housing-fp013"
+      ]
+    },
+    {
+      "id": "undp-17-december-2024-project-completion-workshop-and-outputs-747839b27b21",
+      "slug": "undp-17-december-2024-project-completion-workshop-and-outputs-747839b27b21",
+      "referenceTitle": "UNDP (17 December 2024), project completion workshop and outputs",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://www.undp.org/vietnam/press-releases/building-sustainable-future-coastal-communities-face-climate-change",
+      "citation": "UNDP (17 December 2024), project completion workshop and outputs",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-gcf-coastal-resilience-housing-fp013"
+      ]
+    },
+    {
+      "id": "government-news-17-august-2024-ca-mau-safe-houses-local-cost-sharing-0a36bceb1786",
+      "slug": "government-news-17-august-2024-ca-mau-safe-houses-local-cost-sharing-0a36bceb1786",
+      "referenceTitle": "Government News (17 August 2024), Ca Mau safe houses, local cost-sharing and output",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://en.baochinhphu.vn/undp-hands-over-safe-houses-to-needy-residents-in-ca-mau-111240817101744747.htm",
+      "citation": "Government News (17 August 2024), Ca Mau safe houses, local cost-sharing and output",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-gcf-coastal-resilience-housing-fp013"
+      ]
+    },
+    {
+      "id": "gcf-14-february-2025-final-evaluation-report-fp013-1a6d681812e2",
+      "slug": "gcf-14-february-2025-final-evaluation-report-fp013-1a6d681812e2",
+      "referenceTitle": "GCF (14 February 2025), final evaluation report, FP013",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [
+        "Vietnam"
+      ],
+      "url": "https://www.greenclimate.fund/document/final-evaluation-report-fp013-improving-resilience-vulnerable-coastal-communities-climate",
+      "citation": "GCF (14 February 2025), final evaluation report, FP013",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "vietnam-gcf-coastal-resilience-housing-fp013"
+      ]
+    },
+    {
+      "id": "world-bank-ieg-p169403-icrr0024701-section-7-pp-13-14-ab0e66cb8fb5",
+      "slug": "world-bank-ieg-p169403-icrr0024701-section-7-pp-13-14-ab0e66cb8fb5",
+      "referenceTitle": "World Bank IEG, P169403, ICRR0024701, section 7, pp. 13–14",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [],
+      "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+      "citation": "World Bank IEG, P169403, ICRR0024701, section 7, pp. 13–14",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "palu-reconstruction",
+        "palu-evaluation"
+      ]
+    },
+    {
+      "id": "world-bank-p153544-icr-para-64-and-annex-6h-pp-15-51-52-4fd2fd31c94f",
+      "slug": "world-bank-p153544-icr-para-64-and-annex-6h-pp-15-51-52-4fd2fd31c94f",
+      "referenceTitle": "World Bank, P153544 ICR, para. 64 and Annex 6H, pp. 15, 51–52",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [],
+      "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+      "citation": "World Bank, P153544 ICR, para. 64 and Annex 6H, pp. 15, 51–52",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "mekong-delta-icr"
+      ]
+    },
+    {
+      "id": "world-bank-ieg-p153544-icrr0024876-section-7-pp-10-11-c11e646d3001",
+      "slug": "world-bank-ieg-p153544-icrr0024876-section-7-pp-10-11-c11e646d3001",
+      "referenceTitle": "World Bank IEG, P153544 ICRR0024876, section 7, pp. 10–11",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [],
+      "url": "https://documents1.worldbank.org/curated/en/099033026155023839/pdf/P153544-1b1d4c4d-d726-4562-a253-00f38278e342.pdf",
+      "citation": "World Bank IEG, P153544 ICRR0024876, section 7, pp. 10–11",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "mekong-delta-ieg"
+      ]
+    },
+    {
+      "id": "dswd-4ps-operations-manual-2022-posting-pp-70-72-73-a59ba4254ad4",
+      "slug": "dswd-4ps-operations-manual-2022-posting-pp-70-72-73-a59ba4254ad4",
+      "referenceTitle": "DSWD 4Ps Operations Manual (2022 posting), pp. 70, 72–73",
+      "referenceType": "",
+      "authorInstitution": "",
+      "year": null,
+      "countryRegion": [],
+      "url": "https://pantawid.dswd.gov.ph/wp-content/uploads/2022/11/01092022_4ps_OM_updated-logo.pdf",
+      "citation": "DSWD 4Ps Operations Manual (2022 posting), pp. 70, 72–73",
+      "relevance": "",
+      "applicability": "",
+      "relatedMappingRecordIds": [],
+      "sourceStatus": "",
+      "relatedEditorialEntryIds": [
+        "philippines-4ps"
+      ]
     }
   ]
 }
