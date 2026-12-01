@@ -1,12 +1,10 @@
+import { escapeHtml as esc, renderPagination, searchText } from "./mapping-discovery.js";
 import { setupInsights } from "./mapping-insights.js";
 
 const { entries, retained, taxonomy, useCases, profiles } =
   JSON.parse(document.getElementById("mapping-data").textContent);
 const byId = Object.fromEntries(entries.map(entry => [entry.id, entry]));
 const $ = id => document.getElementById(id);
-const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
-  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-}[char]));
 const pageSize = 6;
 const filterIds = ["q", "geo", "type", "context", "driver", "sector", "theme"];
 const southeastAsia = new Set([
@@ -18,13 +16,14 @@ const all = [...entries, ...retained];
 const distinct = values => [...new Set(values)].sort();
 const option = (value, label = value) => `<option value="${esc(value)}">${esc(label)}</option>`;
 const group = (label, options) => `<optgroup label="${esc(label)}">${options}</optgroup>`;
-const options = values => values.map(value => option(value)).join("");
-const searchable = new Map(all.map(entry => [entry.id, [
+const geoLabel = value => value === "Laos" ? "Lao PDR" : value;
+const options = values => values.map(value => option(value, geoLabel(value))).join("");
+const searchable = new Map(all.map(entry => [entry.id, searchText([
   entry.title, entry.geo, entry.summary, entry.type, entry.subtype, entry.year, ...entry.sector,
   ...Object.values(entry.themes ?? {}).flat(), ...(entry.population ?? []),
   ...(entry.drivers ?? []), ...(entry.sections ?? []).flat(), ...(entry.refs ?? []).flat(),
   ...(entry.search ?? [])
-].filter(Boolean).join(" ").toLowerCase()]));
+].filter(Boolean).join(" "))]));
 
 let currentPage = 1;
 const geographies = distinct(all.map(entry => entry.geo));
@@ -35,23 +34,29 @@ $("geo").innerHTML = option("sea", "Southeast Asia — all")
   + option("all", "All entries (including external)");
 
 for (const [id, label, values] of [
-  ["type", "All entry types", entries.map(entry => entry.type)],
-  ["context", "All populations", entries.flatMap(entry => entry.population)],
-  ["driver", "All drivers", entries.flatMap(entry => entry.drivers)],
+  ["type", "All entry types", all.map(entry => entry.type)],
+  ["context", "All populations", all.flatMap(entry => entry.population)],
+  ["driver", "All drivers", all.flatMap(entry => entry.drivers)],
   ["sector", "All public systems", all.flatMap(entry => entry.sector)]
 ]) {
-  $(id).innerHTML = option("", label) + options(distinct(values));
+  $(id).innerHTML = option("", label) + options(distinct(values.filter(Boolean)));
 }
 
-$("theme").innerHTML = option("", "All research themes") + Object.entries(taxonomy).map(([name, themes]) => {
-  const count = entries.filter(entry => Object.hasOwn(entry.themes, name)).length;
-  if (!count) return "";
-  const specific = themes.map(theme => {
-    const matches = entries.filter(entry => entry.themes[name]?.includes(theme)).length;
-    return matches ? option(`theme:${theme}`, `${theme} (${matches})`) : "";
+function updateThemeOptions(candidates) {
+  const selected = $("theme").value;
+  $("theme").innerHTML = option("", "All research themes") + Object.entries(taxonomy).map(([name, themes]) => {
+    const available = entries.filter(entry => Object.hasOwn(entry.themes, name));
+    if (!available.length) return "";
+    const count = candidates.filter(entry => Object.hasOwn(entry.themes ?? {}, name)).length;
+    const specific = themes.map(theme => {
+      const matches = candidates.filter(entry => entry.themes?.[name]?.includes(theme)).length;
+      return available.some(entry => entry.themes[name].includes(theme)) ? option(`theme:${theme}`, `${theme} (${matches})`) : "";
+    }).join("");
+    return group(name, option(`group:${name}`, `All ${name} themes (${count})`) + specific);
   }).join("");
-  return group(name, option(`group:${name}`, `All ${name} themes (${count})`) + specific);
-}).join("");
+  $("theme").value = selected;
+}
+updateThemeOptions(all);
 
 function inScope(entry, scope) {
   if (scope === "all") return true;
@@ -67,10 +72,14 @@ function matchesTheme(entry, value) {
 }
 
 function entryCard(entry) {
-  const metadata = [entry.type || "Previously published entry", entry.geo, entry.year]
+  const metadata = [entry.type, geoLabel(entry.geo), entry.year]
     .filter(Boolean).join(" · ");
-  const themes = Object.values(entry.themes ?? {}).flat();
-  return `<article class="item${entry.themes ? "" : " retained-item"}">
+  const selectedTheme = $("theme").value;
+  const allThemes = Object.values(entry.themes ?? {}).flat();
+  const featured = selectedTheme.startsWith("group:") ? entry.themes?.[selectedTheme.slice(6)] ?? []
+    : allThemes.filter(theme => "theme:" + theme === selectedTheme);
+  const themes = [...new Set([...featured, ...allThemes])].slice(0, 3);
+  return `<article class="item">
     <div class="meta">${esc(metadata)}</div>
     <h3><a href="${entry.path}">${esc(entry.title)}</a></h3>
     <p>${esc(entry.summary)}</p>
@@ -78,50 +87,28 @@ function entryCard(entry) {
   </article>`;
 }
 
-function renderPagination(total, pages) {
-  const nav = $("pagination");
-  nav.hidden = total === 0;
-  if (!total) {
-    nav.innerHTML = "";
-    return;
-  }
-  const visible = new Set([1, pages, currentPage - 1, currentPage, currentPage + 1]
-    .filter(page => page >= 1 && page <= pages));
-  if (pages <= 5) {
-    for (let page = 1; page <= pages; page++) visible.add(page);
-  }
-  const button = (page, label, aria, disabled = false, current = false) =>
-    `<button type="button" data-page="${page}" aria-label="${aria}" ${disabled ? "disabled" : ""} ${current ? 'aria-current="page"' : ""}>${label}</button>`;
-  const numbers = [...visible].sort((a, b) => a - b).map((page, index, sorted) =>
-    (page - sorted[index - 1] > 1 ? '<span class="page-ellipsis" aria-hidden="true">…</span>' : "")
-    + button(page, page, `Page ${page}`, false, page === currentPage)).join("");
-  nav.innerHTML = `<div class="page-controls">
-    ${button(currentPage - 1, "‹", "Previous page", currentPage === 1)}${numbers}
-    ${button(currentPage + 1, "›", "Next page", currentPage === pages)}
-    </div><span class="page-range" aria-live="polite">Showing ${(currentPage - 1) * pageSize + 1} – ${Math.min(currentPage * pageSize, total)} of ${total}</span>`;
-}
-
 function render() {
   const { q, geo, type, context, driver, sector, theme } =
     Object.fromEntries(filterIds.map(id => [id, $(id).value]));
   const scoped = all.filter(entry => inScope(entry, geo));
-  const query = q.toLowerCase().trim();
-  const matches = scoped.filter(entry =>
-    (!query || searchable.get(entry.id).includes(query)) &&
+  const terms = searchText(q).split(" ").filter(Boolean);
+  const available = scoped.filter(entry =>
+    terms.every(term => searchable.get(entry.id).includes(term)) &&
     (!type || entry.type === type) &&
     (!context || entry.population?.includes(context)) &&
     (!driver || entry.drivers?.includes(driver)) &&
-    (!sector || entry.sector.includes(sector)) &&
-    matchesTheme(entry, theme));
+    (!sector || entry.sector.includes(sector)));
+  updateThemeOptions(available);
+  const matches = available.filter(entry => matchesTheme(entry, theme));
   const pages = Math.max(1, Math.ceil(matches.length / pageSize));
   currentPage = Math.min(currentPage, pages);
-  const scopeLabel = geo === "sea" ? "Southeast Asia" : geo === "all" ? "All coverage" : geo;
+  const scopeLabel = geo === "sea" ? "Southeast Asia" : geo === "all" ? "All coverage" : geoLabel(geo);
   $("count").textContent = `${matches.length} of ${scoped.length} entries · ${scopeLabel}`;
   $("results").innerHTML = matches.length
     ? matches.slice((currentPage - 1) * pageSize, currentPage * pageSize).map(entryCard).join("")
     : "<p>No matching entries. Try clearing a filter or searching for another term.</p>";
-  $("retained-note").hidden = !(type || context || driver || theme);
-  renderPagination(matches.length, pages);
+  $("filter-coverage-note").hidden = !(type || context || driver || theme);
+  renderPagination($("pagination"), matches.length, currentPage, pageSize);
 }
 
 function readFilters() {
@@ -213,8 +200,9 @@ document.querySelector(".viewnav").addEventListener("click", event => {
 window.addEventListener("hashchange", () => {
   const priorControl = document.activeElement;
   showView();
-  if (priorControl?.id && priorControl instanceof HTMLSelectElement) $(priorControl.id)?.focus();
-  window.scrollTo(0, 0);
+  const nextControl = priorControl instanceof HTMLSelectElement ? $(priorControl.id) : null;
+  if (nextControl) nextControl.focus({ preventScroll: true });
+  else window.scrollTo(0, 0);
 });
 window.addEventListener("pageshow", readAndRender);
 function readAndRender() {

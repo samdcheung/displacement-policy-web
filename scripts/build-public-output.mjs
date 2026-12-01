@@ -1,6 +1,7 @@
 import { cp, mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { publicCountryProfile, sourceAnnotations, sourceSystems } from "./mapping-editorial.mjs";
 
 const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const outDir = resolve(root, "public");
@@ -169,14 +170,28 @@ for (const directory of directories) {
 }
 
 await mkdir(resolve(outDir, "data"), { recursive: true });
-// The editorial projection is embedded by the Mapping generator. Only the existing
-// public legacy data endpoints need standalone copies.
+// Keep the existing data endpoints while publishing only their public fields.
 await mkdir(resolve(outDir, "data", "mapping"), { recursive: true });
+const mappingData = resolve(root, "data", "mapping");
 for (const file of [
-  "mapping-country-profiles.json", "mapping-records.json", "mapping-references.json"
+  "mapping-country-profiles.json", "mapping-records.json"
 ]) {
-  await cp(resolve(root, "data", "mapping", file), resolve(outDir, "data", "mapping", file));
+  const dataset = JSON.parse(await readFile(resolve(mappingData, file), "utf8"));
+  delete dataset.meta.version;
+  if (dataset.countries) dataset.countries = dataset.countries.map(publicCountryProfile);
+  await writeFile(resolve(outDir, "data", "mapping", file), JSON.stringify(dataset, null, 2) + "\n");
 }
+const referenceData = JSON.parse(await readFile(resolve(mappingData, "mapping-references.json"), "utf8"));
+delete referenceData.meta.version;
+for (const source of referenceData.references) {
+  const annotations = sourceAnnotations(source);
+  const systems = sourceSystems(source);
+  if (!annotations.includes(source.relevance)) source.relevance = null;
+  if (!annotations.includes(source.applicability) && !source.applicability?.startsWith("Geographic scope:")) {
+    source.applicability = systems ? "Public system: " + systems : null;
+  }
+}
+await writeFile(resolve(outDir, "data", "mapping", "mapping-references.json"), JSON.stringify(referenceData, null, 2) + "\n");
 await cp(resolve(root, "data", "publications.json"), resolve(outDir, "data", "publications.json"));
 
 const perspectives = JSON.parse(await readFile(resolve(root, "data", "perspectives.json"), "utf8"));
@@ -187,12 +202,15 @@ if (isProduction) {
   }
 }
 
-const mappingData = resolve(root, "data", "mapping");
 const legacy = JSON.parse(await readFile(resolve(mappingData, "mapping-records.json"), "utf8"));
 const editorial = JSON.parse(await readFile(resolve(mappingData, "editorial-entries.json"), "utf8"));
 const vercel = JSON.parse(await readFile(resolve(root, "vercel.json"), "utf8"));
 const redirects = new Set(vercel.routes.filter(route => route.headers?.Location).map(route => route.src));
-const mappingPaths = [...legacy.records, ...editorial].map(entry => "/mapping/" + entry.slug);
+const mappingPaths = [
+  "/mapping/references", "/mapping/methodology",
+  ...[...legacy.records, ...editorial].map(entry => "/mapping/" + entry.slug),
+  ...referenceData.references.map(reference => "/mapping/references/" + reference.slug)
+];
 await writeSitemap(perspectives, mappingPaths, redirects);
 
 console.log("Built Vercel public output directory.");

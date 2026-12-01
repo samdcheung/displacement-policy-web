@@ -68,7 +68,7 @@
     },
     {
       "label": "Stateless persons and urban asylum seekers",
-      "text": "Distinct rules require separate investigation. This snapshot does not establish eligibility or access for these populations.",
+      "text": "The available evidence does not establish eligibility or effective access for these populations.",
       "refs": []
     }
   ],
@@ -82,7 +82,7 @@
           "publisher": "Health Systems Research Institute",
           "date": "2026-01-19",
           "url": "https://www.hsri.or.th/news/1/4596",
-          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร (retrieved line 192)."
+          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร."
         }
       ]
     },
@@ -95,7 +95,7 @@
           "publisher": "Health Systems Research Institute",
           "date": "2026-01-19",
           "url": "https://www.hsri.or.th/news/1/4596",
-          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร (retrieved line 192)."
+          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร."
         }
       ]
     },
@@ -108,7 +108,7 @@
           "publisher": "Thai PBS",
           "date": "2025-09-03",
           "url": "https://www.thaipbs.or.th/news/content/356127",
-          "locator": "3 September 2025, article body, paragraphs describing approaches 1 and 2 and budget submission (retrieved lines 103–108)."
+          "locator": "3 September 2025, article body, paragraphs describing approaches 1 and 2 and budget submission."
         }
       ]
     },
@@ -121,7 +121,7 @@
           "publisher": "WHO Thailand",
           "date": "2026-02-18",
           "url": "https://www.who.int/thailand/news/detail/18-02-2026-strengthening-border-health-services-in-thailand-through-partnership",
-          "locator": "Article body, 17 February signing and project scope (retrieved lines 68–74)."
+          "locator": "Article body, 17 February signing and project scope."
         }
       ]
     }
@@ -278,28 +278,32 @@
           "title": "Project data sheet, financing and implementation documents",
           "url": "https://www.adb.org/projects/52313-001/main",
           "locator": "Status and milestones; disbursement data dated 21 July 2026",
-          "date": null
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Report and Recommendation of the President (2018)",
           "url": "https://www.adb.org/projects/documents/phi-52313-001-rrp",
           "locator": "Design and financing",
-          "date": null
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Social monitoring report, Jan–Jun 2025",
           "url": "https://www.adb.org/projects/documents/phi-52313-001-smr-8",
           "locator": "Published June 2026",
-          "date": null
+          "date": null,
+          "kind": "implementation"
         },
         {
           "title": "2025 audited financial statements, Output 2",
           "url": "https://www.adb.org/projects/52313-001/main",
           "locator": "Documents list, August 2026",
-          "date": null
+          "date": null,
+          "kind": "implementation"
         }
       ],
-      "evaluation": "Final independent evaluation not identified in this pilot; monitoring and audits are not evaluations.",
+      "evaluation": "The available sources include monitoring and audits. No final independent evaluation is identified in the available documentation.",
       "interpretation": "ADB reports that the quick-disbursing loan supported school operating and maintenance costs. The project is still listed as active despite closure of three components; neither the financing envelope nor disbursement proves equivalent expenditure on displaced households.",
       "related": [
         "philippines-marawi-rehabilitation-architecture",
@@ -327,23 +331,26 @@
           "title": "Project data sheet and document list",
           "url": "https://www.adb.org/projects/47337-001/main",
           "locator": "Status, financing, dates, completion and validation",
-          "date": null
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Completion report — evaluation lessons",
           "url": "https://lessons.adb.org/lesson/2304",
           "locator": "June 2016, self-evaluation",
-          "date": null
+          "date": null,
+          "kind": "completion"
         },
         {
           "title": "Independent evaluation: completion report validation",
           "url": "https://www.adb.org/projects/47337-001/main",
           "locator": "Evaluation Documents, December 2016",
-          "date": null
+          "date": null,
+          "kind": "evaluation"
         }
       ],
-      "evaluation": "Completion report (June 2016); independent validation (December 2016). Both listed by ADB. Full findings not reviewed in this iteration.",
-      "interpretation": "The operation provided recovery financing at national level. It should not be treated as a measure of spending specifically on displaced households."
+      "evaluation": "ADB lists a June 2016 completion report and a December 2016 independent validation.",
+      "interpretation": "The operation financed national-level recovery."
     },
     {
       "id": "P180585",
@@ -352,7 +359,7 @@
       "status": "Not established",
       "approved": "16 Nov 2023",
       "amount": "US$500m loan",
-      "closing": "Current closing status not checked",
+      "closing": "Closure date and current status are not established",
       "purpose": "Contingent disaster and climate financing with reforms concerning institutional and financial preparedness, including schools, settlements and health facilities.",
       "components": [
         [
@@ -366,17 +373,19 @@
           "title": "World Bank release announcement",
           "url": "https://www.worldbank.org/en/news/press-release/2025/11/28/world-bank-releases-us-500-million-to-assist-philippines-after-typhoon-kalmaegi-tino",
           "locator": "28 November 2025: approved amount and release",
-          "date": null
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Implementation Status and Results report, sequence 3",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099101626031513879",
           "locator": "October 2026 document listing",
-          "date": null
+          "date": null,
+          "kind": "implementation"
         }
       ],
       "evaluation": "Implementation reporting identified; completion or independent evaluation not established.",
-      "interpretation": "A contingent drawdown offers liquidity following disasters. Release of financing is not a measure of spending on displacement; this is a broader risk-financing instrument."
+      "interpretation": "A contingent drawdown provides liquidity after disasters through a broader risk-financing instrument."
     }
   ],
   "comparison": [
@@ -508,7 +517,7 @@
     },
     {
       "label": "Financing preparedness",
-      "text": "The World Bank approved a US$500m loan in 2021 to strengthen disaster risk financing, including a disaster pooling fund and improved payment and expenditure tracking. The design also envisages faster social assistance. Actual fund performance and current project status have not been established in this review.",
+      "text": "The World Bank approved a US$500m loan in 2021 to strengthen disaster risk financing, including a disaster pooling fund and improved payment and expenditure tracking. The design also envisages faster social assistance. Actual fund performance and current project status are not established.",
       "refs": [
         {
           "title": "Strengthening Indonesia’s Fiscal Resilience to Natural Disasters and Health-Related Shocks",
@@ -590,28 +599,32 @@
           "publisher": "World Bank",
           "date": null,
           "url": "https://documents1.worldbank.org/curated/en/099062824113511484/pdf/P169403-4431fb00-03d5-4c3d-8de7-dbdf1ca0af3a.pdf",
-          "locator": "Summary Status of Financing, IBRD-89790"
+          "locator": "Summary Status of Financing, IBRD-89790",
+          "kind": "financing"
         },
         {
           "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
           "publisher": "World Bank Independent Evaluation Group",
           "date": null,
           "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
-          "locator": "Section 7, Technical risks, p. 13"
+          "locator": "Section 7, Technical risks, p. 13",
+          "kind": "evaluation"
         },
         {
           "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
           "publisher": "World Bank Independent Evaluation Group",
           "date": null,
           "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
-          "locator": "Section 7, Institutional and Financial risks, pp. 13–14"
+          "locator": "Section 7, Institutional and Financial risks, pp. 13–14",
+          "kind": "evaluation"
         },
         {
           "title": "Implementation Completion and Results Report",
           "url": "https://documents1.worldbank.org/curated/en/099073025182022507/pdf/BOSIB-d14844de-5f9c-49e8-a3a3-159dfc74dca0.pdf",
-          "locator": "Completion report identified; not newly reviewed",
+          "locator": "Project completion report",
           "date": null,
-          "publisher": "World Bank"
+          "publisher": "World Bank",
+          "kind": "completion"
         }
       ],
       "evaluation": "IEG completion review ICRR0024701 is available; see the related Mapping entry. The project completion report is separate from the IEG review.",
@@ -639,7 +652,7 @@
         [
           "GRiF supporting grant",
           "US$14m",
-          "Announced alongside loan; final financing and disbursements not checked"
+          "Announced alongside the loan. Final financing and disbursements are not established."
         ]
       ],
       "docs": [
@@ -648,24 +661,27 @@
           "url": "https://www.worldbank.org/en/news/press-release/2021/01/21/strengthening-indonesias-fiscal-resilience-to-natural-disasters-and-health-related-shocks",
           "locator": "Approval announcement, 21 January 2021",
           "date": "2021-01-21",
-          "publisher": "World Bank"
+          "publisher": "World Bank",
+          "kind": "financing"
         },
         {
           "title": "Indonesia Disaster Risk Finance and Insurance Project — appraisal document",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/316601611543685552",
           "locator": "Project appraisal document listing",
           "date": null,
-          "publisher": "World Bank"
+          "publisher": "World Bank",
+          "kind": "financing"
         },
         {
           "title": "Disaster Risk Finance and Insurance — audited financial statement listing",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099100526030531070",
-          "locator": "Document listing, 2026; not analysed",
+          "locator": "2026 audited financial statement listing",
           "date": null,
-          "publisher": "World Bank"
+          "publisher": "World Bank",
+          "kind": "implementation"
         }
       ],
-      "evaluation": "No final independent evaluation inspected in this review. The financial statement listing is not an evaluation.",
+      "evaluation": "The sources include an audited financial statement listing. No final independent evaluation is identified in the available documentation.",
       "interpretation": "The design connects sovereign risk financing to domestic financial administration and social assistance. It does not demonstrate actual payment to displaced households.",
       "related": [
         "indonesia-disaster-risk-finance"
@@ -702,7 +718,7 @@
           "publisher": "Presidential Communications Office",
           "date": "2026-07-13 (EO date)",
           "url": "https://pco.gov.ph/news_releases/president-marcos-extends-4ps-benefits-beyond-seven-year-limit-for-qualified-beneficiaries/",
-          "locator": "Official indexed announcement on EO 120, 13 July 2026; retrieved 1 December 2026; full page unavailable."
+          "locator": "Official announcement on Executive Order 120 of 13 July 2026."
         },
         {
           "title": "DSWD Pantawid Pamilya. Memorandum Circular No. 21, series of 2026 (12 August).",
@@ -796,7 +812,7 @@
     },
     {
       "label": "Development finance",
-      "text": "Two World Bank operations approved in May 2024 provide a combined original US$700m. The approval announcement specifies IDA20 refugee-hosting grant terms for Rohingya interventions under ISO; do not infer that all country financing has identical terms.",
+      "text": "Two World Bank operations approved in May 2024 provide a combined original US$700m. The approval specifies IDA20 refugee-hosting grant terms for Rohingya interventions under ISO.",
       "refs": [
         {
           "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
@@ -849,13 +865,13 @@
       "status": "Active",
       "approved": "28 May 2024",
       "amount": "US$350m original approved financing",
-      "closing": "Closing date not checked",
+      "closing": "Closing date not established",
       "purpose": "Human capital services, opportunities and support for both populations.",
       "components": [
         [
           "IDA financing",
           "US$350m",
-          "Original approval; Rohingya activities on WHR grant terms; disbursement not reviewed"
+          "Original approval. Rohingya activities are on WHR grant terms. Disbursement is not established."
         ]
       ],
       "docs": [
@@ -864,31 +880,35 @@
           "publisher": "World Bank",
           "date": "2024-05-28",
           "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
-          "locator": "Approval announcement, paragraphs 2–3"
+          "locator": "Approval announcement, paragraphs 2–3",
+          "kind": "financing"
         },
         {
           "title": "ISO project status listing",
           "publisher": "World Bank",
           "url": "https://maps.worldbank.org/projects/wb/pid/P500727?status=active",
-          "locator": "Project status (indexed listing checked 30 November 2026)",
-          "date": null
+          "locator": "Project status listed as of 30 November 2026",
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "ISO Implementation Status and Results Report, sequence 5",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099110526054575677",
-          "locator": "Document listing, not full report assessment",
-          "date": "2026-11-05"
+          "locator": "Implementation report listing",
+          "date": "2026-11-05",
+          "kind": "implementation"
         },
         {
           "title": "Audited financial statement",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099020326002039883",
           "locator": "Listing only",
-          "date": "2026-01-28"
+          "date": "2026-01-28",
+          "kind": "implementation"
         }
       ],
-      "evaluation": "Implementation reporting and audit identified; independent evaluation not identified in this review.",
+      "evaluation": "The sources include implementation reporting and an audit. No independent evaluation is identified in the available documentation.",
       "interpretation": "Provision under a project does not establish entitlement to ordinary social protection.",
       "related": [
         "bangladesh-iso"
@@ -921,35 +941,40 @@
           "publisher": "World Bank",
           "date": "2024-05-28",
           "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
-          "locator": "Approval announcement, paragraphs 2–3"
+          "locator": "Approval announcement, paragraphs 2–3",
+          "kind": "financing"
         },
         {
           "title": "HELP Implementation Status and Results Report, sequence 4",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099062626015040676",
-          "locator": "Document listing, not full report assessment",
-          "date": "2026-06-26"
+          "locator": "Implementation report listing",
+          "date": "2026-06-26",
+          "kind": "implementation"
         },
         {
           "title": "HELP procurement plan",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099090926084012513",
           "locator": "Document listing",
-          "date": "2026-09-09"
+          "date": "2026-09-09",
+          "kind": "implementation"
         },
         {
           "title": "HELP project appraisal document",
           "url": "https://documents1.worldbank.org/curated/en/099050924092013437/pdf/BOSIB1b5f078a00961a7d11c833d7c55328.pdf",
           "locator": "Cover; basic information and original expected closing",
           "publisher": "World Bank",
-          "date": "3 May 2024"
+          "date": "3 May 2024",
+          "kind": "financing"
         },
         {
           "title": "HELP implementation status and results report, sequence 3",
           "url": "https://documents1.worldbank.org/curated/en/099121625040539720/pdf/P501274-1b32f464-f504-493f-8b7a-c622a0f1ea4a.pdf",
           "locator": "Sections 3, 6.1 (pp. 4–5), 7.2–8 (pp. 15–16)",
           "publisher": "World Bank",
-          "date": "16 December 2025"
+          "date": "16 December 2025",
+          "kind": "implementation"
         }
       ],
       "evaluation": "December 2025 implementation report: progress toward objectives rated satisfactory; implementation progress moderately satisfactory. The report recorded 22 host-community beneficiaries and zero Rohingya beneficiaries under its services/livelihoods indicator on 1 December 2025, against a 645,000 combined closing target. This is historical monitoring, not a completion evaluation or current coverage assessment.",
@@ -963,9 +988,9 @@
       "title": "Integrated Services and Livelihood for Displaced People from Myanmar and Host Communities Improvement Project",
       "bank": "ADB",
       "status": "Active",
-      "approved": "2025 (approval day not checked)",
+      "approved": "2025",
       "amount": "US$86.7m grant and loan",
-      "closing": "Closing date not checked",
+      "closing": "Closing date not established",
       "purpose": "Infrastructure and services for displaced people from Myanmar and host communities.",
       "components": [
         [
@@ -984,19 +1009,21 @@
           "title": "Integrated Services and Livelihood for Displaced People from Myanmar and Host Communities Improvement Project",
           "publisher": "ADB",
           "url": "https://www.adb.org/projects/58075-001/main",
-          "locator": "Indexed project status and approved financing; checked 30 November 2026",
-          "date": null
+          "locator": "Project status and approved financing listed as of 30 November 2026",
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Report and Recommendation of the President, 58075-001",
           "publisher": "ADB",
           "url": "https://www.adb.org/projects/documents/ban-58075-001-rrp",
           "locator": "Document listing",
-          "date": "2025-06"
+          "date": "2025-06",
+          "kind": "financing"
         }
       ],
-      "evaluation": "Design report identified; no completion evaluation identified.",
-      "interpretation": "Separate grant and debt terms matter for the government’s continuing responsibilities. Approved financing does not establish actual expenditures.",
+      "evaluation": "The sources include the design report. No completion evaluation is identified in the available documentation.",
+      "interpretation": "Separate grant and debt terms matter for the government’s continuing responsibilities.",
       "related": []
     }
   ],
@@ -1102,14 +1129,16 @@
           "publisher": "World Bank",
           "date": null,
           "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
-          "locator": "Paras 67 and 74, pp.16–18"
+          "locator": "Paras 67 and 74, pp.16–18",
+          "kind": "completion"
         },
         {
           "title": "Mekong Delta ICR Review (ICRR0024876)",
           "publisher": "World Bank Independent Evaluation Group",
           "url": "https://documents1.worldbank.org/curated/en/099033026155023839/pdf/P153544-1b1d4c4d-d726-4562-a253-00f38278e342.pdf",
           "locator": "Sections 2(e), 4, 6 and 7; pp. 3–12",
-          "date": "2026-03-30"
+          "date": "2026-03-30",
+          "kind": "evaluation"
         }
       ],
       "evaluation": "IEG rated overall outcome Satisfactory. The implementation completion report and independent review are both available.",
@@ -1142,28 +1171,32 @@
           "publisher": "World Bank",
           "url": "https://www.worldbank.org/en/news/press-release/2026/09/14/world-bank-group-supports-viet-nam-s-trade-connectivity-and-coastal-livelihoods",
           "locator": "Approval announcement",
-          "date": "2026-09-14"
+          "date": "2026-09-14",
+          "kind": "financing"
         },
         {
           "title": "WBG Finances One — Vietnam",
           "publisher": "World Bank",
           "url": "https://financesone.worldbank.org/countries/Vietnam",
-          "locator": "P507897 / IBRDK0590: indexed financing status, approval and closing date",
-          "date": null
+          "locator": "P507897 / IBRDK0590: listed financing status, approval and closing date",
+          "date": null,
+          "kind": "financing"
         },
         {
           "title": "Revised Resettlement Plan, P507897",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099091026030584747",
           "locator": "Document listing, not assessment of compensation implementation",
-          "date": "2026-09-10"
+          "date": "2026-09-10",
+          "kind": "implementation"
         },
         {
           "title": "Climate Finance Assessment, P507897",
           "publisher": "World Bank",
           "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099110426162035208",
           "locator": "Document listing",
-          "date": "2026-11-04"
+          "date": "2026-11-04",
+          "kind": "financing"
         }
       ],
       "evaluation": "Resettlement plan and climate finance assessment listed; no outcome evaluation identified.",
@@ -1194,7 +1227,7 @@
     },
     {
       "label": "Permits and administration",
-      "text": "The original guidance required health examination and insurance, and provided for exit permission and destination reporting. The original fee arrangements varied between initial and subsequent applications. Current renewal conditions require verification.",
+      "text": "The original guidance required health examination and insurance, and provided for exit permission and destination reporting. The original fee arrangements varied between initial and subsequent applications. Current renewal conditions are not established in the available guidance.",
       "refs": [
         {
           "title": "October 2025 employment bulletin",
@@ -1461,7 +1494,7 @@
   "bangladeshSocialProtection": [
     {
       "label": "Ordinary social protection",
-      "text": "A World Bank policy assessment dated June 2022 describes the national social security strategy and action plan as excluding refugees. This is a dated assessment, not verification of every current programme.",
+      "text": "A World Bank policy assessment dated June 2022 describes the national social security strategy and action plan as excluding refugees. The assessment describes the policy as of June 2022.",
       "refs": [
         {
           "title": "The Big Questions in Forced Displacement and Health: Bangladesh Country Report",
