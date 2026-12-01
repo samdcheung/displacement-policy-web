@@ -1,0 +1,1656 @@
+{
+  "health": [
+    {
+      "label": "Citizen universal coverage",
+      "text": "Tax-funded UCS uses per-capita budgeting; eligibility for citizens cannot be extrapolated to displaced non-citizens. Other citizen schemes also exist.",
+      "refs": [
+        {
+          "title": "Political economy of Thailand’s tax-financed universal coverage scheme",
+          "publisher": "Tangcharoensathien et al. / Bulletin of the World Health Organization",
+          "date": "2020-02-01",
+          "url": "https://doi.org/10.2471/BLT.19.239343",
+          "locator": "Approaches and Relevant changes, printed p. 141"
+        }
+      ]
+    },
+    {
+      "label": "Qualifying migrant workers",
+      "text": "Employment-linked Social Security Fund pathway; separate contributory migrant health insurance for eligible workers outside SSF. Coverage gaps and benefit-claiming difficulties are reported.",
+      "refs": [
+        {
+          "title": "Thailand Migration Report 2024",
+          "publisher": "UN Network on Migration",
+          "date": "2024-12-13",
+          "url": "https://thailand.un.org/sites/default/files/2025-04/Thailand%20Migration%20Report%202024-EN.pdf",
+          "locator": "Executive Summary, p. 20; Expanding social protection and health care"
+        },
+        {
+          "title": "Thailand Migration Report 2024",
+          "publisher": "UN Network on Migration",
+          "date": "2024-12-13",
+          "url": "https://thailand.un.org/sites/default/files/2025-04/Thailand%20Migration%20Report%202024-EN.pdf",
+          "locator": "Executive Summary, p. 20"
+        }
+      ]
+    },
+    {
+      "label": "Refugees in temporary shelters",
+      "text": "Public health authorities began taking on some service responsibilities in 2025 after interruption of humanitarian provision. In October 2026 Thailand reported insurance pathways for shelter residents and for those working outside shelters; coverage and affordability are not established.",
+      "refs": [
+        {
+          "title": "2025 Annual Results Report: Thailand Multi-Country Office",
+          "publisher": "UNHCR",
+          "date": "2026-05-08",
+          "url": "https://www.unhcr.org/br/sites/default/files/2026-06/unhcr-annual-results-report-2025-thailand-multi-country-office.pdf",
+          "locator": "Outcome Area 10, Healthy Lives, printed p. 23"
+        },
+        {
+          "title": "Statement by Thailand at 77th UNHCR Executive Committee",
+          "publisher": "Delegation of Thailand",
+          "date": "2026-10-12",
+          "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-10/37-thailand-statement-english.pdf",
+          "locator": "Paragraph 7, p. 1"
+        }
+      ]
+    },
+    {
+      "label": "Irregular migrants",
+      "text": "The 2024 Migration Report describes limited provision; no current national coverage estimate.",
+      "refs": [
+        {
+          "title": "Thailand Migration Report 2024",
+          "publisher": "UN Network on Migration",
+          "date": "2024-12-13",
+          "url": "https://thailand.un.org/sites/default/files/2025-04/Thailand%20Migration%20Report%202024-EN.pdf",
+          "locator": "Executive Summary, p. 20"
+        }
+      ]
+    },
+    {
+      "label": "Stateless persons and urban asylum seekers",
+      "text": "Distinct rules require separate investigation. This snapshot does not establish eligibility or access for these populations.",
+      "refs": []
+    }
+  ],
+  "healthfin": [
+    {
+      "label": "THB 42.1m — reported service costs",
+      "text": "Tak public hospitals reportedly absorbed this value of additional health services in February–December 2025. Not an audited expenditure figure or unpaid balance.",
+      "refs": [
+        {
+          "title": "สธ.–สวรส. ร่วมหารือแนวทางเสริมความเข้มแข็งระบบสุขภาพชายแดน ภายหลังการปรับบทบาทการสนับสนุนของ IRC ตั้งแต่มีนาคม 2569",
+          "publisher": "Health Systems Research Institute",
+          "date": "2026-01-19",
+          "url": "https://www.hsri.or.th/news/1/4596",
+          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร (retrieved line 192)."
+        }
+      ]
+    },
+    {
+      "label": "THB 72.9m — estimated annual need",
+      "text": "Conditional estimate for continued shelter healthcare; not an appropriation.",
+      "refs": [
+        {
+          "title": "สธ.–สวรส. ร่วมหารือแนวทางเสริมความเข้มแข็งระบบสุขภาพชายแดน ภายหลังการปรับบทบาทการสนับสนุนของ IRC ตั้งแต่มีนาคม 2569",
+          "publisher": "Health Systems Research Institute",
+          "date": "2026-01-19",
+          "url": "https://www.hsri.or.th/news/1/4596",
+          "locator": "Paragraph beginning ด้าน นพ.ปุริฉัตร (retrieved line 192)."
+        }
+      ]
+    },
+    {
+      "label": "THB 159m — budget proposal",
+      "text": "Proposed FY2026 capitation and border health centres; approval or execution not established.",
+      "refs": [
+        {
+          "title": "สธ.เผยแผนดูแลสุขภาพผู้หนีภัยสู้รบ \"เมียนมา\" ช่วงเปลี่ยนผ่าน 12 เดือน",
+          "publisher": "Thai PBS",
+          "date": "2025-09-03",
+          "url": "https://www.thaipbs.or.th/news/content/356127",
+          "locator": "3 September 2025, article body, paragraphs describing approaches 1 and 2 and budget submission (retrieved lines 103–108)."
+        }
+      ]
+    },
+    {
+      "label": "JPY 453m — signed grant",
+      "text": "Japan–WHO agreement, February 2026, to strengthen facilities and workforce in Tak; mixed beneficiaries and no permanent recurrent financing guarantee.",
+      "refs": [
+        {
+          "title": "Strengthening border health services in Thailand through partnership",
+          "publisher": "WHO Thailand",
+          "date": "2026-02-18",
+          "url": "https://www.who.int/thailand/news/detail/18-02-2026-strengthening-border-health-services-in-thailand-through-partnership",
+          "locator": "Article body, 17 February signing and project scope (retrieved lines 68–74)."
+        }
+      ]
+    }
+  ],
+  "healthtransition": {
+    "label": "Transition of responsibilities",
+    "text": "UNHCR’s report covers 2025: sufficient financing had not been secured during the reporting period. The October 2026 government statement describes insurance routes but does not establish full handover or actual enrolment.",
+    "refs": [
+      {
+        "title": "2025 Annual Results Report: Thailand Multi-Country Office",
+        "publisher": "UNHCR",
+        "date": "2026-05-08",
+        "url": "https://www.unhcr.org/br/sites/default/files/2026-06/unhcr-annual-results-report-2025-thailand-multi-country-office.pdf",
+        "locator": "Outcome Area 10, Healthy Lives, printed p. 23"
+      },
+      {
+        "title": "Statement by Thailand at 77th UNHCR Executive Committee",
+        "publisher": "Delegation of Thailand",
+        "date": "2026-10-12",
+        "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-10/37-thailand-statement-english.pdf",
+        "locator": "Paragraph 7, p. 1"
+      }
+    ]
+  },
+  "philippines": [
+    {
+      "label": "National and local disaster funds",
+      "text": "RA 10121 establishes dedicated disaster funding, including a minimum local reserve of 5% of estimated regular-source revenue. Ordinary agency appropriations may also support disaster activities; this is authority, not actual spending.",
+      "refs": [
+        {
+          "title": "Republic Act No. 10121",
+          "publisher": "Congress of the Philippines",
+          "date": "2010-05-27",
+          "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html",
+          "locator": "Section 21"
+        },
+        {
+          "title": "Republic Act No. 10121",
+          "publisher": "Congress of the Philippines",
+          "date": "2010-05-27",
+          "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html",
+          "locator": "Section 22(e)"
+        }
+      ]
+    },
+    {
+      "label": "Ordinary local service responsibilities",
+      "text": "The Local Government Code assigns services including municipal primary health and welfare and provincial hospitals. The assignment matters when displaced households relocate or receive services elsewhere.",
+      "refs": [
+        {
+          "title": "Republic Act No. 7160 (Local Government Code)",
+          "publisher": "Congress of the Philippines",
+          "date": "1991-10-10",
+          "url": "https://www.lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",
+          "locator": "Section 17(b)"
+        }
+      ]
+    },
+    {
+      "label": "Bangsamoro fiscal architecture",
+      "text": "The Organic Law establishes a regional block grant calculated on defined national revenue. The government reported PHP70.51bn received by BARMM in 2024; this is a regional aggregate, not Marawi or IDP spending.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11054 (Bangsamoro Organic Law)",
+          "publisher": "Congress of the Philippines",
+          "date": "2018-07-27",
+          "url": "https://lawphil.net/statutes/repacts/ra2018/ra_11054_2018.html",
+          "locator": "Article XII, Sections 15–18"
+        },
+        {
+          "title": "National and Bangsamoro Governments approve review of BARMM’s share in the national tax collections to promote fiscal autonomy and development",
+          "publisher": "Department of Finance",
+          "date": "2025-05-09",
+          "url": "https://www.dof.gov.ph/national-and-bangsamoro-governments-approve-review-of-barmms-share-in-the-national-tax-collections-to-promote-fiscal-autonomy-and-development/",
+          "locator": "9 May 2025 announcement, paragraph on amount received in 2024"
+        }
+      ]
+    },
+    {
+      "label": "Limits to expenditure tracking",
+      "text": "The 2025 disaster PFM assessment identified limitations in reporting spending by disaster phase, hazard or beneficiary group. Project amounts cannot substitute for a national displacement expenditure account.",
+      "refs": [
+        {
+          "title": "Philippines Disaster Resilient and Responsive Public Financial Management Assessment Report",
+          "publisher": "Philippine PFM Committee and development partners",
+          "date": "2025-04-15",
+          "url": "https://www.dbm.gov.ph/wp-content/uploads/AboutDBM/PEFA/DRR-PFM-Report_cleaned-web.pdf",
+          "locator": "Section 5.4, printed p. 52"
+        }
+      ]
+    },
+    {
+      "label": "Marawi compensation and post-project responsibilities",
+      "text": "The 2024 Board report records PHP 2.04bn in approved claims and PHP 841.89m in awarded claims, not verified cash payments. A 2026 government prospectus reports PHP 3.85bn cumulatively disbursed to 2,280 beneficiaries by early 2026. These figures differ in date and accounting category and must not be added. The 2022 law also provides for pending compensation after the Board’s statutory work period. The current handover date and effects of subsequent implementing-rule amendments have not been established.",
+      "refs": [
+        {
+          "title": "2024 Annual Report",
+          "publisher": "Marawi Compensation Board",
+          "date": null,
+          "url": "https://mcb.gov.ph/wp-content/uploads/2025/04/Year-2024-MCB-Annual-Report.pdf",
+          "locator": "Executive summary, paragraph beginning As of December 2024"
+        },
+        {
+          "title": "Republic of the Philippines sovereign prospectus (424B5)",
+          "publisher": "Republic of the Philippines",
+          "date": null,
+          "url": "https://www.sec.gov/Archives/edgar/data/1030717/000119312526275129/d24865d424b5.htm",
+          "locator": "Marawi Siege, p. S-22, paragraph on Compensation Board"
+        },
+        {
+          "title": "Republic Act No. 11696: Marawi Siege Victims Compensation Act of 2022",
+          "publisher": "Congress of the Philippines",
+          "date": "2022-04-13",
+          "url": "https://lawphil.net/statutes/repacts/ra2022/ra_11696_2022.html",
+          "locator": "Section 22"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "52313-001",
+      "title": "Emergency Assistance for Reconstruction and Recovery of Marawi",
+      "bank": "ADB",
+      "status": "Active",
+      "approved": "14 Dec 2018",
+      "amount": "US$408m financing package",
+      "closing": "Remaining loan scheduled to close 31 Dec 2027",
+      "purpose": "Conflict recovery: budget support, transport connectivity, water and health infrastructure, livelihoods and learning.",
+      "components": [
+        [
+          "Loan 3768-PHI",
+          "US$300m",
+          "Closed 8 Dec 2023; fully disbursed by Apr 2020"
+        ],
+        [
+          "Loan 3769-PHI",
+          "US$100m",
+          "Scheduled closing 31 Dec 2027; US$20.77m disbursed as of 21 Jul 2026"
+        ],
+        [
+          "Grant 0635-PHI",
+          "US$5m",
+          "Closed 4 Sep 2024"
+        ],
+        [
+          "Grant 9201-PHI",
+          "US$3m",
+          "Closed 30 Apr 2024"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Project data sheet, financing and implementation documents",
+          "url": "https://www.adb.org/projects/52313-001/main",
+          "locator": "Status and milestones; disbursement data dated 21 July 2026",
+          "date": null
+        },
+        {
+          "title": "Report and Recommendation of the President (2018)",
+          "url": "https://www.adb.org/projects/documents/phi-52313-001-rrp",
+          "locator": "Design and financing",
+          "date": null
+        },
+        {
+          "title": "Social monitoring report, Jan–Jun 2025",
+          "url": "https://www.adb.org/projects/documents/phi-52313-001-smr-8",
+          "locator": "Published June 2026",
+          "date": null
+        },
+        {
+          "title": "2025 audited financial statements, Output 2",
+          "url": "https://www.adb.org/projects/52313-001/main",
+          "locator": "Documents list, August 2026",
+          "date": null
+        }
+      ],
+      "evaluation": "Final independent evaluation not identified in this pilot; monitoring and audits are not evaluations.",
+      "interpretation": "ADB reports that the quick-disbursing loan supported school operating and maintenance costs. The project is still listed as active despite closure of three components; neither the financing envelope nor disbursement proves equivalent expenditure on displaced households.",
+      "related": [
+        "philippines-marawi-rehabilitation-architecture",
+        "marawi-compensation"
+      ]
+    },
+    {
+      "id": "47337-001",
+      "title": "Emergency Assistance for Relief and Recovery from Typhoon Yolanda",
+      "bank": "ADB",
+      "status": "Closed",
+      "approved": "6 Dec 2013",
+      "amount": "US$500m loan",
+      "closing": "31 May 2015 (actual)",
+      "purpose": "Sovereign emergency financing to support government recovery expenditure following Haiyan.",
+      "components": [
+        [
+          "Loan 3080-PHI",
+          "US$500m",
+          "Closed 31 May 2015; fully disbursed per ADB data sheet"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Project data sheet and document list",
+          "url": "https://www.adb.org/projects/47337-001/main",
+          "locator": "Status, financing, dates, completion and validation",
+          "date": null
+        },
+        {
+          "title": "Completion report — evaluation lessons",
+          "url": "https://lessons.adb.org/lesson/2304",
+          "locator": "June 2016, self-evaluation",
+          "date": null
+        },
+        {
+          "title": "Independent evaluation: completion report validation",
+          "url": "https://www.adb.org/projects/47337-001/main",
+          "locator": "Evaluation Documents, December 2016",
+          "date": null
+        }
+      ],
+      "evaluation": "Completion report (June 2016); independent validation (December 2016). Both listed by ADB. Full findings not reviewed in this iteration.",
+      "interpretation": "The operation provided recovery financing at national level. It should not be treated as a measure of spending specifically on displaced households."
+    },
+    {
+      "id": "P180585",
+      "title": "Disaster Risk Management and Climate Development Policy Loan with Cat DDO",
+      "bank": "World Bank",
+      "status": "Not established",
+      "approved": "16 Nov 2023",
+      "amount": "US$500m loan",
+      "closing": "Current closing status not checked",
+      "purpose": "Contingent disaster and climate financing with reforms concerning institutional and financial preparedness, including schools, settlements and health facilities.",
+      "components": [
+        [
+          "Cat DDO",
+          "US$500m",
+          "World Bank announced release of US$500m on 28 Nov 2025 following Typhoon Tino"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "World Bank release announcement",
+          "url": "https://www.worldbank.org/en/news/press-release/2025/11/28/world-bank-releases-us-500-million-to-assist-philippines-after-typhoon-kalmaegi-tino",
+          "locator": "28 November 2025: approved amount and release",
+          "date": null
+        },
+        {
+          "title": "Implementation Status and Results report, sequence 3",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099101626031513879",
+          "locator": "October 2026 document listing",
+          "date": null
+        }
+      ],
+      "evaluation": "Implementation reporting identified; completion or independent evaluation not established.",
+      "interpretation": "A contingent drawdown offers liquidity following disasters. Release of financing is not a measure of spending on displacement; this is a broader risk-financing instrument."
+    }
+  ],
+  "comparison": [
+    {
+      "country": "Philippines",
+      "finance": "ADB Yolanda recovery loan, 2013 (47337-001)",
+      "finance_ref": {
+        "title": "ADB project data sheet",
+        "url": "https://www.adb.org/projects/47337-001/main",
+        "locator": "Loan 3080-PHI; approval and financing",
+        "date": null
+      },
+      "formal": "Yes",
+      "delivery": "Yes",
+      "idp": "Unknown",
+      "notes": "4Ps Act allows discretionary waiver of conditions during calamities and conflict. WFP reports anticipatory payments through 4Ps before Typhoon Uwan in 2025; World Bank reports additional subsidies following Haiyan in 2013. Neither observation measures specifically displaced recipients.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Section 11"
+        },
+        {
+          "title": "After-Action Review (2025): Linking Social Protection and Anticipatory Action in the Philippines",
+          "publisher": "WFP Philippines",
+          "date": "2026-06-26",
+          "url": "https://www.wfp.org/publications/after-action-review-2025-linking-social-protection-and-anticipatory-action-philippines",
+          "locator": "Publication summary, paragraphs 1–3"
+        },
+        {
+          "title": "Through Thick and Thin: Philippines – World Bank Partnership Since 1945",
+          "publisher": "World Bank",
+          "date": "2021-07-28",
+          "url": "https://www.worldbank.org/en/news/feature/2021/07/28/through-thick-and-thin-philippines-world-bank-partnership-since-1945",
+          "locator": "Supporting Social Protection and Peace Building in the 2000s, paragraph on disaster response"
+        }
+      ],
+      "entry": "philippines-4ps",
+      "finance_kind": "recovery"
+    },
+    {
+      "country": "Indonesia",
+      "finance": "World Bank Palu/Central Sulawesi reconstruction loan, 2019 (P169403)",
+      "finance_ref": {
+        "title": "Central Sulawesi Rehabilitation and Reconstruction Project — June 2024 restructuring paper",
+        "publisher": "World Bank",
+        "date": null,
+        "url": "https://documents1.worldbank.org/curated/en/099062824113511484/pdf/P169403-4431fb00-03d5-4c3d-8de7-dbdf1ca0af3a.pdf",
+        "locator": "Summary Status of Financing, IBRD-89790"
+      },
+      "formal": "Yes",
+      "delivery": "Unknown",
+      "idp": "Unknown",
+      "notes": "2025 DTSEN rule permits exceptions to registry use in emergencies, with recipient data proposed for later inclusion. This establishes administrative design, not receipt of payments or actual enrolment.",
+      "refs": [
+        {
+          "title": "Peraturan Menteri Sosial Nomor 3 Tahun 2025 — DTSEN updating and use",
+          "publisher": "Ministry of Social Affairs (Pasal.id legal reproduction)",
+          "date": "2025-06-12",
+          "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+          "locator": "Article 16(1–2)"
+        },
+        {
+          "title": "Peraturan Menteri Sosial Nomor 3 Tahun 2025 — DTSEN updating and use",
+          "publisher": "Ministry of Social Affairs (Pasal.id legal reproduction)",
+          "date": "2025-06-12",
+          "url": "https://peraturan.bpk.go.id/Download/384887/permensos-no-3-tahun-2025.pdf",
+          "locator": "Article 16(3–4)"
+        }
+      ],
+      "entry": "indonesia-registry",
+      "finance_kind": "recovery"
+    },
+    {
+      "country": "Vietnam",
+      "finance": "World Bank Mekong Delta climate resilience credit (P153544)",
+      "finance_ref": {
+        "title": "World Bank restructuring paper",
+        "url": "https://documents1.worldbank.org/curated/en/099200002102225173/pdf/Disclosable0Re0ds0Project000P153544.pdf",
+        "locator": "IDA credit, project P153544",
+        "date": null
+      },
+      "formal": "Unknown",
+      "delivery": "Unknown",
+      "idp": "Unknown",
+      "notes": "The project completion report describes livelihoods support, resettlement compensation and constraints on recurrent financing. It does not establish emergency adaptation of ordinary social assistance or receipt by disaster-displaced people.",
+      "refs": [
+        {
+          "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods Project (P153544), Implementation Completion and Results Report",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+          "locator": "Data sheet p.i; para 6"
+        },
+        {
+          "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods Project (P153544), Implementation Completion and Results Report",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+          "locator": "Paras 67 and 74, pp.16–18"
+        }
+      ],
+      "entry": null,
+      "finance_kind": "adaptation"
+    }
+  ],
+  "indonesia": [
+    {
+      "label": "National and regional disaster budgets",
+      "text": "Law 24/2007 assigns disaster management responsibility to national and regional governments and provides for shared funding. The national disaster management agency has access to ready-to-use emergency resources through the national budget. This establishes fiscal authority, not spending or allocations for displaced households.",
+      "refs": [
+        {
+          "title": "Undang-Undang Nomor 24 Tahun 2007 — Penanggulangan Bencana",
+          "publisher": "Republic of Indonesia / Ministry of Finance legal database",
+          "date": "2007-04-26",
+          "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2007/24tahun2007uu.htm",
+          "locator": "Articles 5, 6(c), 8(a)"
+        },
+        {
+          "title": "Undang-Undang Nomor 24 Tahun 2007 — Penanggulangan Bencana",
+          "publisher": "Republic of Indonesia / Ministry of Finance legal database",
+          "date": "2007-04-26",
+          "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2007/24tahun2007uu.htm",
+          "locator": "Articles 60–62"
+        }
+      ]
+    },
+    {
+      "label": "Financing preparedness",
+      "text": "The World Bank approved a US$500m loan in 2021 to strengthen disaster risk financing, including a disaster pooling fund and improved payment and expenditure tracking. The design also envisages faster social assistance. Actual fund performance and current project status have not been established in this review.",
+      "refs": [
+        {
+          "title": "Strengthening Indonesia’s Fiscal Resilience to Natural Disasters and Health-Related Shocks",
+          "url": "https://www.worldbank.org/en/news/press-release/2021/01/21/strengthening-indonesias-fiscal-resilience-to-natural-disasters-and-health-related-shocks",
+          "locator": "Approval announcement, 21 January 2021",
+          "date": "2021-01-21",
+          "publisher": "World Bank"
+        },
+        {
+          "title": "Indonesia Disaster Risk Finance and Insurance Project — appraisal document",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/316601611543685552",
+          "locator": "Project appraisal document listing",
+          "date": null,
+          "publisher": "World Bank"
+        }
+      ]
+    },
+    {
+      "label": "Reconstruction and subsequent local responsibilities",
+      "text": "The Central Sulawesi project financed resilient housing and public facilities. Its completion review describes asset handover to local governments, with staff and maintenance capacity risks and no assured earmarked maintenance funding. These risks do not establish actual service failure.",
+      "refs": [
+        {
+          "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
+          "publisher": "World Bank Independent Evaluation Group",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+          "locator": "Section 7, Technical risks, p. 13"
+        },
+        {
+          "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
+          "publisher": "World Bank Independent Evaluation Group",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+          "locator": "Section 7, Institutional and Financial risks, pp. 13–14"
+        }
+      ]
+    },
+    {
+      "label": "Cross-border refugee financing",
+      "text": "The Cabinet Secretariat’s summary of the 2016 refugee regulation identifies national budget financing through relevant ministries and agencies and other lawful sources. Local authorities have shelter-related responsibilities. Actual transfers, local expenditure and access to ordinary programmes are not established.",
+      "refs": [
+        {
+          "title": "President Jokowi Signs Presidential Regulation on Handling of Refugees from Abroad",
+          "publisher": "Cabinet Secretariat of Indonesia",
+          "date": null,
+          "url": "https://setkab.go.id/en/president-jokowi-signs-presidential-regulation-on-handling-of-refugees-from-abroad/",
+          "locator": "Penultimate substantive paragraph"
+        },
+        {
+          "title": "President Jokowi Signs Presidential Regulation on Handling of Refugees from Abroad",
+          "publisher": "Cabinet Secretariat of Indonesia",
+          "date": null,
+          "url": "https://setkab.go.id/en/president-jokowi-signs-presidential-regulation-on-handling-of-refugees-from-abroad/",
+          "locator": "Shelter paragraphs following Article 17"
+        }
+      ]
+    }
+  ],
+  "indonesiaProjects": [
+    {
+      "id": "P169403",
+      "title": "Central Sulawesi Rehabilitation and Reconstruction Project",
+      "bank": "World Bank",
+      "status": "Closed",
+      "approved": "June 2019",
+      "amount": "US$150m original IBRD commitment",
+      "closing": "Actual closure 31 Dec 2024 (IEG review)",
+      "purpose": "Housing and public facilities after the 2018 disaster, including settlement infrastructure.",
+      "components": [
+        [
+          "IBRD-89790",
+          "US$150m original commitment",
+          "US$136.75m disbursed by May 2024 (interim, not final)"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Central Sulawesi Rehabilitation and Reconstruction Project — June 2024 restructuring paper",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099062824113511484/pdf/P169403-4431fb00-03d5-4c3d-8de7-dbdf1ca0af3a.pdf",
+          "locator": "Summary Status of Financing, IBRD-89790"
+        },
+        {
+          "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
+          "publisher": "World Bank Independent Evaluation Group",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+          "locator": "Section 7, Technical risks, p. 13"
+        },
+        {
+          "title": "Central Sulawesi Rehabilitation and Reconstruction Project — ICR Review, ICRR0024701",
+          "publisher": "World Bank Independent Evaluation Group",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099121525111041802/pdf/P169403-665ea38c-73e4-4efd-8fbf-15e915878fb3.pdf",
+          "locator": "Section 7, Institutional and Financial risks, pp. 13–14"
+        },
+        {
+          "title": "Implementation Completion and Results Report",
+          "url": "https://documents1.worldbank.org/curated/en/099073025182022507/pdf/BOSIB-d14844de-5f9c-49e8-a3a3-159dfc74dca0.pdf",
+          "locator": "Completion report identified; not newly reviewed",
+          "date": null,
+          "publisher": "World Bank"
+        }
+      ],
+      "evaluation": "IEG completion review ICRR0024701 is available; see the related Mapping entry. The project completion report is separate from the IEG review.",
+      "interpretation": "Construction and handover shifted continuing responsibilities to local institutions. Final spending and long-term service access are not established here.",
+      "related": [
+        "palu-reconstruction",
+        "palu-evaluation"
+      ]
+    },
+    {
+      "id": "P173249",
+      "title": "Disaster Risk Finance and Insurance Project",
+      "bank": "World Bank",
+      "status": "Not established",
+      "approved": "21 Jan 2021",
+      "amount": "US$500m approved loan; US$14m supporting grant announced",
+      "closing": "Current closure/status not confirmed",
+      "purpose": "Strengthen government financial preparedness for disasters and health shocks, with a pooling fund and improved payment and tracking systems.",
+      "components": [
+        [
+          "IBRD loan",
+          "US$500m",
+          "Approved January 2021"
+        ],
+        [
+          "GRiF supporting grant",
+          "US$14m",
+          "Announced alongside loan; final financing and disbursements not checked"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Strengthening Indonesia’s Fiscal Resilience to Natural Disasters and Health-Related Shocks",
+          "url": "https://www.worldbank.org/en/news/press-release/2021/01/21/strengthening-indonesias-fiscal-resilience-to-natural-disasters-and-health-related-shocks",
+          "locator": "Approval announcement, 21 January 2021",
+          "date": "2021-01-21",
+          "publisher": "World Bank"
+        },
+        {
+          "title": "Indonesia Disaster Risk Finance and Insurance Project — appraisal document",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/316601611543685552",
+          "locator": "Project appraisal document listing",
+          "date": null,
+          "publisher": "World Bank"
+        },
+        {
+          "title": "Disaster Risk Finance and Insurance — audited financial statement listing",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099100526030531070",
+          "locator": "Document listing, 2026; not analysed",
+          "date": null,
+          "publisher": "World Bank"
+        }
+      ],
+      "evaluation": "No final independent evaluation inspected in this review. The financial statement listing is not an evaluation.",
+      "interpretation": "The design connects sovereign risk financing to domestic financial administration and social assistance. It does not demonstrate actual payment to displaced households.",
+      "related": [
+        "indonesia-disaster-risk-finance"
+      ]
+    }
+  ],
+  "socialProtection": [
+    {
+      "label": "Ordinary social assistance — 4Ps",
+      "text": "DSWD administers the national conditional cash transfer programme, funded through annual appropriations. Household selection uses standardized targeting and further poverty, household and compliance conditions. Inclusion in targeting is not automatic grant eligibility.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Sections 3(h), 4, 14; Section 22 (appropriations)"
+        },
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Sections 5–6"
+        }
+      ]
+    },
+    {
+      "label": "Continuing support beyond seven years",
+      "text": "Executive Order No. 120 of 13 July 2026 extends participation for qualified households still classified at survival or subsistence levels. This addresses exceptional circumstances, including pandemic-related setbacks. It does not create automatic eligibility for displaced households or demonstrate actual continued payments. Section 3 directs initial funding from available DSWD appropriations and subsequent inclusion in DSWD budget proposals; it does not establish actual budget execution.",
+      "refs": [
+        {
+          "title": "Presidential Communications Office. President Marcos extends 4Ps benefits beyond seven-year limit for qualified beneficiaries. 3 August 2026.",
+          "publisher": "Presidential Communications Office",
+          "date": "2026-07-13 (EO date)",
+          "url": "https://pco.gov.ph/news_releases/president-marcos-extends-4ps-benefits-beyond-seven-year-limit-for-qualified-beneficiaries/",
+          "locator": "Official indexed announcement on EO 120, 13 July 2026; retrieved 1 December 2026; full page unavailable."
+        },
+        {
+          "title": "DSWD Pantawid Pamilya. Memorandum Circular No. 21, series of 2026 (12 August).",
+          "publisher": "DSWD",
+          "date": "2026-08-12",
+          "url": "https://pantawid.dswd.gov.ph/wp-content/uploads/2026/08/MC-No.-21-S-2026.pdf",
+          "locator": "Section VI.1–3 (eligibility, assessment and case management)."
+        },
+        {
+          "title": "Republic of the Philippines. Executive Order No. 120, 13 July 2026. Published text, Senate Legislative Reference Bureau copy. 15 July 2026.",
+          "publisher": "Republic of the Philippines; Senate Legislative Reference Bureau copy",
+          "date": "2026-07-13",
+          "url": "https://ldr.senate.gov.ph/sites/default/files/2026-11/eo120_s2026_mb_20260715_p03.pdf",
+          "locator": "Sections 1–3"
+        }
+      ]
+    },
+    {
+      "label": "Newly displaced or homeless households",
+      "text": "The law lists homeless families within the targeting process; displaced households still need to satisfy programme eligibility. The statute does not establish automatic access for all newly displaced people.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Sections 5–6"
+        }
+      ]
+    },
+    {
+      "label": "Existing beneficiaries during emergencies",
+      "text": "The DSWD Secretary may suspend conditions during calamities, war or armed conflict. This is a discretionary mechanism, not a universal waiver.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Section 11"
+        }
+      ]
+    },
+    {
+      "label": "Health insurance linkage",
+      "text": "Qualified 4Ps households are automatically covered by national health insurance under the original statute, which identifies a revenue source for coverage. Actual current transfers and enrolment are not assessed here.",
+      "refs": [
+        {
+          "title": "Republic Act No. 11310 (4Ps Act)",
+          "publisher": "Congress of the Philippines",
+          "date": "2019-04-17",
+          "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+          "locator": "Section 8"
+        }
+      ]
+    },
+    {
+      "label": "Disaster-related delivery",
+      "text": "WFP’s 2026 publication summary reports anticipatory payments to over 42,000 households in five provinces before Typhoon Uwan in November 2025. A World Bank retrospective describes extra subsidies to 4Ps beneficiaries following Haiyan in 2013. Neither source establishes receipt by specifically displaced households.",
+      "refs": [
+        {
+          "title": "After-Action Review (2025): Linking Social Protection and Anticipatory Action in the Philippines",
+          "publisher": "WFP Philippines",
+          "date": "2026-06-26",
+          "url": "https://www.wfp.org/publications/after-action-review-2025-linking-social-protection-and-anticipatory-action-philippines",
+          "locator": "Publication summary, paragraphs 1–3"
+        },
+        {
+          "title": "Through Thick and Thin: Philippines – World Bank Partnership Since 1945",
+          "publisher": "World Bank",
+          "date": "2021-07-28",
+          "url": "https://www.worldbank.org/en/news/feature/2021/07/28/through-thick-and-thin-philippines-world-bank-partnership-since-1945",
+          "locator": "Supporting Social Protection and Peace Building in the 2000s, paragraph on disaster response"
+        }
+      ]
+    }
+  ],
+  "bangladesh": [
+    {
+      "label": "Humanitarian financing",
+      "text": "The 2026 Joint Response Plan requests US$710.5m for 1.6m people in refugee and host communities. A requirement is not a receipt or government budget.",
+      "refs": [
+        {
+          "title": "Recalibrating the Rohingya Response: 2025-26 Joint Response Plan",
+          "publisher": "Rohingya Response / Government-led humanitarian coordination",
+          "date": null,
+          "url": "https://rohingyaresponse.org/project/2026-jrp/",
+          "locator": "2026 funding requirement paragraph"
+        }
+      ]
+    },
+    {
+      "label": "Development finance",
+      "text": "Two World Bank operations approved in May 2024 provide a combined original US$700m. The approval announcement specifies IDA20 refugee-hosting grant terms for Rohingya interventions under ISO; do not infer that all country financing has identical terms.",
+      "refs": [
+        {
+          "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
+          "publisher": "World Bank",
+          "date": "2024-05-28",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "Approval announcement, paragraphs 2–3"
+        },
+        {
+          "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
+          "publisher": "World Bank",
+          "date": "2024-05-28",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "HELP project description, final paragraph before quotation"
+        }
+      ]
+    },
+    {
+      "label": "Domestic and continuing responsibilities",
+      "text": "HELP includes support for operation and maintenance capacity. The allocation of continuing costs across government, providers and humanitarian partners is not established.",
+      "refs": [
+        {
+          "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
+          "publisher": "World Bank",
+          "date": "2024-05-28",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "HELP project description, final paragraph before quotation"
+        }
+      ]
+    },
+    {
+      "label": "Humanitarian contraction",
+      "text": "Human Rights Watch reports reductions in food, cooking gas, health and early education services in 2025. Development approvals do not demonstrate replacement of those services.",
+      "refs": [
+        {
+          "title": "World Report 2026: Bangladesh",
+          "publisher": "Human Rights Watch",
+          "date": null,
+          "url": "https://www.hrw.org/world-report/2026/country-chapters/bangladesh",
+          "locator": "Rohingya Refugees section"
+        }
+      ]
+    }
+  ],
+  "bangladeshProjects": [
+    {
+      "id": "P500727",
+      "title": "Inclusive Services and Opportunities for Host Communities and Displaced Rohingya Population (ISO)",
+      "bank": "World Bank",
+      "status": "Active",
+      "approved": "28 May 2024",
+      "amount": "US$350m original approved financing",
+      "closing": "Closing date not checked",
+      "purpose": "Human capital services, opportunities and support for both populations.",
+      "components": [
+        [
+          "IDA financing",
+          "US$350m",
+          "Original approval; Rohingya activities on WHR grant terms; disbursement not reviewed"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
+          "publisher": "World Bank",
+          "date": "2024-05-28",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "Approval announcement, paragraphs 2–3"
+        },
+        {
+          "title": "ISO project status listing",
+          "publisher": "World Bank",
+          "url": "https://maps.worldbank.org/projects/wb/pid/P500727?status=active",
+          "locator": "Project status (indexed listing checked 30 November 2026)",
+          "date": null
+        },
+        {
+          "title": "ISO Implementation Status and Results Report, sequence 5",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099110526054575677",
+          "locator": "Document listing, not full report assessment",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Audited financial statement",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099020326002039883",
+          "locator": "Listing only",
+          "date": "2026-01-28"
+        }
+      ],
+      "evaluation": "Implementation reporting and audit identified; independent evaluation not identified in this review.",
+      "interpretation": "Provision under a project does not establish entitlement to ordinary social protection.",
+      "related": [
+        "bangladesh-iso"
+      ]
+    },
+    {
+      "id": "P501274",
+      "title": "Host and Rohingya Enhancement of Lives (HELP)",
+      "bank": "World Bank",
+      "status": "Not established",
+      "approved": "28 May 2024",
+      "amount": "US$350m original approved financing",
+      "closing": "Scheduled 30 June 2028 in December 2025 ISR; current status not confirmed",
+      "purpose": "Infrastructure, basic services, disaster resilience and operations and maintenance capacity.",
+      "components": [
+        [
+          "IDA-75450 credit",
+          "US$215m original",
+          "Effective; US$14.93m disbursed, 16 Dec 2025 ISR"
+        ],
+        [
+          "IDA-E3250 grant",
+          "US$135m original",
+          "Effective; US$11.32m disbursed, 16 Dec 2025 ISR"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "World Bank Helps Bangladesh Provide Basic Services, Opportunities, and Build Resilience for Displaced Rohingya and Host Communities",
+          "publisher": "World Bank",
+          "date": "2024-05-28",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "Approval announcement, paragraphs 2–3"
+        },
+        {
+          "title": "HELP Implementation Status and Results Report, sequence 4",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099062626015040676",
+          "locator": "Document listing, not full report assessment",
+          "date": "2026-06-26"
+        },
+        {
+          "title": "HELP procurement plan",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099090926084012513",
+          "locator": "Document listing",
+          "date": "2026-09-09"
+        },
+        {
+          "title": "HELP project appraisal document",
+          "url": "https://documents1.worldbank.org/curated/en/099050924092013437/pdf/BOSIB1b5f078a00961a7d11c833d7c55328.pdf",
+          "locator": "Cover; basic information and original expected closing",
+          "publisher": "World Bank",
+          "date": "3 May 2024"
+        },
+        {
+          "title": "HELP implementation status and results report, sequence 3",
+          "url": "https://documents1.worldbank.org/curated/en/099121625040539720/pdf/P501274-1b32f464-f504-493f-8b7a-c622a0f1ea4a.pdf",
+          "locator": "Sections 3, 6.1 (pp. 4–5), 7.2–8 (pp. 15–16)",
+          "publisher": "World Bank",
+          "date": "16 December 2025"
+        }
+      ],
+      "evaluation": "December 2025 implementation report: progress toward objectives rated satisfactory; implementation progress moderately satisfactory. The report recorded 22 host-community beneficiaries and zero Rohingya beneficiaries under its services/livelihoods indicator on 1 December 2025, against a 645,000 combined closing target. This is historical monitoring, not a completion evaluation or current coverage assessment.",
+      "interpretation": "Recent procurement indicates continuing activity, but is not a substitute for a verified official project status.",
+      "related": [
+        "bangladesh-help"
+      ]
+    },
+    {
+      "id": "58075-001",
+      "title": "Integrated Services and Livelihood for Displaced People from Myanmar and Host Communities Improvement Project",
+      "bank": "ADB",
+      "status": "Active",
+      "approved": "2025 (approval day not checked)",
+      "amount": "US$86.7m grant and loan",
+      "closing": "Closing date not checked",
+      "purpose": "Infrastructure and services for displaced people from Myanmar and host communities.",
+      "components": [
+        [
+          "ADF grant",
+          "US$58.6m",
+          "Approved"
+        ],
+        [
+          "Concessional loan",
+          "US$28.1m",
+          "Approved"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Integrated Services and Livelihood for Displaced People from Myanmar and Host Communities Improvement Project",
+          "publisher": "ADB",
+          "url": "https://www.adb.org/projects/58075-001/main",
+          "locator": "Indexed project status and approved financing; checked 30 November 2026",
+          "date": null
+        },
+        {
+          "title": "Report and Recommendation of the President, 58075-001",
+          "publisher": "ADB",
+          "url": "https://www.adb.org/projects/documents/ban-58075-001-rrp",
+          "locator": "Document listing",
+          "date": "2025-06"
+        }
+      ],
+      "evaluation": "Design report identified; no completion evaluation identified.",
+      "interpretation": "Separate grant and debt terms matter for the government’s continuing responsibilities. Approved financing does not establish actual expenditures.",
+      "related": []
+    }
+  ],
+  "vietnam": [
+    {
+      "label": "Relocation and spatial planning",
+      "text": "Resolution 120 (2017) addresses relocation along waterways, erosion-related spatial planning and safe water provision. It assigns tasks, not a quantified relocation budget.",
+      "refs": [
+        {
+          "title": "Resolution 120/NQ-CP on sustainable and climate-resilient development of the Mekong Delta",
+          "publisher": "Government of Vietnam (commercial legal reproduction)",
+          "date": "2017-11-17",
+          "url": "https://english.luatvietnam.vn/resolution-no120-nq-cp-dated-november-17-2017-of-the-government-on-sustainable-and-climate-resilient-development-of-the-mekong-river-delta-118378-doc1.html",
+          "locator": "Section III, tasks for agriculture and construction ministries"
+        },
+        {
+          "title": "Resolution 120/NQ-CP on sustainable and climate-resilient development of the Mekong Delta",
+          "publisher": "Government of Vietnam (commercial legal reproduction)",
+          "date": "2017-11-17",
+          "url": "https://english.luatvietnam.vn/resolution-no120-nq-cp-dated-november-17-2017-of-the-government-on-sustainable-and-climate-resilient-development-of-the-mekong-river-delta-118378-doc1.html",
+          "locator": "Section III, Ministry of Construction"
+        }
+      ]
+    },
+    {
+      "label": "Historical relocation experience",
+      "text": "Earlier research in Long An and Dong Thap documents varied safety, water, livelihoods and debt outcomes. Household debt is not automatically public fiscal exposure.",
+      "refs": [
+        {
+          "title": "Migration, Resettlement and Climate Change in Viet Nam",
+          "publisher": "IOM / UN Viet Nam",
+          "date": null,
+          "url": "https://environmentalmigration.iom.int/sites/g/files/tmzbdl1411/files/documents/2023-09/migration-and-climate-change_bw.pdf",
+          "locator": "Box 4(3), p.22"
+        },
+        {
+          "title": "Migration, Resettlement and Climate Change in Viet Nam",
+          "publisher": "IOM / UN Viet Nam",
+          "date": null,
+          "url": "https://environmentalmigration.iom.int/sites/g/files/tmzbdl1411/files/documents/2023-09/migration-and-climate-change_bw.pdf",
+          "locator": "Box 4(3), p.22"
+        },
+        {
+          "title": "Migration, Resettlement and Climate Change in Viet Nam",
+          "publisher": "IOM / UN Viet Nam",
+          "date": null,
+          "url": "https://environmentalmigration.iom.int/sites/g/files/tmzbdl1411/files/documents/2023-09/migration-and-climate-change_bw.pdf",
+          "locator": "Executive summary, p.3; Box 4 discussion"
+        }
+      ]
+    },
+    {
+      "label": "Capital and recurrent financing",
+      "text": "The Mekong Delta completion report identifies constraints on financing livelihood transformation through investment funds without recurrent budgets. It reports asset handover and risks to continuing extension services.",
+      "refs": [
+        {
+          "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods Project (P153544), Implementation Completion and Results Report",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+          "locator": "Paras 67 and 74, pp.16–18"
+        },
+        {
+          "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods Project (P153544), Implementation Completion and Results Report",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+          "locator": "Paras 71–73, p.17"
+        }
+      ]
+    }
+  ],
+  "vietnamProjects": [
+    {
+      "id": "P153544",
+      "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods",
+      "bank": "World Bank",
+      "status": "Closed",
+      "approved": "10 June 2016",
+      "amount": "US$310m original IDA credit + US$6.09m additional GEF grant",
+      "closing": "Closed 30 June 2025",
+      "purpose": "Climate-smart planning, water and land management, institutional capacity and livelihood transformation.",
+      "components": [
+        [
+          "IDA credit",
+          "US$310m",
+          "US$261.8m disbursed, per IEG"
+        ],
+        [
+          "GEF additional grant",
+          "US$6.09m",
+          "US$5.3m disbursed, per IEG"
+        ],
+        [
+          "Borrower contribution",
+          "US$77m planned",
+          "US$64.9m actual, per IEG"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "Mekong Delta Integrated Climate Resilience and Sustainable Livelihoods Project (P153544), Implementation Completion and Results Report",
+          "publisher": "World Bank",
+          "date": null,
+          "url": "https://documents1.worldbank.org/curated/en/099012626114022997/pdf/BOSIB-83668c2e-02fa-4e39-a306-5b90dc22c56b.pdf",
+          "locator": "Paras 67 and 74, pp.16–18"
+        },
+        {
+          "title": "Mekong Delta ICR Review (ICRR0024876)",
+          "publisher": "World Bank Independent Evaluation Group",
+          "url": "https://documents1.worldbank.org/curated/en/099033026155023839/pdf/P153544-1b1d4c4d-d726-4562-a253-00f38278e342.pdf",
+          "locator": "Sections 2(e), 4, 6 and 7; pp. 3–12",
+          "date": "2026-03-30"
+        }
+      ],
+      "evaluation": "IEG rated overall outcome Satisfactory. The implementation completion report and independent review are both available.",
+      "interpretation": "The review documents gains in climate resilience, but that does not establish avoided displacement, fiscal savings or continuing access after relocation.",
+      "related": [
+        "mekong-delta-icr",
+        "mekong-delta-ieg",
+        "vietnam-resolution-120"
+      ]
+    },
+    {
+      "id": "P507897",
+      "title": "Mekong Resilient Regional Connectivity for Three National Highways",
+      "bank": "World Bank",
+      "status": "Approved",
+      "approved": "9 September 2026",
+      "amount": "US$251.12m IBRD financing",
+      "closing": "Scheduled closing 30 April 2031 (financing listing)",
+      "purpose": "Climate-resilient road connectivity; resettlement planning for infrastructure impacts.",
+      "components": [
+        [
+          "IBRD K0590",
+          "US$251.12m",
+          "Financing listing: Approved; disbursement not shown"
+        ]
+      ],
+      "docs": [
+        {
+          "title": "World Bank Group Supports Viet Nam’s Trade Connectivity and Coastal Livelihoods",
+          "publisher": "World Bank",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/09/14/world-bank-group-supports-viet-nam-s-trade-connectivity-and-coastal-livelihoods",
+          "locator": "Approval announcement",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "WBG Finances One — Vietnam",
+          "publisher": "World Bank",
+          "url": "https://financesone.worldbank.org/countries/Vietnam",
+          "locator": "P507897 / IBRDK0590: indexed financing status, approval and closing date",
+          "date": null
+        },
+        {
+          "title": "Revised Resettlement Plan, P507897",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099091026030584747",
+          "locator": "Document listing, not assessment of compensation implementation",
+          "date": "2026-09-10"
+        },
+        {
+          "title": "Climate Finance Assessment, P507897",
+          "publisher": "World Bank",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099110426162035208",
+          "locator": "Document listing",
+          "date": "2026-11-04"
+        }
+      ],
+      "evaluation": "Resettlement plan and climate finance assessment listed; no outcome evaluation identified.",
+      "interpretation": "This is related infrastructure finance with potential resettlement responsibilities, not financing specifically targeted to displaced households.",
+      "related": []
+    }
+  ],
+  "employment": [
+    {
+      "label": "Original shelter employment pathway",
+      "text": "From 1 October 2025 registered working-age shelter refugees could undertake legal employment, initially for one year and in 43 provinces. This was not a general right to work for all refugees.",
+      "refs": [
+        {
+          "title": "As aid declines, legal work offers hope to refugees in Thailand",
+          "publisher": "UNHCR",
+          "date": "2026-02-13",
+          "url": "https://www.unhcr.org/asia/news/stories/aid-declines-legal-work-offers-hope-refugees-thailand",
+          "locator": "A long-awaited chance"
+        },
+        {
+          "title": "October 2025 employment bulletin",
+          "publisher": "Kamphaeng Phet Provincial Employment Office",
+          "date": null,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/136773",
+          "locator": "Printed p. 11, steps 3–4"
+        }
+      ]
+    },
+    {
+      "label": "Permits and administration",
+      "text": "The original guidance required health examination and insurance, and provided for exit permission and destination reporting. The original fee arrangements varied between initial and subsequent applications. Current renewal conditions require verification.",
+      "refs": [
+        {
+          "title": "October 2025 employment bulletin",
+          "publisher": "Kamphaeng Phet Provincial Employment Office",
+          "date": null,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/136773",
+          "locator": "Printed p. 11, step 6"
+        },
+        {
+          "title": "October 2025 employment bulletin",
+          "publisher": "Kamphaeng Phet Provincial Employment Office",
+          "date": null,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/136773",
+          "locator": "Printed p. 11, steps 3–4"
+        },
+        {
+          "title": "October 2025 employment bulletin",
+          "publisher": "Kamphaeng Phet Provincial Employment Office",
+          "date": null,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/136773",
+          "locator": "Printed p. 11, steps 5–6"
+        }
+      ]
+    },
+    {
+      "label": "Reported labour market participation",
+      "text": "The Thai delegation reported over 6,800 displaced persons entering the labour market in October 2026. The figure is a reported count, not the employment rate of the eligible population.",
+      "refs": [
+        {
+          "title": "Statement by Thailand at 77th UNHCR Executive Committee",
+          "publisher": "Delegation of Thailand",
+          "date": "2026-10-12",
+          "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-10/37-thailand-statement-english.pdf",
+          "locator": "Paragraph 4, p. 1"
+        }
+      ]
+    },
+    {
+      "label": "Household effects and barriers",
+      "text": "UNHCR reported improvements in some households and barriers including recruitment paperwork, language, care responsibilities and mistreatment. TBC reported remittances and reductions in food assistance; the net household effect is not established.",
+      "refs": [
+        {
+          "title": "As aid declines, legal work offers hope to refugees in Thailand",
+          "publisher": "UNHCR",
+          "date": "2026-02-13",
+          "url": "https://www.unhcr.org/asia/news/stories/aid-declines-legal-work-offers-hope-refugees-thailand",
+          "locator": "A way forward"
+        },
+        {
+          "title": "As aid declines, legal work offers hope to refugees in Thailand",
+          "publisher": "UNHCR",
+          "date": "2026-02-13",
+          "url": "https://www.unhcr.org/asia/news/stories/aid-declines-legal-work-offers-hope-refugees-thailand",
+          "locator": "A long-awaited chance; household account"
+        },
+        {
+          "title": "Mid-year overview January–June 2026",
+          "publisher": "The Border Consortium",
+          "date": null,
+          "url": "https://www.theborderconsortium.org/wp-content/uploads/2026/11/Mid-Year-Overview-Report-Jan-Jun-2026-1.pdf",
+          "locator": "Printed p. 7, Strategic Direction 2"
+        },
+        {
+          "title": "Mid-year overview January–June 2026",
+          "publisher": "The Border Consortium",
+          "date": null,
+          "url": "https://www.theborderconsortium.org/wp-content/uploads/2026/11/Mid-Year-Overview-Report-Jan-Jun-2026-1.pdf",
+          "locator": "Printed p. 6, Strategic Direction 1"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "label": "Public school access",
+      "text": "UNICEF describes the 1999 Education for All policy and the 2005 Cabinet resolution as opening public schools to children without Thai nationality or registration. Formal eligibility does not establish actual enrolment.",
+      "refs": [
+        {
+          "title": "Education knows no border — report highlights",
+          "publisher": "UNICEF Thailand",
+          "date": null,
+          "url": "https://www.unicef.org/thailand/reports/education-knows-no-border",
+          "locator": "Highlights"
+        },
+        {
+          "title": "Cabinet acknowledgement of recommendations on education for children lacking registration or Thai nationality",
+          "publisher": "Thai Government Public Relations Department",
+          "date": null,
+          "url": "https://secretary.prd.go.th/th/content/category/detail/id/9/iid/435767",
+          "locator": "Paragraph beginning 2542 รับรองสิทธิ and discussion of 5 July 2005 decision"
+        }
+      ]
+    },
+    {
+      "label": "School financing",
+      "text": "The official account describes per-student subsidies for eligible non-Thai learners. UNICEF reports additional household transport, uniform and other costs; these can impede attendance.",
+      "refs": [
+        {
+          "title": "Cabinet acknowledgement of recommendations on education for children lacking registration or Thai nationality",
+          "publisher": "Thai Government Public Relations Department",
+          "date": null,
+          "url": "https://secretary.prd.go.th/th/content/category/detail/id/9/iid/435767",
+          "locator": "Same paragraph: งบประมาณอุดหนุนเป็นค่าใช้จ่ายรายหัว"
+        },
+        {
+          "title": "Education knows no border — report highlights",
+          "publisher": "UNICEF Thailand",
+          "date": null,
+          "url": "https://www.unicef.org/thailand/reports/education-knows-no-border",
+          "locator": "Highlights"
+        }
+      ]
+    },
+    {
+      "label": "Migrant learning centres",
+      "text": "Learning centres complement public schooling, especially where barriers remain. Registration, accreditation and recognition of learning remain challenges.",
+      "refs": [
+        {
+          "title": "Make learning count — report highlights",
+          "publisher": "Greg Tyrosvoutis / UNICEF Thailand",
+          "date": null,
+          "url": "https://www.unicef.org/thailand/reports/make-learning-count",
+          "locator": "Highlights"
+        }
+      ]
+    },
+    {
+      "label": "Children in temporary shelters",
+      "text": "The official account identifies a distinct area-based education provision for people fleeing armed conflict; do not assume ordinary public school pathways automatically extend to all shelter residents.",
+      "refs": [
+        {
+          "title": "Cabinet acknowledgement of recommendations on education for children lacking registration or Thai nationality",
+          "publisher": "Thai Government Public Relations Department",
+          "date": null,
+          "url": "https://secretary.prd.go.th/th/content/category/detail/id/9/iid/435767",
+          "locator": "Paragraph beginning 2542 รับรองสิทธิ and discussion of 5 July 2005 decision"
+        },
+        {
+          "title": "Cabinet acknowledgement of recommendations on education for children lacking registration or Thai nationality",
+          "publisher": "Thai Government Public Relations Department",
+          "date": null,
+          "url": "https://secretary.prd.go.th/th/content/category/detail/id/9/iid/435767",
+          "locator": "Same paragraph: งบประมาณอุดหนุนเป็นค่าใช้จ่ายรายหัว"
+        }
+      ]
+    }
+  ],
+  "refugeeComparison": [
+    {
+      "country": "Burundi",
+      "finance": "IDA refugee-hosting window: Merankabandi / Cash for Jobs",
+      "finance_ref": {
+        "title": "Social Protection Systems for Refugees in the Great Lakes Region",
+        "url": "https://documents1.worldbank.org/curated/en/099032026164521484/pdf/P181129-46ed94dc-e03d-4ba6-b9f4-da774094597d.pdf",
+        "locator": "Section 4.5: Merankabandi WHR allocation",
+        "publisher": "World Bank",
+        "date": null
+      },
+      "programme": "Merankabandi (national safety net)",
+      "eligibility": "Yes",
+      "participation": "Yes",
+      "notes": "Refugees qualify under the adapted programme; UNHCR reports camp refugees received cash and enterprise support in 2025. The study’s 8,000-household figure is a target, not a verified count of recipients.",
+      "refs": [
+        {
+          "title": "Gabelle et al., Social Protection Systems for Refugees in the Great Lakes Region, Discussion Paper 2617",
+          "url": "https://documents1.worldbank.org/curated/en/099032026164521484/pdf/P181129-46ed94dc-e03d-4ba6-b9f4-da774094597d.pdf",
+          "locator": "Section 4.3, printed p. 47; section 4.5, financing",
+          "publisher": "World Bank",
+          "date": "April 2026"
+        },
+        {
+          "title": "Burundi Annual Results Report 2025",
+          "url": "https://www.unhcr.org/us/sites/en-us/files/2026-06/unhcr-annual-results-report-2025-burundi.pdf",
+          "locator": "Outcome area 16, printed pp. 27–28",
+          "publisher": "UNHCR",
+          "date": "8 May 2026"
+        }
+      ],
+      "entry": "burundi-merankabandi"
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "finance": "IDA19 WHR: STEP III additional financing, US$250m approved in 2021",
+      "finance_ref": {
+        "title": "DRC: World Bank approves $250 million to expand socioeconomic opportunities",
+        "url": "https://www.worldbank.org/en/news/press-release/2021/06/04/drc-the-world-bank-approves-250-million-to-expand-socioeconomic-opportunities-and-address-persistent-needs-of-vulnerable",
+        "locator": "Approval announcement; WHR financing",
+        "publisher": "World Bank",
+        "date": "4 June 2021"
+      },
+      "programme": "STEP (Eastern Recovery Project)",
+      "eligibility": "Yes",
+      "participation": "Yes",
+      "notes": "The study reports about 25,000 refugees in unconditional cash transfers and 1,000 in labour-intensive public works in 2024; do not add these as unique beneficiaries. This is programme-level access, not blanket statutory eligibility.",
+      "refs": [
+        {
+          "title": "Gabelle et al., Social Protection Systems for Refugees in the Great Lakes Region, Discussion Paper 2617",
+          "url": "https://documents1.worldbank.org/curated/en/099032026164521484/pdf/P181129-46ed94dc-e03d-4ba6-b9f4-da774094597d.pdf",
+          "locator": "Section 4.3, printed p. 47; section 4.5, financing",
+          "publisher": "World Bank",
+          "date": "April 2026"
+        }
+      ],
+      "entry": "great-lakes-social-protection"
+    },
+    {
+      "country": "Rwanda",
+      "finance": "IDA WHR: Jya Mbere II, US$27.4m within US$66.7m IDA package, 2025",
+      "finance_ref": {
+        "title": "Rwanda to Expand Economic Opportunities for Refugees and Host Communities",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/25/rwanda-afe-to-expand-economic-opportunities-for-refugees-and-host-communities",
+        "locator": "Approval announcement and financing",
+        "publisher": "World Bank",
+        "date": "25 June 2025"
+      },
+      "programme": "Vision 2020 Umurenge Programme (VUP)",
+      "eligibility": "No",
+      "participation": "Unknown",
+      "notes": "The study reports refugees are not eligible for VUP. Jya Mbere is a different development operation; its refugee benefits do not prove access to VUP. Actual VUP receipt by refugees was not separately measured.",
+      "refs": [
+        {
+          "title": "Gabelle et al., Social Protection Systems for Refugees in the Great Lakes Region, Discussion Paper 2617",
+          "url": "https://documents1.worldbank.org/curated/en/099032026164521484/pdf/P181129-46ed94dc-e03d-4ba6-b9f4-da774094597d.pdf",
+          "locator": "Section 4.3, printed p. 47; section 4.5, financing",
+          "publisher": "World Bank",
+          "date": "April 2026"
+        }
+      ],
+      "entry": "great-lakes-social-protection"
+    },
+    {
+      "country": "Uganda",
+      "finance": "IDA refugee-hosting finance: DRDIP and WHR road grant",
+      "finance_ref": {
+        "title": "Data Driven Development Response to Displacement Crisis in Uganda",
+        "url": "https://documents1.worldbank.org/curated/en/472101606119818621/pdf/Data-Driven-Development-Response-to-Displacement-Crisis-in-Uganda-The-Displacement-Crisis-Response-Mechanism.pdf",
+        "locator": "p. 3, IDA18 refugee sub-window additional financing",
+        "publisher": "World Bank",
+        "date": null
+      },
+      "programme": "DRDIP (community development and livelihoods)",
+      "eligibility": "Yes",
+      "participation": "Yes",
+      "notes": "DRDIP offers selected livelihoods and public works support to refugees. The World Bank reports jobs for 27,380 refugees in Phase I. The same study finds refugees ineligible for the Senior Citizens Grant and NUSAF; DRDIP inclusion cannot be equated with general safety-net inclusion.",
+      "refs": [
+        {
+          "title": "Gabelle et al., Social Protection Systems for Refugees in the Great Lakes Region, Discussion Paper 2617",
+          "url": "https://documents1.worldbank.org/curated/en/099032026164521484/pdf/P181129-46ed94dc-e03d-4ba6-b9f4-da774094597d.pdf",
+          "locator": "Section 4.3, printed p. 47; section 4.5, financing",
+          "publisher": "World Bank",
+          "date": "April 2026"
+        },
+        {
+          "title": "Building Livelihoods and Trust in Uganda’s Refugee-Hosting Communities",
+          "url": "https://www.worldbank.org/en/news/feature/2026/03/19/building-livelihoods-and-trust-in-uganda-s-refugee-hosting-communities",
+          "locator": "Results highlights and livelihoods section",
+          "publisher": "World Bank",
+          "date": "19 March 2026"
+        }
+      ],
+      "entry": "great-lakes-social-protection"
+    }
+  ],
+  "bangladeshSocialProtection": [
+    {
+      "label": "Ordinary social protection",
+      "text": "A World Bank policy assessment dated June 2022 describes the national social security strategy and action plan as excluding refugees. This is a dated assessment, not verification of every current programme.",
+      "refs": [
+        {
+          "title": "The Big Questions in Forced Displacement and Health: Bangladesh Country Report",
+          "url": "https://documents1.worldbank.org/curated/en/099060623042025507/pdf/P1802960d3597b0ad0b23a03a0514fda476.pdf",
+          "locator": "Printed p. 16, access to national public services",
+          "publisher": "Columbia Mailman School of Public Health / World Bank-hosted publication",
+          "date": "June 2022"
+        }
+      ]
+    },
+    {
+      "label": "Separate refugee assistance",
+      "text": "Humanitarian assistance remains a major delivery channel. UNHCR’s country overview identifies inclusion in national social and economic schemes as an advocacy objective, rather than a completed transition.",
+      "refs": [
+        {
+          "title": "Bangladesh country overview",
+          "url": "https://www.unhcr.org/where-we-work/countries/bangladesh",
+          "locator": "Protection and solutions priorities",
+          "publisher": "UNHCR",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "Development finance and services",
+      "text": "The two 2024 World Bank approvals support services, temporary work and skills for refugee and host communities. The Rohingya activities use IDA20 WHR grant financing. Project design is not proof of eligibility for ordinary cash benefits.",
+      "refs": [
+        {
+          "title": "World Bank helps Bangladesh provide basic services and opportunities",
+          "url": "https://www.worldbank.org/en/news/press-release/2024/05/28/world-bank-helps-bangladesh-provide-basic-services-opportunities-and-build-resilience-for-displaced-rohingya-and-host-co",
+          "locator": "Approval, financing and ISO scope",
+          "publisher": "World Bank",
+          "date": "28 May 2024"
+        }
+      ]
+    }
+  ],
+  "malaysiaHealth": [
+    {
+      "label": "Documented refugees and asylum seekers",
+      "text": "UNHCR guidance specifies reduced foreigner charges at government hospitals; admission deposits and other charges remain possible.",
+      "refs": [
+        {
+          "title": "Secondary care (admission / hospitalisation)",
+          "url": "https://help.unhcr.org/malaysia/assistance-and-support/health-services-in-malaysia/secondary-care-admission-hospitalisation/",
+          "locator": "Government hospital charges; accessed 30 November 2026",
+          "publisher": "UNHCR Malaysia",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "People without UNHCR documentation",
+      "text": "Full foreigner fees according to UNHCR guidance; current recognition of new government registration documents not established.",
+      "refs": [
+        {
+          "title": "Secondary care (admission / hospitalisation)",
+          "url": "https://help.unhcr.org/malaysia/assistance-and-support/health-services-in-malaysia/secondary-care-admission-hospitalisation/",
+          "locator": "Government hospital charges; accessed 30 November 2026",
+          "publisher": "UNHCR Malaysia",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "Optional refugee insurance (REMEDI)",
+      "text": "Voluntary, age- and documentation-bounded insurance for specified admissions, with exclusions and limits; no enrolment rate established.",
+      "refs": [
+        {
+          "title": "Refugee Medical Insurance (REMEDI)",
+          "url": "https://help.unhcr.org/malaysia/assistance-and-support/health-services-in-malaysia/refugee-medical-insurance-remedi/",
+          "locator": "Eligibility, benefits, exclusions and enrolment; accessed 30 November 2026",
+          "publisher": "UNHCR Malaysia",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "Foreign workers (SKHPPA)",
+      "text": "Compulsory hospitalisation and surgical insurance as described in Ministry FAQ. Employer may advance premiums and deduct them from wages. Distinct from refugee arrangements.",
+      "refs": [
+        {
+          "title": "SPIKPA FAQ",
+          "publisher": "Ministry of Health Malaysia",
+          "date": null,
+          "url": "https://spikpa.moh.gov.my/Home/FAQs.aspx",
+          "locator": "FAQ Q1–4, Q7; undated guidance, re-opened 30 November 2026"
+        }
+      ]
+    }
+  ],
+  "singaporeHealth": [
+    {
+      "label": "Work Permit holders",
+      "text": "Employer must obtain insurance covering inpatient care and day surgery. Minimum annual cover SGD 60,000; exceptions and conditions apply.",
+      "refs": [
+        {
+          "title": "Medical insurance requirements for migrant workers",
+          "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+          "locator": "What it should cover; enhanced MI; permitted co-payment; accessed 30 November 2026",
+          "publisher": "Singapore Ministry of Manpower",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "Premium financing",
+      "text": "Employer cannot transfer the premium to workers; limited bill co-payments for eligible non-domestic workers are a separate issue.",
+      "refs": [
+        {
+          "title": "Medical insurance requirements for migrant workers",
+          "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+          "locator": "What it should cover; enhanced MI; permitted co-payment; accessed 30 November 2026",
+          "publisher": "Singapore Ministry of Manpower",
+          "date": null
+        }
+      ]
+    },
+    {
+      "label": "Outpatient care",
+      "text": "Employer responsibility applies to outpatient treatment too; insurance requirements for hospital care do not by themselves establish outpatient insurance benefits.",
+      "refs": [
+        {
+          "title": "Do I need to pay my Work Permit holder’s outpatient treatment costs?",
+          "url": "https://www.mom.gov.sg/faq/work-permit-for-foreign-worker/do-i-need-to-pay-my-work-permit-holders-outpatient-treatment-costs",
+          "locator": "Employer responsibility for inpatient and outpatient treatment",
+          "publisher": "Singapore Ministry of Manpower",
+          "date": null
+        }
+      ]
+    }
+  ],
+  "healthComparison": [
+    {
+      "country": "Thailand",
+      "programme": "Migrant Health Insurance Scheme (selected eligible migrants)",
+      "finance": "Premium-based public scheme",
+      "kind": "public",
+      "insurance": "Yes",
+      "premium": "Unknown",
+      "notes": "Historical study describes premium-funded public insurance and health screening. This record does not establish a uniform employer premium-recovery rule across current migrant categories or employment-linked social insurance.",
+      "refs": [
+        {
+          "title": "Implementing health insurance for migrants, Thailand (2017)",
+          "url": "https://doi.org/10.2471/BLT.16.179606",
+          "locator": "Implementation and results, historical programme description",
+          "publisher": "Tangcharoensathien, Thwin and Patcharanarumol",
+          "date": "2017"
+        }
+      ],
+      "entry": "thai-migrant-health"
+    },
+    {
+      "country": "Malaysia",
+      "programme": "SKHPPA (foreign workers)",
+      "finance": "Compulsory dedicated insurance",
+      "kind": "dedicated",
+      "insurance": "Yes",
+      "premium": "Yes",
+      "notes": "MOH FAQ permits the employer to advance premiums and recover them from wages. Undated guidance; current exceptions, terms and actual incidence not verified.",
+      "refs": [
+        {
+          "title": "SPIKPA FAQ",
+          "publisher": "Ministry of Health Malaysia",
+          "date": null,
+          "url": "https://spikpa.moh.gov.my/Home/FAQs.aspx",
+          "locator": "FAQ Q1–4, Q7; undated guidance, re-opened 30 November 2026"
+        }
+      ],
+      "entry": "malaysia-foreign-worker-health-protection-scheme"
+    },
+    {
+      "country": "Singapore",
+      "programme": "Medical insurance (Work Permit holders)",
+      "finance": "Employer-financed compulsory insurance",
+      "kind": "dedicated",
+      "insurance": "Yes",
+      "premium": "No",
+      "notes": "MOM prohibits passing the premium cost to workers. Restricted medical-bill co-payments are distinct from premiums. Formal rule, not actual compliance.",
+      "refs": [
+        {
+          "title": "Medical insurance requirements for migrant workers",
+          "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+          "locator": "What it should cover; enhanced MI; permitted co-payment; accessed 30 November 2026",
+          "publisher": "Singapore Ministry of Manpower",
+          "date": null
+        }
+      ],
+      "entry": "singapore-migrant-worker-medical-insurance"
+    }
+  ]
+}

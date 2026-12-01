@@ -106,7 +106,7 @@ async function removeUnpublishedPerspective(item) {
   }
 }
 
-async function writeSitemap(perspectives) {
+async function writeSitemap(perspectives, mappingPaths, redirects) {
   const sitemapPath = resolve(outDir, "sitemap.xml");
   const sitemap = await readFile(sitemapPath, "utf8");
   const locMatches = [...sitemap.matchAll(/<loc>https:\/\/displacementpolicy\.org([^<]*)<\/loc>/g)];
@@ -119,6 +119,7 @@ async function writeSitemap(perspectives) {
 
   for (const routePath of sitemapPaths) {
     if (
+      redirects.has(routePath) ||
       seen.has(routePath) ||
       obsoleteSitemapPaths.has(routePath) ||
       unpublishedPerspectivePaths.has(routePath)
@@ -127,6 +128,13 @@ async function writeSitemap(perspectives) {
     }
 
     if (await publicRouteExists(routePath)) {
+      seen.add(routePath);
+      nextPaths.push(routePath);
+    }
+  }
+
+  for (const routePath of mappingPaths) {
+    if (!seen.has(routePath) && await publicRouteExists(routePath)) {
       seen.add(routePath);
       nextPaths.push(routePath);
     }
@@ -161,7 +169,14 @@ for (const directory of directories) {
 }
 
 await mkdir(resolve(outDir, "data"), { recursive: true });
-await cp(resolve(root, "data", "mapping"), resolve(outDir, "data", "mapping"), { recursive: true });
+// The editorial projection is embedded by the Mapping generator. Only the existing
+// public legacy data endpoints need standalone copies.
+await mkdir(resolve(outDir, "data", "mapping"), { recursive: true });
+for (const file of [
+  "mapping-country-profiles.json", "mapping-records.json", "mapping-references.json"
+]) {
+  await cp(resolve(root, "data", "mapping", file), resolve(outDir, "data", "mapping", file));
+}
 await cp(resolve(root, "data", "publications.json"), resolve(outDir, "data", "publications.json"));
 
 const perspectives = JSON.parse(await readFile(resolve(root, "data", "perspectives.json"), "utf8"));
@@ -172,6 +187,12 @@ if (isProduction) {
   }
 }
 
-await writeSitemap(perspectives);
+const mappingData = resolve(root, "data", "mapping");
+const legacy = JSON.parse(await readFile(resolve(mappingData, "mapping-records.json"), "utf8"));
+const editorial = JSON.parse(await readFile(resolve(mappingData, "editorial-entries.json"), "utf8"));
+const vercel = JSON.parse(await readFile(resolve(root, "vercel.json"), "utf8"));
+const redirects = new Set(vercel.routes.filter(route => route.headers?.Location).map(route => route.src));
+const mappingPaths = [...legacy.records, ...editorial].map(entry => "/mapping/" + entry.slug);
+await writeSitemap(perspectives, mappingPaths, redirects);
 
 console.log("Built Vercel public output directory.");

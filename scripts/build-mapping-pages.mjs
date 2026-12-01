@@ -1,3 +1,4 @@
+import { editorialPage, explorePage, loadEditorialMapping, mappingNavigation } from "./mapping-editorial.mjs";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -64,59 +65,25 @@ function compactApplicability(reference) {
   return /continuity|break|constraint|limit|depends|when|where|without|unless/i.test(text) ? text : "";
 }
 
-function referenceList(references, heading = "References and instruments") {
+function referenceList(references, heading = "References and instruments", limit = 8) {
   if (!references.length) return "";
-  return `<section class="reference-panel mapping-section"><h2 class="mapping-section-title">${esc(heading)}</h2><ul class="reference-list">${references.slice(0, 8).map((ref) => `<li class="reference-item"><strong><a href="/mapping/references/${esc(ref.slug)}/">${esc(ref.referenceTitle)}</a></strong><p class="reference-item__meta">${esc([ref.authorInstitution, ref.year, ref.referenceType].filter(clean).join(" · "))}</p>${ref.relevance ? `<p>${esc(ref.relevance)}</p>` : ""}${compactApplicability(ref) ? `<p>${esc(compactApplicability(ref))}</p>` : ""}${ref.url ? `<a class="text-link" href="${esc(ref.url)}">Source link</a>` : ""}</li>`).join("")}</ul>${references.length > 8 ? `<a class="text-link" href="/mapping/references/">View all related references</a>` : ""}</section>`;
+  return `<section class="reference-panel mapping-section"><h2 class="mapping-section-title">${esc(heading)}</h2><ul class="reference-list">${references.slice(0, limit).map((ref) => `<li class="reference-item"><strong><a href="/mapping/references/${esc(ref.slug)}/">${esc(ref.referenceTitle)}</a></strong><p class="reference-item__meta">${esc([ref.authorInstitution, ref.year, ref.referenceType].filter(clean).join(" · "))}</p>${ref.relevance ? `<p>${esc(ref.relevance)}</p>` : ""}${compactApplicability(ref) ? `<p>${esc(compactApplicability(ref))}</p>` : ""}${ref.url ? `<a class="text-link" href="${esc(ref.url)}">Source link</a>` : ""}</li>`).join("")}</ul>${references.length > limit ? `<a class="text-link" href="/mapping/references/">View all related references</a>` : ""}</section>`;
 }
 
-function landingPage(records, references, profiles) {
-  const data = { records, references, profiles };
-  const extraHead = `<script id="mapping-data" type="application/json">${jsonForHtml(data)}</script>`;
-  const body = `${hero()}<section class="section section-compact" aria-labelledby="mapping-tool-title"><div class="container mapping-shell"><div class="mapping-control-surface"><div class="mapping-search"><input type="search" data-search placeholder="Search countries, systems, institutions, policies or cases" aria-label="Search countries, systems, institutions, policies or cases"></div><div class="mode-switch" aria-label="Mapping route"><button type="button" data-mode="country" class="is-active">By country</button><button type="button" data-mode="publicSystem">By public system</button></div><div class="mapping-filter-grid"><label><span>Country</span><select class="mapping-select" data-country></select></label><label><span>Public system</span><select class="mapping-select" data-system></select></label><label><span>Displacement context</span><select class="mapping-select" data-context></select></label><label><span>Instrument / response type</span><select class="mapping-select" data-instrument></select></label></div></div><div data-output></div><div class="mapping-footer-links"><a href="/mapping/references/">Browse references and instruments</a><a href="/mapping/methodology/">Methodology</a></div></div></section><script>${clientScript()}</script>`;
-  return documentShell({ title: `${pageTitle} | Mapping`, description: pageDescription, path: "/mapping", canonicalPath: "/mapping", body, extraHead });
-}
-
-function clientScript() {
-  return String.raw`const data=JSON.parse(document.getElementById('mapping-data').textContent);
-const ALL='all';
-const defaultCountry=data.profiles[0]?.country||ALL;
-const defaultPublicSystem=data.records[0]?.publicSystem||ALL;
-const filters={mode:'country',search:'',country:defaultCountry,publicSystem:ALL,displacementContext:ALL,instrumentResponseType:ALL};
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const arr=v=>Array.isArray(v)?v:v?[v]:[];
-const uniq=v=>Array.from(new Set(v.filter(Boolean)));
-const option=(value,label)=>'<option value="'+esc(value)+'">'+esc(label)+'</option>';
-const refsById=Object.fromEntries(data.references.map(ref=>[ref.id,ref]));
-function searchable(record){return [record.title,...arr(record.countryRegion),record.publicSystem,...arr(record.displacementContext),record.instrumentResponseType,record.description,record.whyItMatters].join(' ').toLowerCase()}
-function applyMappingFilters(records, activeFilters){return records.filter(record=>(activeFilters.country===ALL||arr(record.countryRegion).includes(activeFilters.country))&&(activeFilters.publicSystem===ALL||record.publicSystem===activeFilters.publicSystem)&&(activeFilters.displacementContext===ALL||arr(record.displacementContext).includes(activeFilters.displacementContext))&&(activeFilters.instrumentResponseType===ALL||record.instrumentResponseType===activeFilters.instrumentResponseType)&&(!activeFilters.search||searchable(record).includes(activeFilters.search.toLowerCase())))}
-function tag(label,kind){return label?'<span class="mapping-tag mapping-tag--'+kind+'">'+esc(label)+'</span>':''}
-function tags(labels,kind){return arr(labels).map(label=>tag(label,kind)).join('')}
-function card(record,showCountry=true){const country=arr(record.countryRegion).join('; ');const countryLine=showCountry?'<p class="mapping-record-country">'+esc(country)+'</p>':'';return '<article class="mapping-record-card">'+countryLine+'<div class="mapping-record-tags">'+tag(record.publicSystem,'system')+tag(record.instrumentResponseType,'instrument')+tags(record.displacementContext,'context')+'</div><h3 class="mapping-record-title"><a href="/mapping/'+esc(record.slug)+'/">'+esc(record.title)+'</a></h3><p class="mapping-record-body">'+esc(record.description)+'</p><p class="mapping-record-body"><strong>Why it matters:</strong> '+esc(record.whyItMatters)+'</p><a class="mapping-record-link" href="/mapping/'+esc(record.slug)+'/">View record</a></article>'}
-function listItems(items){items=arr(items).filter(Boolean);return items.length?'<ul>'+items.map(item=>'<li>'+esc(item)+'</li>').join('')+'</ul>':''}
-function diagnosticItem(title,items){const body=listItems(items);return body?'<div class="mapping-diagnostic-item"><h3>'+esc(title)+'</h3>'+body+'</div>':''}
-function visibleReferences(filteredRecords,extraIds=[],extraFirst=true){const recordIds=filteredRecords.flatMap(record=>arr(record.referenceIds));const ordered=extraFirst?[...extraIds,...recordIds]:[...recordIds,...extraIds];const seen=new Set();return ordered.map(id=>refsById[id]).filter(ref=>ref&&!seen.has(ref.id)&&seen.add(ref.id))}
-function compactApplicability(ref){const text=ref.applicability||'';return /continuity|break|constraint|limit|depends|when|where|without|unless/i.test(text)?text:''}
-function refMeta(ref){return [ref.authorInstitution,ref.year,ref.referenceType].filter(Boolean).join(' · ')}
-function referencePanel(refs,heading){if(!refs.length)return '';return '<section class="reference-panel mapping-section"><h2 class="mapping-section-title">'+esc(heading)+'</h2><ul class="reference-list">'+refs.slice(0,8).map(ref=>'<li class="reference-item"><strong><a href="/mapping/references/'+esc(ref.slug)+'/">'+esc(ref.referenceTitle)+'</a></strong><p class="reference-item__meta">'+esc(refMeta(ref))+'</p>'+(ref.relevance?'<p>'+esc(ref.relevance)+'</p>':'')+(compactApplicability(ref)?'<p>'+esc(compactApplicability(ref))+'</p>':'')+(ref.url?'<a class="text-link" href="'+esc(ref.url)+'">Source link</a>':'')+'</li>').join('')+'</ul>'+(refs.length>8?'<a class="text-link" href="/mapping/references/">View all related references</a>':'')+'</section>'}
-function grouped(records,keyFn){return records.reduce((acc,record)=>{const key=keyFn(record)||'Other';(acc[key]??=[]).push(record);return acc},{})}
-function emptyMessage(){return '<p class="inline-empty">No mapping examples are currently available for this combination. <button type="button" class="clear-filters" data-clear-filters>Clear filters</button></p>'}
-function sectionExamples(groups,{showCountry=true,omitHeading='',hideHeadings=false}={}){const entries=Object.entries(groups);if(!entries.length)return '';return '<section class="mapping-section"><h2 class="mapping-section-title">Governance records</h2><p class="mapping-section-intro">Laws, programmes, institutional arrangements and implementation cases relevant to the selected country or public system.</p>'+entries.map(([heading,items])=>{const headingMarkup=!hideHeadings&&heading&&heading!==omitHeading?'<h3 class="mapping-country-heading">'+esc(heading)+'</h3>':'';return '<section class="mapping-country-group">'+headingMarkup+'<div class="mapping-record-grid">'+items.map(record=>card(record,showCountry)).join('')+'</div></section>'}).join('')+'</section>'}
-function dashboard(profile,filteredRecords){const diagnostic=diagnosticItem('Institutional architecture',profile.institutionalArchitecture)+diagnosticItem('Main governance patterns',profile.mainGovernancePatterns)+diagnosticItem('Reform opportunities',profile.reformOpportunities);return '<section class="mapping-country-dashboard"><p class="eyebrow">Country profile</p><h2>'+esc(profile.country)+'</h2><p>'+esc(profile.overview)+'</p><p class="result-count">'+filteredRecords.length+' mapping '+(filteredRecords.length===1?'example':'examples')+'</p>'+(diagnostic?'<div class="mapping-diagnostic-grid">'+diagnostic+'</div>':'')+'</section>'}
-function renderCountry(filteredRecords){const profile=data.profiles.find(item=>item.country===filters.country)||data.profiles[0];const secondaryActive=filters.publicSystem!==ALL||filters.displacementContext!==ALL||filters.instrumentResponseType!==ALL||Boolean(filters.search);let html=dashboard(profile,filteredRecords);if(filteredRecords.length){html+=sectionExamples(grouped(filteredRecords,record=>record.publicSystem),{hideHeadings:true});html+=referencePanel(visibleReferences(filteredRecords,arr(profile.keyReferenceIds),!secondaryActive),'References and instruments')}else{html+=emptyMessage()}$('[data-output]').innerHTML=html}
-function renderPublicSystem(filteredRecords){let html='<section class="mapping-summary"><p class="eyebrow">Public system</p><h2>'+esc(filters.publicSystem)+'</h2><p>'+esc(systemIntro(filters.publicSystem))+'</p><p class="result-count">'+filteredRecords.length+' mapping '+(filteredRecords.length===1?'example':'examples')+'</p></section>';if(filteredRecords.length){html+=sectionExamples(grouped(filteredRecords,record=>arr(record.countryRegion).join('; ')||'Regional / global'),{showCountry:false});html+=referencePanel(visibleReferences(filteredRecords),'References and instruments')}else{html+=emptyMessage()}$('[data-output]').innerHTML=html}
-function systemIntro(system){const intros={'Health':'Health examples show how displaced and mobile populations are included or excluded through ordinary coverage systems, sectoral insurance, and public health financing.','Social protection':'Social protection examples trace how cash, registries, targeting rules, and portability shape continuity after displacement.','Disaster risk management':'Disaster risk management examples focus on the handoff from preparedness and response into recovery, financing, and sustained public support.','Migration and labour':'Migration and labour examples examine how legal status, work authorization, and administrative recognition affect access to public systems.','Civil registration and identity':'Civil registration and identity examples show how documentation, registration, and databases mediate access to rights and services.','Local government':'Local government examples examine the municipal and subnational responsibilities that absorb displacement-related costs.','Housing, land and resettlement':'Housing, land and resettlement examples focus on relocation, compensation, tenure, and post-project inclusion.','Public and development finance':'Public and development finance examples examine how grants, loans, budget windows, and concessional instruments allocate fiscal responsibility.','Cross-sector governance':'Cross-sector governance examples show how responsibility is coordinated across institutions, sectors, and levels of government.'};return intros[system]||'Examples in this public system show how responsibility is assigned, financed, and handed off across displacement-related sectors.'}
-function syncControls(){document.querySelectorAll('[data-mode]').forEach(button=>button.classList.toggle('is-active',button.dataset.mode===filters.mode));$('[data-search]').value=filters.search;$('[data-country]').value=filters.country;$('[data-system]').value=filters.publicSystem;$('[data-context]').value=filters.displacementContext;$('[data-instrument]').value=filters.instrumentResponseType}
-function render(){syncControls();const filteredRecords=applyMappingFilters(data.records,filters);if(filters.mode==='country')renderCountry(filteredRecords);else renderPublicSystem(filteredRecords)}
-function setCountryMode(){filters.mode='country';filters.search='';filters.country=defaultCountry;filters.publicSystem=ALL;filters.displacementContext=ALL;filters.instrumentResponseType=ALL;render()}
-function setPublicSystemMode(){filters.mode='publicSystem';filters.search='';filters.country=ALL;filters.publicSystem=defaultPublicSystem;filters.displacementContext=ALL;filters.instrumentResponseType=ALL;render()}
-function clearFilters(){filters.search='';filters.displacementContext=ALL;filters.instrumentResponseType=ALL;if(filters.mode==='country')filters.publicSystem=ALL;if(filters.mode==='publicSystem')filters.country=ALL;render()}
-function init(){const countries=uniq(data.profiles.map(profile=>profile.country));const systems=uniq(data.records.map(record=>record.publicSystem));const contexts=uniq(data.records.flatMap(record=>arr(record.displacementContext)));const instruments=uniq(data.records.map(record=>record.instrumentResponseType));$('[data-country]').innerHTML=option(ALL,'All countries')+countries.map(country=>option(country,country)).join('');$('[data-system]').innerHTML=option(ALL,'All public systems')+systems.map(system=>option(system,system)).join('');$('[data-context]').innerHTML=option(ALL,'All displacement contexts')+contexts.map(context=>option(context,context)).join('');$('[data-instrument]').innerHTML=option(ALL,'All instrument / response types')+instruments.map(instrument=>option(instrument,instrument)).join('');$('[data-search]').addEventListener('input',event=>{filters.search=event.target.value;render()});$('[data-country]').addEventListener('change',event=>{filters.country=event.target.value;if(filters.mode==='country'){filters.publicSystem=ALL;filters.displacementContext=ALL;filters.instrumentResponseType=ALL}render()});$('[data-system]').addEventListener('change',event=>{filters.publicSystem=event.target.value;if(filters.mode==='publicSystem'){filters.country=ALL;filters.displacementContext=ALL;filters.instrumentResponseType=ALL}render()});$('[data-context]').addEventListener('change',event=>{filters.displacementContext=event.target.value;render()});$('[data-instrument]').addEventListener('change',event=>{filters.instrumentResponseType=event.target.value;render()});$('[data-output]').addEventListener('click',event=>{if(event.target.matches('[data-clear-filters]'))clearFilters()});$$('[data-mode]').forEach(button=>button.addEventListener('click',()=>{if(button.dataset.mode==='country')setCountryMode();else setPublicSystemMode()}));render()}
-init();`;
-}
 function recordPage(record, references) {
   const refs = asArray(record.referenceIds).map((id) => references.get(id)).filter(Boolean);
-  const body = `${hero()}<section class="section section-compact"><div class="container mapping-shell"><section class="mapping-panel"><p class="eyebrow">Mapping record</p><h2>${esc(record.title)}</h2>${metaLine([sentenceList(record.countryRegion), record.publicSystem, sentenceList(record.displacementContext), record.instrumentResponseType])}<p>${esc(record.description)}</p><p><strong>Why it matters:</strong> ${esc(record.whyItMatters)}</p></section>${referenceList(refs)}<section class="mapping-panel"><a href="/mapping/">Back to mapping</a></section></div></section>`;
+  const body = `<div class="mapping-library">
+    ${mappingNavigation()}
+    <header class="detail-head"><div class="container">
+      <a data-mapping-return href="/mapping">Back to mapping</a>
+      <p class="eyebrow">Mapping record</p><h1>${esc(record.title)}</h1>
+      ${metaLine([sentenceList(record.countryRegion), record.publicSystem, sentenceList(record.displacementContext), record.instrumentResponseType])}
+    </div></header>
+    <article class="container article retained-detail">
+      <p>${esc(record.description)}</p><p><strong>Why it matters.</strong> ${esc(record.whyItMatters)}</p>
+      ${referenceList(refs, "References and instruments", Infinity)}
+    </article>
+  </div><script type="module" src="/assets/mapping-return.js"></script>`;
   return documentShell({ title: record.title, description: record.description, path: `/mapping/${record.slug}`, body });
 }
 
@@ -135,7 +102,7 @@ function referencesIndex(references) {
 }
 
 function methodologyPage() {
-  const body = `${hero()}<section class="section section-compact"><div class="container mapping-shell"><section class="mapping-panel"><p class="eyebrow">Methodology</p><h2>Mapping method</h2><p>This mapping uses three simplified authored datasets: mapping records, country profiles, and references. Country views render authored country-profile assessments. Public-system views group matching records by country or region. Filters use AND logic across search, country, public system, displacement context, and instrument or response type.</p><p>The interface does not generate comparative prose from aggregated fields. Record descriptions, why-it-matters text, country overviews, and reference notes are rendered from the simplified source datasets.</p><a href="/mapping/">Back to mapping</a></section></div></section>`;
+  const body = `${hero()}<section class="section section-compact"><div class="container mapping-shell"><section class="mapping-panel"><p class="eyebrow">Methodology</p><h2>Mapping method</h2><p>Explore combines authored editorial entries with earlier governance records. The entry type, population, displacement driver and research theme filters use classifications from the editorial entries. Previously published entries remain discoverable by geography, public system and search.</p><p>Country financing profiles, public system snapshots and comparisons use selected, dated evidence. Project approvals, disbursements and costs describe different measures. An unknown result means the reviewed sources did not establish the selected characteristic. Comparison denominators describe the sample shown.</p><a href="/mapping/">Back to mapping</a></section></div></section>`;
   return documentShell({ title: "Mapping methodology", description: "Methodology for the Displacement Governance Mapping interface.", path: "/mapping/methodology", body });
 }
 
@@ -188,24 +155,34 @@ async function main() {
   const referencesById = byId(references);
   const mappingDir = resolve(root, "mapping");
 
-  await rm(mappingDir, { recursive: true, force: true });
-  await write(resolve(root, "mapping.html"), landingPage(records, references, profiles));
+  const aliases = await legacyAliases(new Set(records.map(record => record.slug)), references);
+  const editorial = await loadEditorialMapping(dataDir, records, references, aliases, profiles);
+  const editorialById = byId(editorial.entries);
+  const replaced = new Set(editorial.entries.map(entry => entry.slug));
+  const shell = { esc, documentShell, jsonForHtml, referenceList };
 
-  for (const record of records) await write(resolve(mappingDir, record.slug, "index.html"), recordPage(record, referencesById));
+  await rm(mappingDir, { recursive: true, force: true });
+  await write(resolve(root, "mapping.html"), explorePage(editorial, shell));
+  for (const record of records.filter(record => !replaced.has(record.slug))) {
+    await write(resolve(mappingDir, record.slug, "index.html"), recordPage(record, referencesById));
+  }
+  for (const entry of editorial.entries) {
+    const original = records.find(record => record.slug === entry.slug);
+    await write(resolve(mappingDir, entry.slug, "index.html"), editorialPage(entry, original, editorialById, referencesById, shell));
+  }
   await write(resolve(mappingDir, "references", "index.html"), referencesIndex(references));
   for (const reference of references) await write(resolve(mappingDir, "references", reference.slug, "index.html"), referencePage(reference, recordsById));
   await write(resolve(mappingDir, "methodology", "index.html"), methodologyPage());
 
-  const aliases = await legacyAliases(new Set(records.map((record) => record.slug)), references);
   for (const alias of aliases) await write(resolve(mappingDir, alias.slug, "index.html"), referencePage(alias.reference, recordsById, alias.slug));
 
-  const expectedRoutes = [resolve(root, "mapping.html"), resolve(mappingDir, "references", "index.html"), resolve(mappingDir, "methodology", "index.html"), ...records.map((record) => resolve(mappingDir, record.slug, "index.html")), ...references.map((reference) => resolve(mappingDir, "references", reference.slug, "index.html")), ...aliases.map((alias) => resolve(mappingDir, alias.slug, "index.html"))];
+  const expectedRoutes = [resolve(root, "mapping.html"), resolve(mappingDir, "references", "index.html"), resolve(mappingDir, "methodology", "index.html"), ...new Set([...records, ...editorial.entries].map(record => resolve(mappingDir, record.slug, "index.html"))), ...references.map((reference) => resolve(mappingDir, "references", reference.slug, "index.html")), ...aliases.map((alias) => resolve(mappingDir, alias.slug, "index.html"))];
   const missing = [];
   for (const route of expectedRoutes) {
     try { await readFile(route, "utf8"); } catch { missing.push(route); }
   }
   if (missing.length) throw new Error(`Missing generated mapping routes:\n${missing.join("\n")}`);
-  console.log(`Built mapping pages from simple datasets: ${records.length} records, ${references.length} reference pages, ${profiles.length} country profiles, ${aliases.length} preserved legacy URLs.`);
+  console.log(`Built Mapping with 34 editorial entries, including 14 updates at existing URLs, and ${records.length} records, ${references.length} reference pages, ${profiles.length} country profiles, ${aliases.length} preserved legacy URLs.`);
 }
 
 await main();
