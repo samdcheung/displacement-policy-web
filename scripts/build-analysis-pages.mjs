@@ -182,10 +182,15 @@ function renderPerspectiveEntry(item) {
   const author = item.author === 'Samuel Cheung'
     ? `<a href="/samuel-cheung">${esc(item.author)}</a>`
     : esc(item.author);
+  const portrait = item.authorPortrait
+    ? `\n    <img class="perspective-contributor-portrait" src="${esc(item.authorPortrait)}" alt="" width="72" height="72" loading="lazy" decoding="async">`
+    : '';
   return `<article class="editorial-entry" data-perspective-slug="${esc(item.slug)}">
+  <div class="perspective-contributor">${portrait}
+    <p class="editorial-byline"><strong>${author}</strong><span>${esc(item.affiliation)}</span></p>
+  </div>
   <p class="editorial-kicker">${esc(item.category)}</p>
   <h2 class="editorial-item-title"><a class="editorial-title-link" href="${esc(item.href)}">${displayTitle(item)}</a></h2>
-  <p class="editorial-byline"><strong>${author}</strong><span>${esc(item.affiliation)}</span></p>
   <p class="editorial-summary">${esc(item.standfirst)}</p>
 </article>`;
 }

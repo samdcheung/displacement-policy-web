@@ -239,12 +239,43 @@
   max-width: var(--editorial-measure);
 }
 
-.perspectives-page .editorial-mast .editorial-page-title {
+:is(.perspectives-page, .framework-page) .editorial-mast .editorial-page-title {
   text-wrap: balance;
 }
 
 .perspectives-essays {
   padding-top: 0;
+}
+
+.perspective-contributor {
+  display: flex;
+  align-self: start;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.perspective-contributor .editorial-byline {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.perspective-contributor-portrait {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+@media (min-width: 621px) {
+  .perspectives-essays .editorial-entry {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
 }
 
 .perspectives-essays .editorial-title-link {
@@ -424,6 +455,51 @@
 
 .editorial-reading :is(.citation-box, .recommended-citation) p:last-child {
   margin-bottom: 0;
+}
+
+.framework-chapter {
+  border-top: 1px solid var(--line);
+  padding-block: var(--editorial-space);
+}
+
+.framework-chapter .editorial-reading > :last-child {
+  margin-bottom: 0;
+}
+
+.framework-chapter .editorial-reading > h3 {
+  margin: 1.75rem 0 0.5rem;
+}
+
+.framework-visual-block {
+  max-width: 1040px;
+  margin: clamp(20px, 3vw, 36px) 0;
+}
+
+.framework-visual-block:last-child {
+  margin-bottom: 0;
+}
+
+.framework-visual-scroll {
+  overflow-x: auto;
+}
+
+.framework-visual-scroll img {
+  display: block;
+  width: 100%;
+  min-width: 760px;
+  height: auto;
+}
+
+.framework-functions-visual img {
+  min-width: 700px;
+}
+
+.framework-visual-block figcaption {
+  max-width: var(--editorial-measure);
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 
 .editorial-essay-inner {

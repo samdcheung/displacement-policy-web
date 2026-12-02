@@ -19,6 +19,7 @@
 <meta content="https://displacementpolicy.org/assets/images/dp-linkedin-card-202607.png" name="twitter:image"/>
 <link href="/assets/brand/dp-favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/styles.css" rel="stylesheet"/>
+<link href="/assets/editorial.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,51 +40,8 @@
 }
 </script>
 
-<style>
-/* Framework analytical visuals */
-.framework-visual-block {
-  width: min(calc(100% - 44px), 1040px);
-  max-width: 1040px;
-  margin: clamp(2rem, 4vw, 3.25rem) auto;
-}
-.framework-visual-block img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.framework-visual-block figcaption {
-  max-width: 72ch;
-  margin: 0.8rem auto 0;
-  color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-.framework-continuum-visual {
-  margin-top: clamp(2.25rem, 4vw, 3.5rem);
-  margin-bottom: clamp(2.75rem, 5vw, 4rem);
-}
-.framework-functions-visual {
-  margin-top: clamp(1.75rem, 3vw, 2.5rem);
-  margin-bottom: clamp(2rem, 4vw, 3rem);
-}
-@media (max-width: 760px) {
-  .framework-visual-block {
-    width: calc(100% - 32px);
-    margin-top: 2rem;
-    margin-bottom: 2.5rem;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-  .framework-visual-block img {
-    min-width: 760px;
-  }
-  .framework-functions-visual img {
-    min-width: 700px;
-  }
-}
-</style>
 </head>
-<body class="research-page framework-page">
+<body class="research-page framework-page editorial-site">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="container header-inner">
@@ -105,36 +63,33 @@
 </nav>
 </div>
 </header>
-<main id="main">
-<section aria-labelledby="page-title" class="editorial-masthead research-masthead">
-<div class="container editorial-column">
-<p class="eyebrow">ANALYTICAL FRAMEWORK</p>
-<h1 id="page-title">How displacement governance breaks &mdash; and how institutions can sustain responsibility</h1>
-<p class="subtitle">A framework for analysing where institutional responsibility fragments, what is required to sustain displacement-related functions and responsibility, and which forms of reform are politically, institutionally and fiscally feasible.</p>
-</div>
-</section>
+<main id="main" tabindex="-1">
+<header class="container editorial-mast">
+<p class="editorial-kicker">ANALYTICAL FRAMEWORK</p>
+<h1 class="editorial-page-title" id="page-title">How displacement governance breaks &mdash; and how institutions can sustain responsibility</h1>
+<p class="editorial-deck">A framework for analysing where institutional responsibility fragments, what is required to sustain displacement-related functions and responsibility, and which forms of reform are politically, institutionally and fiscally feasible.</p>
+</header>
 
-<section class="section section-paper research-section framework-opening-section" aria-labelledby="framework-opening-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="framework-opening-title">
+<div class="editorial-reading">
 <h2 id="framework-opening-title">When institutional design produces discontinuity</h2>
-<div class="prose">
 <p>Displacement is commonly governed through legal categories, sectoral mandates, emergency procedures and project-based responses. Yet displacement itself is rarely contained by those boundaries. People move across legal statuses, administrative jurisdictions, public systems and phases of vulnerability, while the institutions responsible for protection, services and financing remain organised around fixed categories, mandates, territories and time horizons.</p>
 <p>The resulting protection gaps are therefore not explained adequately by the absence of law, weak coordination or institutional incapacity alone. They often arise because otherwise functional governance systems are designed in ways that fragment responsibility precisely where displacement unsettles established boundaries of membership, mandate authority and fiscal exposure.</p>
 <p>The analytical framework developed by Displacement Policy brings together three connected elements. The <strong>displacement continuum</strong> is a governance diagnostic that locates the points at which institutional responsibility breaks. <strong>Sustainable inclusion</strong> examines the institutional arrangements through which displacement-related functions and responsibility can be sustained over time. <strong>Political economy</strong> explains why fragmentation persists, how institutional interests shape the terms of inclusion, and where reform may be feasible.</p>
 <p>Together, these concepts shift the analytical focus from displacement as a sequence of exceptional categories toward the governance architecture through which responsibility is assigned, financed and sustained over time.</p>
 </div>
-</div>
-</section>
 
-<figure class="framework-visual-block framework-continuum-visual">
-<img src="/assets/images/displacement-continuum-framework.svg" alt="Diagram showing a continuous displacement pathway crossing categorical, temporal and territorial fault lines where institutional responsibility can fragment." loading="lazy" decoding="async"/>
+<figure class="framework-visual-block">
+<div class="framework-visual-scroll" role="group" aria-label="Displacement continuum diagram" tabindex="0">
+<img src="/assets/images/displacement-continuum-framework.svg" alt="Diagram showing a continuous displacement pathway crossing categorical, temporal and territorial fault lines where institutional responsibility can fragment." width="1600" height="900" loading="lazy" decoding="async"/>
+</div>
 <figcaption>The displacement continuum contrasts the continuity of lived displacement with the institutional thresholds at which responsibility, eligibility, services and financing can break down.</figcaption>
 </figure>
+</section>
 
-<section class="section section-paper research-section" aria-labelledby="continuum-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="continuum-title">
+<div class="editorial-reading">
 <h2 id="continuum-title">The Displacement Continuum</h2>
-<div class="prose">
 <p>The displacement continuum begins from a mismatch between the lived reality of displacement and the institutional architecture through which states govern it. For displaced people, movement is often continuous: across borders, districts, legal categories, programmes and successive phases of vulnerability. For governance systems, movement is usually the exception. Eligibility, budgets and administrative responsibility are organised around bounded populations, defined jurisdictions and discrete events.</p>
 <p>Applied as a governance diagnostic, the continuum identifies the points at which displaced people cross institutional thresholds but governance architecture does not follow. It therefore shifts analysis from legal status alone to institutional function: which system is responsible, under what mandate, for how long, with what budget authority, and what happens when a person crosses the boundary on which that responsibility depends?</p>
 
@@ -151,13 +106,11 @@
 
 <p>The analytical contribution of the continuum is to make fragmentation specific and observable. It directs attention to the mechanisms through which discontinuity is produced: eligibility rules, mandate boundaries, budget cycles, registries, territorial financing arrangements and project timelines. Fragmentation is therefore treated not as an abstract coordination problem, but as a predictable outcome of institutional design.</p>
 </div>
-</div>
 </section>
 
-<section class="section section-muted research-section" aria-labelledby="inclusion-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="inclusion-title">
+<div class="editorial-reading">
 <h2 id="inclusion-title">Sustainable Inclusion</h2>
-<div class="prose">
 <p>If the displacement continuum identifies where responsibility breaks down, sustainable inclusion examines how displacement-related functions and responsibilities can be organised and sustained over time.</p>
 <p>Sustainable inclusion is not equivalent to formal legal integration, nor does it require identical status, entitlement or institutional arrangements across all displaced populations. Where legitimate and feasible, displacement-related functions may be incorporated into ordinary national or local systems. In other settings, mixed, international, humanitarian or alternative arrangements may remain necessary where public provision is constrained by capacity, protection concerns, legitimacy or territorial reach.</p>
 <p>Three institutional conditions are central.</p>
@@ -176,13 +129,11 @@
 
 <p>Where sustainable inclusion has advanced, it has often done so not by overcoming institutional interests but by working through them: where inclusion reinforces a sectoral mandate, reduces the costs of administrative exclusion, or can be structured in fiscally bounded and politically acceptable ways. The practical question is therefore not only whether inclusion is normatively desirable, but under what institutional configuration it can be sustained.</p>
 </div>
-</div>
 </section>
 
-<section class="section section-paper research-section" aria-labelledby="political-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="political-title">
+<div class="editorial-reading">
 <h2 id="political-title">Political Economy</h2>
-<div class="prose">
 <p>The persistence of fragmentation within administratively capable states requires an explanation beyond coordination failure. Governance systems embody institutional interests: they define who belongs and on what terms, which institutions exercise authority, how mandates are protected and how fiscal exposure is bounded. Displacement unsettles each of these arrangements.</p>
 <p>Membership regimes may rely on temporary or reversible categories that preserve sovereign discretion. Ministries may resist responsibilities that expand their mandate without corresponding authority or resources. Budget systems may prefer temporary and externally financed expenditure to recurrent obligations that become part of the fiscal baseline. Parallel arrangements can therefore persist not because institutions are dysfunctional, but because they allow states and agencies to extend limited protection without altering the underlying distribution of authority, membership or fiscal responsibility.</p>
 <p>Political economy also explains why inclusion sometimes becomes possible. Reform can emerge where sectoral objectives align with inclusion, where the administrative or fiscal costs of exclusion become greater than the costs of absorption, or where conditional forms of access can be introduced without requiring broader legal or political incorporation.</p>
@@ -190,19 +141,22 @@
 
 <p class="framework-question">What would make a sustainable allocation of responsibility institutionally and politically feasible?</p>
 </div>
-</div>
 </section>
 
-<section class="section section-muted research-section" aria-labelledby="framework-works-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="framework-works-title">
+<div class="editorial-reading">
 <h2 id="framework-works-title">How the Framework Works</h2>
-<div class="prose">
 <p>The three elements perform distinct but connected analytical functions.</p>
+</div>
 
 <figure class="framework-visual-block framework-functions-visual">
-<img src="/assets/images/framework-analytical-functions.svg" alt="Diagram showing the displacement continuum as governance diagnostic, sustainable inclusion as direction of reform, and political economy as analysis of persistence and feasibility." loading="lazy" decoding="async"/>
+<div class="framework-visual-scroll" role="group" aria-label="Analytical functions diagram" tabindex="0">
+<img src="/assets/images/framework-analytical-functions.svg" alt="Diagram showing the displacement continuum as governance diagnostic, sustainable inclusion as direction of reform, and political economy as analysis of persistence and feasibility." width="1200" height="420" loading="lazy" decoding="async"/>
+</div>
+<figcaption>Three analytical functions</figcaption>
 </figure>
 
+<div class="editorial-reading">
 <div class="framework-function-list">
 <div class="framework-function-item">
 <h3>The displacement continuum</h3>
@@ -221,13 +175,11 @@
 <p>Used together, the framework moves analysis from the existence of a protection gap to its institutional cause and then to the conditions under which that gap could realistically be closed.</p>
 <p>It can be applied across refugee situations, internal displacement, disaster and climate mobility, development-induced displacement, social protection, infrastructure, public finance and other contexts in which people move across institutional boundaries while responsibility remains fixed.</p>
 </div>
-</div>
 </section>
 
-<section class="section section-paper research-section framework-use-section" aria-labelledby="framework-use-title">
-<div class="container research-column">
+<section class="container framework-chapter" aria-labelledby="framework-use-title">
+<div class="editorial-reading">
 <h2 id="framework-use-title">How the Framework Is Used</h2>
-<div class="prose">
 <p>The framework can be applied to a country, public system, displacement context or financing architecture.</p>
 <ol class="framework-use-list">
 <li>
@@ -252,12 +204,11 @@
 </li>
 </ol>
 </div>
-</div>
 </section>
 
-<section class="section section-muted research-section framework-sources-section" aria-labelledby="framework-sources-title">
-<div class="container research-column">
-<p class="eyebrow">RESEARCH FOUNDATION</p>
+<section class="container framework-chapter framework-sources-section" aria-labelledby="framework-sources-title">
+<div class="editorial-reading">
+<p class="editorial-kicker">RESEARCH FOUNDATION</p>
 <h2 id="framework-sources-title">Sources</h2>
 <div class="framework-sources-list">
 <p><strong>Cheung, Samuel.</strong> “Bridging the Fault Lines: The Displacement Continuum and Sustainable Inclusion in Southeast Asia.” In <em>Displacement in Southeast Asia under Neo-geopolitics: Conceptualizations, Intersectional Perspectives, and Creative Responses</em>, Palgrave Macmillan, forthcoming.</p>
