@@ -470,6 +470,31 @@
   margin: 1.75rem 0 0.5rem;
 }
 
+.framework-references {
+  padding-bottom: var(--editorial-space);
+}
+
+.framework-references section + section {
+  margin-top: 1.5rem;
+}
+
+.framework-references h3 {
+  margin-bottom: 0.5rem;
+}
+
+.framework-references ul {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  color: var(--muted);
+  list-style: none;
+}
+
+.framework-references a {
+  color: var(--atlantic);
+}
+
 .framework-visual-block {
   max-width: 1040px;
   margin: clamp(20px, 3vw, 36px) 0;
